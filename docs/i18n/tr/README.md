@@ -120,6 +120,12 @@
 <img src="../../diagrams/works-zero-config.svg" width="100%" alt="Önce bağlayın, sonra yönlendirin. Üç adım: 1. Kurun ve başlatın — npm i -g pusula, ardından pusula komutunu çalıştırıp localhost:20128 adresini açın. 2. Bir sağlayıcı bağlayın — Pano → Providers, kendi hesabınızla ya da API anahtarınızla; sağlayıcının koşullarını ve limitlerini gözden geçirin. 3. Aracınızı kullanın — aracı http://localhost:20128/v1 adresine yönlendirin ve modeli auto yapın; auto, uygun bağlantılarınız arasında geri dönüşlü yönlendirme yapar; erişilebilirlik ve sağlayıcı limitleri yine geçerlidir."/>
 
 ```bash
+# Kurun ve başlatın — pano ve API http://localhost:20128 adresinde
+npm install -g pusula
+pusula
+```
+
+```bash
 # En az bir sağlayıcı bağladıktan sonra (Pano → Sağlayıcılar), `auto` onun üzerinden yönlendirir:
 curl http://localhost:20128/v1/chat/completions \
   -H "Content-Type: application/json" \
@@ -982,16 +988,15 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 </div>
 
-Pusula devlerin omuzlarında yükseliyor. **[OmniRoute](https://github.com/diegosouzapw/OmniRoute)** projesinin (MIT, © diegosouzapw) yeni adla sürdürülen devamıdır; OmniRoute da **[9router](https://github.com/decolua/9router)** projesinin bir çatalı ve Go projesi **[CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)**'nin bir TypeScript uyarlaması olarak başlamıştı — ve oradan itibaren aşağıdaki her alt sistem, oraya ilk ulaşan bir açık kaynak projesinden ilham aldı. Her biri Pusula'nın somut bir parçasını şekillendirdi. Hepsine teşekkür ederiz. 🙏
+Pusula devlerin omuzlarında yükseliyor. Aşağıdaki her alt sistem, oraya ilk ulaşan bir açık kaynak projesinden ilham aldı ve her biri Pusula'nın somut bir parçasını şekillendirdi. Hepsine teşekkür ederiz. 🙏 Kod tabanının kökeni ve lisansının gerektirdiği bildirimler [THIRD_PARTY_NOTICES.md](../../../THIRD_PARTY_NOTICES.md) dosyasındadır.
 
-> ⭐ Yıldız sayıları, GitHub REST API'sinden 24 Ağustos 2026'da alınmış ve OmniRoute'un README'sinden aktarılmış tarihli bir anlık görüntüdür — bu projelere de bir yıldız verin. Sayılar zamanla doğal olarak değişir.
+> ⭐ Yıldız sayıları, GitHub REST API'sinden 24 Ağustos 2026'da alınmış tarihli bir anlık görüntüdür — bu projelere de bir yıldız verin. Sayılar zamanla doğal olarak değişir.
 
 ### 🧬 Köken ve ağ geçidi
 
 <table>
   <tr><th align="left">Proje</th><th align="center">⭐</th><th align="left">Pusula'ya nasıl ilham verdi</th></tr>
-  <tr><td nowrap><b><a href="https://github.com/diegosouzapw/OmniRoute">OmniRoute</a></b></td><td align="center">—</td><td>Pusula'nın türetildiği ve eşitlenmeye devam ettiği MIT lisanslı proje (son eşitleme: v3.8.52).</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/decolua/9router">9router</a></b></td><td align="center">26.161</td><td>OmniRoute'un ilk çatallandığı proje — OmniRoute onu çok modlu API'ler ve tam bir TypeScript yeniden yazımıyla genişletti; Pusula bunları devraldı.</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/decolua/9router">9router</a></b></td><td align="center">26.161</td><td>Bu soyun başladığı ağ geçidi — sonradan çok modlu API'ler ve tam bir TypeScript yeniden yazımıyla genişletildi; Pusula bunu devralır.</td></tr>
   <tr><td nowrap><b><a href="https://github.com/router-for-me/CLIProxyAPI">CLIProxyAPI</a></b></td><td align="center">48.497</td><td>Bu JavaScript / TypeScript uyarlamasına ilham veren Go uygulaması.</td></tr>
   <tr><td nowrap><b><a href="https://github.com/BerriAI/litellm">LiteLLM</a></b></td><td align="center">57.100</td><td>Kamuya açık fiyatlandırma veri seti maliyet takibi senkronizasyonumuzu besleyen ve sağlayıcı normalizasyon modeli yönlendirmemize yol gösteren yapay zeka ağ geçidi.</td></tr>
   <tr><td nowrap><b><a href="https://github.com/miuuyy/codex-chatgpt-web">codex-chatgpt-web</a></b></td><td align="center">1.410</td><td>Tarayıcı oturumu, yanıt çerçeveleme, kullanım ve web araması bağdaştırıcıları dahil olmak üzere, depoya dahil edilen ChatGPT Web → Codex Responses köprüsüne uyarlanan MIT lisanslı kaynak.</td></tr>
