@@ -623,22 +623,6 @@
   vertical-align: 1px;
 }
 
-/* A 44px tap target around an inline link, without moving the line. */
-.pusula-landing .lb-upstream {
-  display: inline-block;
-  margin-block: -13px;
-  padding-block: 13px;
-  color: var(--mist);
-  text-decoration: underline;
-  text-decoration-color: var(--rule);
-  text-underline-offset: 4px;
-}
-
-.pusula-landing .lb-upstream:hover {
-  color: var(--gold-hi);
-  text-decoration-color: currentColor;
-}
-
 /* ------------------------------------------------------------------------ */
 /* Layout breakpoints                                                       */
 /* ------------------------------------------------------------------------ */

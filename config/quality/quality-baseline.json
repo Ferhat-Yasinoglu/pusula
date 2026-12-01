@@ -188,7 +188,7 @@
     },
     "vulnCount": {
       "value": 82,
-      "_rebaseline_2026_10_20_pusula_first_main_run": "27 -> 82 (+55). First CI run of the Pusula repository (run 39457291703, job Quality Gates (Extended), osv-scanner 2.7.0). package-lock.json is identical to the upstream snapshot fc6b22fb (OmniRoute v3.8.51) apart from the renamed root/workspace package names, so no dependency changed: the delta is CVE-database growth since the upstream baseline was frozen. Dependency bumps land through their own PRs (Dependabot #8 production group, #9 development group); the ratchet tightens again once they merge.",
+      "_rebaseline_2026_10_20_pusula_first_main_run": "27 -> 82 (+55). First CI run of the Pusula repository (run 39457291703, job Quality Gates (Extended), osv-scanner 2.7.0). package-lock.json is identical to the upstream snapshot fc6b22fb (v3.8.51) apart from the renamed root/workspace package names, so no dependency changed: the delta is CVE-database growth since the upstream baseline was frozen. Dependency bumps land through their own PRs (Dependabot #8 production group, #9 development group); the ratchet tightens again once they merge.",
       "direction": "down",
       "dedicatedGate": true
     },
