@@ -1,96 +1,31 @@
 <div align="center">
 
-<img src="./docs/screenshots/MainPusula.png" alt="Pusula Dashboard" width="820"/>
+<img src="./docs/diagrams/readme-compass-hero.svg" width="100%" alt="Pusula. One endpoint. Every provider. One needle picks the route. Run it with npx pusula; the API and the dashboard share port 20128."/>
 
-<br/>
-<br/>
+# 🧭 Pusula
 
-# 🧭 Pusula — The Free AI Gateway
-
-<img src="./docs/diagrams/readme-hero.svg" width="100%" alt="Pusula — Never stop coding. Every AI tool → 375 providers — 150+ free — through one endpoint. Claude Code, Codex, Cursor, Cline, Copilot & Antigravity into FREE Claude / GPT / Gemini with auto-fallback. RTK + Caveman stacked compression saves 15–95% tokens (~89% avg) — never hit limits. 375 AI providers · 150+ free tiers · ~1.62B free tokens/mo · 20 routing strategies · $0 to start."/>
-
-</div>
-
-<div align="center">
-
-## 💰 ~1.62B Free Tokens / Month
-
-</div>
-
-> Stacking free tiers by hand is painful — dozens of SDKs, dozens of rate limits, and no idea how much you actually have. Pusula catalogs **467 free-tier entries across 34 recurring pool keys** and computes the token headline from the **17 pools with a published positive monthly budget plus five per-model Groq caps**, deduplicated by shared pool. Quotas that only open after a regional identity check (today: ModelScope) are shown apart, +~6M behind regional identity verification, and never summed into the headline. The result stays visible on the dashboard (`/dashboard/free-tiers`).
-
-<img src="./docs/diagrams/free-tier-budget.svg" width="100%" alt="Pusula free-tier budget card: ~1.62B free tokens per month steady, up to ~2.22B in the first month with signup credits, from 34 documented recurring pool keys covering 467 cataloged free-tier entries behind one endpoint. Honest pool-deduped math — each shared pool counted once, including 17 recurring pools with a published positive monthly token budget plus five per-model Groq caps; 12 providers are marked avoid in the free-tier catalog so you decide. Budget bar includes Mistral 1B, Nara 210M, LLM7 150M, xKiro 150M, Groq 30M (five per-model caps) and smaller pools, plus first-month signup credits and permanently-free no-token-cap providers surfaced separately so they never inflate the headline. Live used/remaining on /dashboard/free-tiers."/>
-
-> Animated summary of the live `/dashboard/free-tiers` page. Full methodology (pool dedupe, credit tiers, provider terms): **[docs/reference/FREE_TIERS.md](docs/reference/FREE_TIERS.md)**.
->
-> <sub>These figures come straight from the free-tier catalog (last curated 2026-10-19) and **move both ways** — a provider ends a free tier and the number drops; a new one lands and it climbs. We publish what the catalog actually computes, never a rounded-up best case.</sub>
-
-<br/>
-
-<div align="center">
-
-<h3>
-
-⭐ Star the repo if PUSULA helped you save money and make your work easier.
-
-</h3>
-
-[![Stars](https://img.shields.io/github/stars/Ferhat-Yasinoglu/pusula?style=social)](https://github.com/Ferhat-Yasinoglu/pusula)
-
-### 💬 Questions & support
-
-[![GitHub Issues](https://img.shields.io/badge/GitHub-Issues-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ferhat-Yasinoglu/pusula/issues)
-
-**Bugs, feature requests & questions → [open an issue](https://github.com/Ferhat-Yasinoglu/pusula/issues) · What's planned → [ROADMAP.md](ROADMAP.md)**
-
-<br/>
-
-## 🧩 Available
+**One endpoint for every AI provider, and a compass that picks the route.**
 
 [![npm version](https://img.shields.io/npm/v/pusula?color=cb3837&logo=npm)](https://www.npmjs.com/package/pusula)
-![NPM Monthly](https://img.shields.io/npm/dm/pusula?label=npm/month&color=cb3837&logo=npm)
 [![GHCR](https://img.shields.io/badge/GHCR-ghcr.io%2Fferhat--yasinoglu%2Fpusula-2496ED?logo=docker&logoColor=white)](https://github.com/Ferhat-Yasinoglu/pusula/pkgs/container/pusula)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/Ferhat-Yasinoglu/pusula?style=social)](https://github.com/Ferhat-Yasinoglu/pusula)
 
-<table>
-  <tr>
-    <td align="right"><b>🚀 Start</b></td>
-    <td align="center"><a href="#-quick-start">🚀 Quick Start</a></td>
-    <td align="center"><a href="#-more-install-methods--docker-bun-source-pnpm-nix-podman">📦 Install</a></td>
-    <td align="center"><a href="#-install-connect-a-provider-route">🆓 First request</a></td>
-  </tr>
-  <tr>
-    <td align="right"><b>💡 Learn</b></td>
-    <td align="center"><a href="#-the-promise">💥 The Promise</a></td>
-    <td align="center"><a href="#-why-pusula">🤔 Why Pusula</a></td>
-    <td align="center"><a href="#-what-sets-pusula-apart">🏆 What Sets Apart</a></td>
-  </tr>
-  <tr>
-    <td align="right"><b>⚙️ Features</b></td>
-    <td align="center"><a href="#-combos--the-flagship">🎯 Combos</a></td>
-    <td align="center"><a href="#-375-ai-providers--153-catalog-marked-free">🌐 Providers</a></td>
-    <td align="center"><a href="#-full-cli--a2a--mcp">🔌 CLI &amp; MCP</a></td>
-  </tr>
-  <tr>
-    <td align="right"></td>
-    <td align="center"><a href="#%EF%B8%8F-save-1595-tokens--automatically">🗜️ Compression</a></td>
-    <td align="center"><a href="#%EF%B8%8F-where-pusula-runs--anywhere">🖥️ Where It Runs</a></td>
-    <td align="center"><a href="#-private--local-first">🔒 Private</a></td>
-  </tr>
-  <tr>
-    <td align="right"><b>👀 See it</b></td>
-    <td align="center"><a href="#-compatible-clis--coding-agents">🤖 Compatible CLIs</a></td>
-    <td align="center"><a href="#-community--help">💬 Community &amp; Help</a></td>
-  </tr>
-  <tr>
-    <td align="right"><b>📦 Project</b></td>
-    <td align="center"><a href="#%EF%B8%8F-tech-stack">🛠️ Tech Stack</a></td>
-    <td align="center"><a href="#-documentation">📖 Docs</a></td>
-    <td align="center"><a href="#-contributing">👥 Contributing</a></td>
-  </tr>
-</table>
+[Website](https://pusula.fyajan.com/landing) · [Docs](https://pusula.fyajan.com/docs) · [Quick start](#-quick-start) · [Roadmap](ROADMAP.md) · [Issues](https://github.com/Ferhat-Yasinoglu/pusula/issues)
 
 </div>
+
+Keep Claude Code, Codex, Cursor and your other tools exactly as they are. Point their base URL at Pusula and every request is routed across 375 providers (157 with a free tier or no key), with automatic fallback when one is down or rate-limited.
+
+```bash
+npx pusula
+```
+
+The API and the dashboard start on one port: `http://localhost:20128`.
+
+|  375 providers   | 157 free tier or no key | 20 routing strategies |         16 factors         |    37 CLIs and agents     |   MCP server with 110 tools   |
+| :--------------: | :---------------------: | :-------------------: | :------------------------: | :-----------------------: | :---------------------------: |
+| behind one `/v1` |   in the same catalog   |   or build your own   | score every `auto` request | configured out of the box | stdio · SSE · streamable HTTP |
 
 <div align="center">
   <b>🌐 In 4 languages</b>
@@ -102,610 +37,132 @@
 </div>
 
 <br/>
-<br/>
 
-<div align="center">
+## 045° · Network — every request, a route of its own
 
-## 🆓 Install, connect a provider, route
+Pusula reads the map before it moves: each request is scored, sent down the best route, and falls back on its own when a road closes.
 
-</div>
-
-<img src="./docs/diagrams/works-zero-config.svg" width="100%" alt="Connect, then route. Three steps: 1. Install and start — npm i -g pusula, then run pusula and open localhost:20128. 2. Connect a provider — Dashboard → Providers, with your own account or API key; review provider terms and limits. 3. Use your tool — point it at http://localhost:20128/v1 and set the model to auto, which routes across your eligible connections with fallback; availability and provider limits still apply."/>
-
-```bash
-# Install and start — dashboard and API on http://localhost:20128
-npm install -g pusula
-pusula
-```
-
-```bash
-# After connecting at least one provider (Dashboard → Providers), `auto` routes across it:
-curl http://localhost:20128/v1/chat/completions \
-  -H "Content-Type: application/json" \
-  -d '{"model":"auto","messages":[{"role":"user","content":"Hello!"}]}'
-```
-
-<sub>Prefer a specific backend? Call it directly as `<alias>/<model>` (aliases are listed in [docs/reference/PROVIDER_REFERENCE.md](docs/reference/PROVIDER_REFERENCE.md)). Then graduate to `auto` and let Pusula pick.</sub>
-
-<sub>📦 Copy-paste quickstart scripts for **Python, Node.js, PHP, and cURL** → [`examples/quickstart/`](examples/quickstart/)</sub>
+<img src="./docs/diagrams/tier-cascade.svg" width="100%" alt="Request flow: your IDE or CLI calls one local endpoint, http://localhost:20128/v1. The Pusula router can fall back across four provider tiers while a healthy target remains: subscription, API key, cheap and free."/>
 
 <br/>
 
-<div align="center">
+## 090° · Catalog — 375 providers, one catalog
 
-# 💥 The Promise
+From the big labs to free tiers, across chat and coding, web search, web fetch, embeddings and video. 157 have a free tier or need no key; 4 are local CLI bridges.
 
-</div>
+The free tiers add up to **~1.62B free tokens a month**. Pusula catalogs **467 free-tier entries across 34 recurring pool keys** and counts each shared pool once; quotas that only open after a regional identity check are shown apart, +~6M behind regional identity verification, and never summed into the headline. The live figure is on the dashboard at `/dashboard/free-tiers`, and the method is in [FREE_TIERS.md](docs/reference/FREE_TIERS.md).
 
-<img src="./docs/diagrams/promise-pillars.svg" width="100%" alt="The Promise — One endpoint and 375 providers. Automatic fallback keeps routing while another healthy target is available. Six pillars: resilient fallback across 375 providers · up to 95% token savings on eligible workloads · $0 to start with 150+ free tiers and 51 recurring/keyless free-forever providers · 37 CLI/agent integrations through one config · OpenAI, Claude, Gemini and Responses API compatibility at /v1 · production controls including circuit breakers, TLS stealth, MCP 110 tools, A2A, memory, guardrails, evals and 56,000+ static test declarations across 7,900+ tracked test files."/>
+<img src="./docs/diagrams/free-tier-budget.svg" width="100%" alt="Free-tier budget card: about 1.62B free tokens a month, counted once per shared pool, with the used and remaining amounts live on the dashboard."/>
 
-<br/>
-<br/>
-
-<div align="center">
-
-# 🤔 Why Pusula?
-
-</div>
-
-<img src="./docs/diagrams/why-pain-fix.svg" width="100%" alt="Why Pusula — stop juggling 10 dashboards, dead API keys and surprise bills. Ten daily pains vs fixes: quota expiring unused → maximize subscriptions; rate limits mid-coding → 4-tier auto-fallback (Subscription → API → Cheap → Free); tool outputs burning tokens → RTK + Caveman compression (15–95%); expensive APIs → cost-optimized routing; every tool its own setup → one endpoint, one dashboard; AI blocked → 3-level proxy + TLS stealth; dead keys → 3-layer resilience (circuit breakers, key cooldown, model lockout); team sharing one subscription → key pools with fair-share quotas; prompts through someone's cloud → local-first with AES-256-GCM encrypted keys; no spend visibility → live analytics (usage, quota, savings, p95 latency)."/>
-
-<div align="center">
-
-<img src="./docs/diagrams/tier-cascade.svg" width="100%" alt="Pusula request flow: your IDE or CLI (Claude Code, Cursor, Cline…) calls one local endpoint (http://localhost:20128/v1); the Pusula Smart Router (RTK + Caveman compression, 20 routing strategies, circuit breakers, TLS stealth, MCP, A2A, guardrails) can fall back across 4 provider tiers while an eligible healthy target remains — Tier 1 Subscription, Tier 2 API Key, Tier 3 Cheap and Tier 4 Free."/>
-
-</div>
+Every provider, with its models and auth type: [PROVIDER_REFERENCE.md](docs/reference/PROVIDER_REFERENCE.md).
 
 <br/>
 
-<div align="center">
+## 135° · Routing — routing you can read
 
-## 🎯 Combos — The Flagship
+A combo is a list of models plus a strategy. Set the model to `auto` and Pusula scores every candidate for the request in front of it; pick another strategy and you decide the order yourself.
 
-</div>
+- **20 routing strategies.** Each one answers a different question: cheapest, fastest, most quota left, most context, or a panel that argues it out.
+- **How `auto` scores a candidate: 16 factors.** Every factor is measured per request from live data; the weights decide how much each one votes, and you can retune them per combo.
 
-<img src="./docs/diagrams/strategies-grid.svg" width="100%" alt="Animated examples for 18 of Pusula's 20 combo routing strategies — one tile each for priority, fill-first, weighted, round-robin, p2c, least-used, random, strict-random, cost-optimized, headroom, reset-window, reset-aware, context-relay, context-optimized, lkgp, auto, fusion, pipeline. cache-optimized and quota-weighted are described in the table below."/>
+<img src="./docs/diagrams/strategies-grid.svg" width="100%" alt="Grid of routing strategy flows: priority, fill-first, weighted, round-robin and the others, each drawn as the path a request takes across its targets."/>
 
-> A **combo** is a chain of models Pusula routes across **automatically**. If quota runs out, a provider fails, or costs spike, the combo can move to the next eligible healthy model. 🛡️
-
-### ⚡ Zero-config — just use `auto`
-
-No combo to create. Set your model to `auto` (or a variant) and Pusula builds a virtual combo from your connected providers, scored live:
-
-<table>
-  <tr><th align="left">Model ID</th><th align="left">What it optimizes for</th></tr>
-  <tr><td align="left" nowrap><code>auto</code></td><td align="left">🎯 Balanced default (LKGP — sticks to your last good provider)</td></tr>
-  <tr><td align="left" nowrap><code>auto/coding</code></td><td align="left">🧑‍💻 Quality-first weights for code generation</td></tr>
-  <tr><td align="left" nowrap><code>auto/fast</code></td><td align="left">⚡ Lowest latency first</td></tr>
-  <tr><td align="left" nowrap><code>auto/cheap</code></td><td align="left">💰 Cheapest per token first</td></tr>
-  <tr><td align="left" nowrap><code>auto/offline</code></td><td align="left">🔋 Most quota / rate-limit headroom first</td></tr>
-  <tr><td align="left" nowrap><code>auto/smart</code></td><td align="left">🔭 Quality-first + 10% exploration to discover better models</td></tr>
-  <tr><td align="left" nowrap><code>auto/lkgp</code></td><td align="left">📌 Explicit last-known-good-provider stickiness</td></tr>
-  <tr><td align="left" nowrap><code>auto/chaos</code></td><td align="left">🧪 Fans the same prompt out in parallel to the most stable connected models and streams every answer back (no judge)</td></tr>
-</table>
-
-##
-
-### 🔀 Or build your own — 20 routing strategies
-
-All **20** strategies — mix & match per combo step:
-
-<table>
-  <tr>
-    <th>#</th>
-    <th align="left">Strategy</th>
-    <th align="left">What it does</th>
-  </tr>
-  <tr>
-    <td align="center">1</td>
-    <td nowrap><code>priority</code></td>
-    <td>First-target ordered list — drain each before the next 🥇</td>
-  </tr>
-  <tr>
-    <td align="center">2</td>
-    <td nowrap><code>fill-first</code></td>
-    <td>Fill each target's quota fully before moving on</td>
-  </tr>
-  <tr>
-    <td align="center">3</td>
-    <td nowrap><code>weighted</code></td>
-    <td>Weighted random by per-target weight</td>
-  </tr>
-  <tr>
-    <td align="center">4</td>
-    <td nowrap><code>round-robin</code></td>
-    <td>Cycle through targets in order</td>
-  </tr>
-  <tr>
-    <td align="center">5</td>
-    <td nowrap><code>p2c</code></td>
-    <td>Power-of-two-choices random load balancing</td>
-  </tr>
-  <tr>
-    <td align="center">6</td>
-    <td nowrap><code>least-used</code></td>
-    <td>Pick the target with the lowest current load</td>
-  </tr>
-  <tr>
-    <td align="center">7</td>
-    <td nowrap><code>random</code></td>
-    <td>Uniform random pick (deduplicated)</td>
-  </tr>
-  <tr>
-    <td align="center">8</td>
-    <td nowrap><code>strict-random</code></td>
-    <td>Shuffle deck — uses each target once before reshuffling 🎲</td>
-  </tr>
-  <tr>
-    <td align="center">9</td>
-    <td nowrap><code>cost-optimized</code></td>
-    <td>Minimize $ per request from live catalog pricing 💸</td>
-  </tr>
-  <tr>
-    <td align="center">10</td>
-    <td nowrap><code>headroom</code></td>
-    <td>Pick the target with the most remaining quota</td>
-  </tr>
-  <tr>
-    <td align="center">11</td>
-    <td nowrap><code>quota-weighted</code></td>
-    <td>Skip exhausted accounts, then pick among the rest in proportion to leftover quota ÷ in-flight load; existing conversations stay pinned</td>
-  </tr>
-  <tr>
-    <td align="center">12</td>
-    <td nowrap><code>reset-window</code></td>
-    <td>Prefer the target whose quota window resets soonest</td>
-  </tr>
-  <tr>
-    <td align="center">13</td>
-    <td nowrap><code>reset-aware</code></td>
-    <td>Rank by quota reset time — short windows first 📊</td>
-  </tr>
-  <tr>
-    <td align="center">14</td>
-    <td nowrap><code>context-relay</code></td>
-    <td>Hand off context across targets for long conversations 🧠</td>
-  </tr>
-  <tr>
-    <td align="center">15</td>
-    <td nowrap><code>context-optimized</code></td>
-    <td>Pick the best fit for the current context size</td>
-  </tr>
-  <tr>
-    <td align="center">16</td>
-    <td nowrap><code>cache-optimized</code></td>
-    <td>Pin each reusable prompt prefix to the same account — maximize prompt-cache hits 🎯</td>
-  </tr>
-  <tr>
-    <td align="center">17</td>
-    <td nowrap><code>lkgp</code></td>
-    <td>Last-Known-Good Path — pins to the last successful provider, then falls back to rules</td>
-  </tr>
-  <tr>
-    <td align="center">18</td>
-    <td nowrap><code>auto</code></td>
-    <td>16-factor live scoring across every connection 🤖</td>
-  </tr>
-  <tr>
-    <td align="center">19</td>
-    <td nowrap><code>fusion</code></td>
-    <td>Fan out to a panel of models + a judge synthesizes one answer 🧬</td>
-  </tr>
-  <tr>
-    <td align="center">20</td>
-    <td nowrap><code>pipeline</code></td>
-    <td>Chain steps — each target's output feeds the next one 🔗</td>
-  </tr>
-</table>
-
-<sub>The Auto-Combo engine scores every candidate on **16 factors** (health, quota, cost, latency, task fit, quality, session availability…) — see [`docs/routing/AUTO-COMBO.md`](docs/routing/AUTO-COMBO.md).</sub>
-
-##
-
-### 🧱 Resilience is built in (3 independent layers)
-
-<img src="./docs/diagrams/resilience-layers.svg" width="100%" alt="Pusula resilience — 3 independent self-healing layers, the right layer for the right failure. Layer 1 provider circuit breaker (whole provider): trips only on 408/500/502/503/504, thresholds OAuth 8× / API-key 12×, resets 60s/30s into a HALF-OPEN probe (a local 2×/15s profile is defined but not yet wired), lazy recovery; while OPEN the combo reroutes to the next provider. Layer 2 connection cooldown (one key/account): base 5s OAuth / 3s API-key, exponential ×2 backoff with anti-thundering-herd guard, 429 honors Retry-After, success clears all error state; one cooling key is skipped while sibling keys keep serving. Layer 3 model lockout (one model): per-model 429, local 404 or mode denials lock just that model — never the whole connection. Terminal states (banned, expired, credits exhausted) are for the operator, not cooldowns."/>
-
-<sub>📖 [Auto-Combo Engine](docs/routing/AUTO-COMBO.md) · [Resilience Guide](docs/architecture/RESILIENCE_GUIDE.md)</sub>
+Strategy table and scoring weights: [AUTO-COMBO.md](docs/routing/AUTO-COMBO.md).
 
 <br/>
 
-<div align="center">
+## 180° · Resilience — one bad key should not take a provider down
 
-## 🏆 What Sets Pusula Apart
+Failures are isolated at the smallest scope that explains them. A rate-limited model locks only that model, a bad key cools only that connection, and the whole provider is bypassed only after repeated upstream errors.
 
-</div>
+| Connection profile | Breaker opens after | Probes again after |
+| ------------------ | ------------------: | -----------------: |
+| OAuth              |          8 failures |               60 s |
+| API key            |         12 failures |               30 s |
+| Local              |          2 failures |               15 s |
 
-<img src="./docs/diagrams/comparison-table.svg" width="100%" alt="What sets Pusula apart — a dated feature snapshot vs 9router, OpenRouter, CLIProxyAPI and LiteLLM across 13 capabilities. Pusula: 375 providers, 150+ free tiers built in, 20 routing strategies, 12-engine token compression, built-in MCP server with 110 tools, A2A agent protocol, persistent memory, guardrails, cloud agents, TLS fingerprint stealth, Desktop/Termux/PWA and 4 UI locales (English, Turkish, German, Persian). Pusula is MIT-licensed and self-hostable. Competitor capabilities and counts may change; see the linked methodology."/>
+Every default can be overridden with environment variables: [RESILIENCE_GUIDE.md](docs/architecture/RESILIENCE_GUIDE.md).
 
-<sub>📊 Full methodology &amp; per-feature detail vs 9router, OpenRouter, CLIProxyAPI &amp; LiteLLM → [`docs/comparison/PUSULA_VS_ALTERNATIVES.md`](docs/comparison/PUSULA_VS_ALTERNATIVES.md)</sub>
-
-<br/>
-
-<div align="center">
-
-## 🤖 Compatible CLIs & Coding Agents
-
-> One config — `http://localhost:20128/v1` — and **every** AI IDE or CLI runs on free & low-cost models.
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="76"><a href="https://github.com/anthropics/claude-code"><img src="./public/providers/claude.svg" width="40" alt="Claude Code"/><br/><sub><b>Claude Code</b></sub><br/><sub>                           </sub></a></td>
-    <td align="center" width="76"><a href="https://github.com/openai/codex"><img src="./public/providers/codex.svg" width="40" alt="Codex CLI"/><br/><sub><b>Codex CLI</b></sub><br/><sub>                           </sub></a></td>
-    <td align="center" width="76"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/cline.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/cline.svg" width="40" alt="Cline"/></picture><br/><sub><b>Cline</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><a href="https://github.com/Kilo-Org/kilocode"><img src="./public/providers/cli-generic.svg" width="40" alt="Kilo Code"/><br/><sub><b>Kilo Code</b></sub><br/><sub>                           </sub></a></td>
-    <td align="center" width="76"><a href="https://docs.roocode.com/"><img src="./public/providers/roocode.svg" width="40" alt="Roo Code"/><br/><sub><b>Roo Code</b></sub><br/><sub>                           </sub></a></td>
-    <td align="center" width="76"><img src="./public/providers/continue.svg" width="40" alt="Continue"/><br/><sub><b>Continue</b></sub><br/><sub>                           </sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="Aider"/><br/><sub><b>Aider</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="ForgeCode"/><br/><sub><b>ForgeCode</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="jcode"/><br/><sub><b>jcode</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/deepseek.svg" width="40" alt="DeepSeek TUI"/><br/><sub><b>DeepSeek TUI</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="CodeWhale"/><br/><sub><b>CodeWhale</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><a href="https://github.com/anomalyco/opencode"><img src="./public/providers/cli-generic.svg" width="40" alt="OpenCode"/><br/><sub><b>OpenCode</b></sub><br/><sub>                           </sub></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="Factory Droid"/><br/><sub><b>Factory Droid</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/copilot.svg" width="40" alt="GitHub Copilot CLI"/><br/><sub><b>Copilot CLI</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/cursor.svg" width="40" alt="Cursor CLI"/><br/><sub><b>Cursor CLI</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="Smelt"/><br/><sub><b>Smelt</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="Pi (pi-coding-agent)"/><br/><sub><b>Pi</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/grok.svg" width="40" alt="Grok Build (xAI)"/><br/><sub><b>Grok Build</b></sub><br/><sub>                           </sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="76"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/nousresearch.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/nousresearch.svg" width="40" alt="Hermes Agent (Nous Research)"/></picture><br/><sub><b>Hermes Agent</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/openclaw.svg" width="40" alt="OpenClaw"/><br/><sub><b>OpenClaw</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/goose.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/goose.svg" width="40" alt="Goose"/></picture><br/><sub><b>Goose</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="Open Interpreter"/><br/><sub><b>Open Interpreter</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="Warp AI"/><br/><sub><b>Warp AI</b></sub><br/><sub>                           </sub></td>
-  </tr>
-</table>
-</div>
-
-<div align="center">
-<b>＋ also works with</b> · Agent Deck · Crush · Zed · Qwen Code · Oh My Pi · Letta CLI · Prime Agent · 5dive · Kiro / Antigravity (via MITM) · <b>any OpenAI-compatible tool</b>
-</div>
-
-<sub>📖 Per-tool setup for all 37 tools (27 CLI Code's + 10 CLI Agents) → [`docs/reference/CLI-TOOLS.md`](docs/reference/CLI-TOOLS.md) · 🧩 OpenCode plugin → [`@pusula/opencode-plugin`](@pusula/opencode-plugin/README.md) (bundled; `pusula setup opencode`)</sub>
-
-</div>
+<img src="./docs/diagrams/resilience-layers.svg" width="100%" alt="Three resilience layers: a provider circuit breaker, a per-connection cooldown and a per-model lockout, each with its own scope."/>
 
 <br/>
 
-**Launch any supported CLI through Pusula in one command** — no config files written,
-credentials injected per process, Qwen/Gemini get a throwaway isolated home:
+## 225° · Tools — keep the tools you have
 
-```bash
-pusula run claude   --model openai/gpt-5.4          # Claude Code
-pusula run codex    --model glm/glm-5.2             # OpenAI Codex CLI
-pusula run aider    --model glm/glm-5.2 -- --message "reply OK"
-pusula run goose    --model glm/glm-5.2
-pusula run opencode --model glm/glm-5.2 -- run "reply OK"
-pusula run qwen     --model glm/glm-5.2 -- -p "reply OK"
-pusula run gemini   --model glm/glm-5.2 -- --skip-trust -p "reply OK"
-
-# Or pick provider+model interactively and write the tool's own config:
-pusula configure codex          # also: claude opencode qwen aider goose gemini cline continue kilo
-```
-
-Every command honors the active remote context (`pusula connect <host>`), `--dry-run`
-previews the exact env/args without executing, and `--api-key-env NAME` keeps secrets out
-of your shell history. → [CLI Integrations](docs/guides/CLI-INTEGRATIONS.md)
-
-<br/>
-
-<div align="center">
-
-## 🌐 375 AI Providers — 153 Catalog-Marked Free
-
-</div>
-
-> **375 registered providers** across the canonical chat, media, search, local, cloud-agent and system collections, including **153 carrying `hasFree: true` discovery metadata**. The chat model registry covers **239 providers with static models / 3,059 distinct provider-model pairs / 1,476 distinct model IDs**; the separate free-budget catalog has **467 per-model rows**, **34 recurring pools** and **51 recurring/keyless free-forever providers**. These are different denominators by design; definitions and pool-deduped calculations live in the [Provider Reference](docs/reference/PROVIDER_REFERENCE.md) and [Free Tiers](docs/reference/FREE_TIERS.md).
-
-<div align="center">
-
-### 🏢 Every major lab — through one endpoint
-
-<table>
-  <tr>
-    <td align="center" width="80"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/openai.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/openai.svg" width="40" alt="OpenAI"/></picture><br/><sub>OpenAI</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/claude-color.svg" width="40" alt="Anthropic"/><br/><sub>Anthropic</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/gemini-color.svg" width="40" alt="Gemini"/><br/><sub>Gemini</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/grok.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/grok.svg" width="40" alt="xAI Grok"/></picture><br/><sub>xAI Grok</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/deepseek-color.svg" width="40" alt="DeepSeek"/><br/><sub>DeepSeek</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/mistral-color.svg" width="40" alt="Mistral"/><br/><sub>Mistral</sub><br/><sub>                           </sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/qwen-color.svg" width="40" alt="Qwen"/><br/><sub>Qwen</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/meta-color.svg" width="40" alt="Meta Llama"/><br/><sub>Meta Llama</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/groq.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/groq.svg" width="40" alt="Groq"/></picture><br/><sub>Groq</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/nvidia-color.svg" width="40" alt="NVIDIA"/><br/><sub>NVIDIA</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/minimax-color.svg" width="40" alt="MiniMax"/><br/><sub>MiniMax</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/cohere-color.svg" width="40" alt="Cohere"/><br/><sub>Cohere</sub><br/><sub>                           </sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/perplexity-color.svg" width="40" alt="Perplexity"/><br/><sub>Perplexity</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/huggingface-color.svg" width="40" alt="Hugging Face"/><br/><sub>HuggingFace</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/together-color.svg" width="40" alt="Together"/><br/><sub>Together</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/fireworks-color.svg" width="40" alt="Fireworks"/><br/><sub>Fireworks</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/cloudflare-color.svg" width="40" alt="Cloudflare"/><br/><sub>Cloudflare</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/baidu-color.svg" width="40" alt="Baidu"/><br/><sub>Baidu</sub><br/><sub>                           </sub></td>
-  </tr>
-</table>
-
-<sub>…and 350+ more — every icon resolves live from the dashboard's provider catalog. 📖 [Provider Reference](docs/reference/PROVIDER_REFERENCE.md)</sub>
-
-<br/>
-
-### 🆓 Free Forever — $0, no card
-
-<table>
-  <tr>
-    <td align="center" width="150"><img src="./public/providers/cli-generic.svg" width="42" alt="OpenCode Zen"/><br/><b>OpenCode Zen</b><br/><sub>DeepSeek V4, Nemotron 3<br/>No token cap</sub></td>
-    <td align="center" width="150"><img src="./public/providers/cli-generic.svg" width="42" alt="Kilo Code"/><br/><b>Kilo Code</b><br/><sub>Auto-router, Tencent Hy3<br/>Free forever</sub></td>
-    <td align="center" width="150"><img src="./public/providers/requesty.svg" width="42" alt="Requesty"/><br/><b>Requesty</b><br/><sub>GPT-OSS 120B, Nemotron<br/>Free forever</sub></td>
-    <td align="center" width="150"><img src="./public/providers/zhipu.svg" width="42" alt="Z.AI GLM"/><br/><b>Z.AI GLM</b><br/><sub>GLM-4.7 / 4.5-Flash<br/>Free forever</sub></td>
-    <td align="center" width="150"><img src="./public/providers/baidu.svg" width="42" alt="Baidu ERNIE"/><br/><b>Baidu ERNIE</b><br/><sub>ERNIE 4.0<br/>Free forever</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="150"><img src="./public/providers/pollinations.svg" width="42" alt="Pollinations"/><br/><b>Pollinations</b><br/><sub>GPT, DeepSeek, Grok, Mistral<br/>No key needed</sub></td>
-    <td align="center" width="150"><img src="./public/providers/cloudflare.svg" width="42" alt="Cloudflare AI"/><br/><b>Cloudflare AI</b><br/><sub>Llama 3.3, Qwen, GLM, Kimi<br/>10K neurons/day</sub></td>
-    <td align="center" width="150"><img src="./public/providers/nvidia.svg" width="42" alt="NVIDIA NIM"/><br/><b>NVIDIA NIM</b><br/><sub>Kimi, GLM, DeepSeek<br/>~40 RPM free</sub></td>
-    <td align="center" width="150"><img src="./public/providers/openrouter.svg" width="42" alt="OpenRouter"/><br/><b>OpenRouter</b><br/><sub>:free models<br/>+$10 → higher RPM</sub></td>
-  </tr>
-</table>
-
-📖 Full machine-readable catalog → [`docs/reference/PROVIDER_REFERENCE.md`](docs/reference/PROVIDER_REFERENCE.md)
-
-<br/>
-</div>
-
-<div align="center">
-
-## 🖥️ Where Pusula Runs — Anywhere
-
-</div>
-
-> Same app, your machine, your rules. From a global npm install to **your phone** via Termux.
-
-<table>
-  <tr><th align="left">Platform</th><th align="left">Install</th><th align="left">Highlights</th></tr>
-  <tr><td align="left" nowrap>📦 <b>npm (global)</b></td><td align="left" nowrap><code>npm install -g pusula</code></td><td align="left">One command, any OS</td></tr>
-  <tr><td align="left" nowrap>🐳 <b>Docker</b></td><td align="left" nowrap><code>docker run … ghcr.io/ferhat-yasinoglu/pusula</code></td><td align="left">Multi-arch <b>AMD64 + ARM64</b></td></tr>
-  <tr><td align="left" nowrap>🖥️ <b>Desktop (Electron)</b></td><td align="left" nowrap><code>npm run electron:build</code></td><td align="left">Native window + system tray — <b>Windows / macOS / Linux</b></td></tr>
-  <tr><td align="left" nowrap>💪 <b>ARM</b></td><td align="left" nowrap>native <code>arm64</code></td><td align="left">Raspberry Pi, ARM servers, Apple Silicon</td></tr>
-  <tr><td align="left" nowrap>📱 <b>Android (Termux)</b></td><td align="left" nowrap><code>pkg install nodejs && npx -y pusula</code></td><td align="left">Runs <b>on your phone</b>, 24/7, no root</td></tr>
-  <tr><td align="left" nowrap>📲 <b>PWA</b></td><td align="left" nowrap>"Add to Home Screen"</td><td align="left">Standalone app window, offline page, installable from the browser</td></tr>
-  <tr><td align="left" nowrap>🧩 <b>OpenCode plugin</b></td><td align="left" nowrap><code>pusula setup opencode</code></td><td align="left">Installs the bundled <code>@pusula/opencode-plugin</code> into OpenCode</td></tr>
-  <tr><td align="left" nowrap>🛠️ <b>From source</b></td><td align="left" nowrap><code>npm install && npm run dev</code></td><td align="left">Hack on it, contribute</td></tr>
-</table>
-
-<sub>📖 [Docker Guide](docs/guides/DOCKER_GUIDE.md) · [Desktop](electron/README.md) · [Termux](docs/guides/TERMUX_GUIDE.md) · [PWA](docs/guides/PWA_GUIDE.md) · [OpenCode](docs/frameworks/OPENCODE.md)</sub>
-
-<br/>
-
-<div align="center">
-
-## 🔒 Private & Local-First
-
-</div>
-
-<img src="./docs/diagrams/privacy-local.svg" width="100%" alt="Private and local-first — Pusula's gateway and control plane run on your machine. Prompts are sent to the upstream provider selected for each request; Pusula adds no hosted prompt-processing hop and telemetry is disabled by default. Credentials are encrypted at rest with AES-256-GCM; controls include API-key scoping, IP filtering, rate limits, prompt-injection guards, upstream-header scrubbing, opt-in PII redaction, sanitized errors and a local SQLite audit trail. Pusula is MIT-licensed and self-hostable."/>
-
-<sub>📖 [Authorization](docs/architecture/AUTHZ_GUIDE.md) · [Guardrails](docs/security/GUARDRAILS.md) · [Compliance](docs/security/COMPLIANCE.md)</sub>
-
-<br/>
-
-<div align="center">
-
-## 🔌 Full CLI + A2A & MCP
-
-</div>
-
-> Beyond the server, Pusula is a **full command-line cockpit** with **80+ commands**, plus open agent protocols so an AI agent can drive it **on its own**.
-
-### ⌨️ A real CLI (not just `start`)
-
-```bash
-pusula               # serve gateway + dashboard (port 20128)
-pusula repl          # interactive TUI chat (slash: /model /combo /skill /memory)
-pusula setup         # guided first-run wizard
-pusula doctor        # diagnose config, DB, ports, Node runtime, native deps
-```
-
-### 🛰️ Remote mode — run the CLI here, Pusula on a VPS
-
-Pusula on a server? Drive it from your laptop with the **same CLI**. Log in once
-with a scoped access token; every command then targets the remote.
-
-```bash
-pusula connect 192.168.0.15            # password → scoped token, saved as a context
-pusula models                         # ← runs against the REMOTE server
-pusula configure codex                 # ← picks a remote model, writes a local Codex profile
-pusula tokens create --name ci --scope read   # mint narrower tokens for other machines
-pusula contexts use default            # ← switch back to the local server
-```
-
-Tokens are scoped `read` / `write` / `admin`; process-spawning routes stay loopback-only.
-<sub>📖 [Remote Mode](docs/guides/REMOTE-MODE.md)</sub>
-
-<div align="left">
-
-<img src="./docs/diagrams/cli-terminal.svg" width="50%" alt="Animated terminal demoing the Pusula CLI — pusula providers list, pusula combo list and pusula health — cycling over the 89-command top-level surface: providers · oauth · keys · combo · nodes · models · cache · compression · cost · usage · quota · health · resilience · telemetry · logs · audit · mcp · a2a · cloud · memory · skills · eval · tunnel · backup · sync · webhooks · policy · pricing · translator · simulate …"/>
-
-</div>
-
-### 🤝 Connect an agent — and it controls Pusula itself
-
-Expose Pusula over **MCP**, **A2A**, a **REST API**, **webhooks** or a **remote CLI** — any capable agent (or your own code) gets the keys to the whole gateway: routing, providers, combos, cache, compression, memory — autonomously. HTTP endpoints below are served under `http://localhost:20128`.
-
-<table>
-  <tr><th align="left">Interface</th><th align="left">Endpoint / command</th><th align="left">Use it for</th></tr>
-  <tr><td align="left" nowrap>🧰 <b>MCP (stdio)</b></td><td align="left" nowrap><code>pusula --mcp</code></td><td align="left">Plug into Claude Desktop, Cursor, any MCP client</td></tr>
-  <tr><td align="left" nowrap>🌊 <b>MCP (HTTP)</b></td><td align="left" nowrap><code>/api/mcp/stream</code></td><td align="left">Remote MCP — <b>110 tools</b>, 33 scopes (enforcement opt-in), full audit trail</td></tr>
-  <tr><td align="left" nowrap>📡 <b>MCP (SSE)</b></td><td align="left" nowrap><code>/api/mcp/sse</code></td><td align="left">Streaming MCP transport</td></tr>
-  <tr><td align="left" nowrap>🤝 <b>A2A</b></td><td align="left" nowrap><code>/.well-known/agent.json</code></td><td align="left">Agent-to-agent, <b>JSON-RPC 2.0</b> + SSE, 6 skills</td></tr>
-  <tr><td align="left" nowrap>🌐 <b>REST API</b></td><td align="left" nowrap><code>/v1/*</code></td><td align="left">OpenAI-compatible — chat, embeddings, images, audio, OCR</td></tr>
-  <tr><td align="left" nowrap>🔔 <b>Webhooks</b></td><td align="left" nowrap><code>/api/webhooks</code></td><td align="left">Push request / quota events to chat apps or any URL</td></tr>
-  <tr><td align="left" nowrap>🛰️ <b>Remote CLI</b></td><td align="left" nowrap><code>pusula connect <host></code></td><td align="left">Drive a remote instance with scoped access tokens</td></tr>
-</table>
-
-```bash
-# Give Claude Code the full Pusula toolset over MCP:
-pusula mcp enable --transport streamable-http
-claude mcp add --transport http pusula http://localhost:20128/api/mcp/stream --header "Authorization: Bearer <api-key-with-management-access>"
-```
-
-<sub>📖 [MCP Server](docs/frameworks/MCP-SERVER.md) · [A2A Server](docs/frameworks/A2A-SERVER.md) · [Agent Protocols](docs/frameworks/AGENT_PROTOCOLS_GUIDE.md)</sub>
-
-<br/>
-
-<div align="center">
-
-## 🗜️ Save 15–95% Tokens — Automatically
-
-</div>
-
-### 📖 How it works — pipeline, architecture & savings math
-
-<img src="./docs/diagrams/compression-pipeline.svg" width="100%" alt="Pusula compression pipeline: an illustrative 10,000-token client request passes through 12 composable engines — Session-Dedup, CCR, Lite, RTK, Responses Tool Output, Headroom, Relevance, Caveman, Aggressive, LLMLingua-2, Ultra and OmniGlyph — and can reach the provider at about 1,080 tokens in the documented stacked example. Structured content is protected by preservation guards and per-step fidelity gates; explicit lossy or experimental modes may transform eligible content."/>
-
-Default stacked combo runs `RTK → Caveman`. When both act on the same tool/context payload, savings compound:
-
-```txt
-combined = 1 − (1 − RTK) × (1 − Caveman_input)
-average  = 1 − (1 − 0.80) × (1 − 0.46) = 89.2%
-range    = 78.4 – 94.6%
-```
-
-Code blocks, URLs, JSON and structured data are **always protected** by the preservation engine.
-
-> **Why use many tokens when few tokens do the trick?** Every request passes through Pusula's compression pipeline **transparently** — no client changes. It's now a **stack of 12 composable engines** that run in order and mix & match per routing combo — building on ideas from [RTK](https://github.com/rtk-ai/rtk), [Caveman](https://github.com/JuliusBrussee/caveman), [LLMLingua-2](https://github.com/microsoft/LLMLingua), and [Troglodita](https://github.com/leninejunior/troglodita) (PT-BR).
-
-### 🧱 The 12-engine stack
-
-Engines run in pipeline order; each is independently toggleable and configurable per combo:
-
-<table>
-  <tr><th align="center">#</th><th align="left">Engine</th><th align="left">What it does</th></tr>
-  <tr><td align="center" nowrap>1</td><td align="left" nowrap><b>Session-Dedup</b></td><td align="left">Drops content repeated across turns (content-addressed, cross-turn)</td></tr>
-  <tr><td align="center" nowrap>2</td><td align="left" nowrap><b>CCR</b></td><td align="left">Archives large blocks behind retrieve markers, fetched on demand</td></tr>
-  <tr><td align="center" nowrap>3</td><td align="left" nowrap><b>Lite</b></td><td align="left">Whitespace + image-URL trimming (latency-light baseline)</td></tr>
-  <tr><td align="center" nowrap>4</td><td align="left" nowrap><b>RTK</b></td><td align="left">Smart tool-result filtering, dedup & truncation (command-aware)</td></tr>
-  <tr><td align="center" nowrap>5</td><td align="left" nowrap><b>Responses Tool Output</b></td><td align="left">Lossless-first JSON + bounded diagnostic compression for shell/patch/search/build outputs (Responses API)</td></tr>
-  <tr><td align="center" nowrap>6</td><td align="left" nowrap><b>Headroom</b></td><td align="left">Lossless tabular compaction of JSON arrays (~30%) via a vendored <b>GCF</b> codec</td></tr>
-  <tr><td align="center" nowrap>7</td><td align="left" nowrap><b>Relevance</b></td><td align="left">Extractive sentence scoring against the last user query</td></tr>
-  <tr><td align="center" nowrap>8</td><td align="left" nowrap><b>Caveman</b></td><td align="left">Rule-based prose compression (~65–75% on output)</td></tr>
-  <tr><td align="center" nowrap>9</td><td align="left" nowrap><b>Aggressive</b></td><td align="left">Summarization + progressive aging of old turns</td></tr>
-  <tr><td align="center" nowrap>10</td><td align="left" nowrap><b>LLMLingua-2</b></td><td align="left">ML semantic pruning via a TinyBERT ONNX model (BERT-base optional) — code-safe, async</td></tr>
-  <tr><td align="center" nowrap>11</td><td align="left" nowrap><b>Ultra</b></td><td align="left">Heuristic token pruning with an optional small-model (SLM) tier</td></tr>
-  <tr><td align="center" nowrap>12</td><td align="left" nowrap><b>OmniGlyph</b></td><td align="left">Experimental context-as-image encoding for measured Claude Fable 5 on the direct Anthropic wire; GPT 5.6 transformers remain fail-closed pending provider receipts. Four compression profiles (aggressive default, balanced, coding-safe, passthrough) (most aggressive; opt-in)</td></tr>
-</table>
-
-Code blocks, URLs and structured data are **always preserved** byte-perfect. **One-click presets** combine the engines:
-
-<table>
-  <tr><th align="left">Mode</th><th align="left">Savings</th><th align="left">Best for</th></tr>
-  <tr><td align="left" nowrap>🪶 <b>Lite</b></td><td align="left" nowrap>~15%</td><td align="left">Always-on safe default</td></tr>
-  <tr><td align="left" nowrap>🪨 <b>Standard (Caveman)</b></td><td align="left" nowrap>~30%</td><td align="left">Daily coding</td></tr>
-  <tr><td align="left" nowrap>⚡ <b>Aggressive</b></td><td align="left" nowrap>~50%</td><td align="left">Long tool-heavy sessions</td></tr>
-  <tr><td align="left" nowrap>🔥 <b>Ultra</b></td><td align="left" nowrap>~75%</td><td align="left">Maximum savings</td></tr>
-  <tr><td align="left" nowrap>🧰 <b>RTK</b></td><td align="left" nowrap>60–90%</td><td align="left">Shell/test/build/git output</td></tr>
-  <tr><td align="left" nowrap>🔗 <b>Stacked (RTK → Caveman)</b></td><td align="left" nowrap><b>78–95%</b></td><td align="left">Mixed prompts + tool logs</td></tr>
-</table>
-
-**Real example — Standard mode:**
-
-> **Before (69 tokens):** _"The reason your React component is re-rendering is likely because you're creating a new object reference on each render cycle. When you pass an inline object as a prop, React's shallow comparison sees it as a different object every time, which triggers a re-render. I would recommend using useMemo to memoize the object."_
->
-> **After (19 tokens):** _"New object ref each render. Inline object prop = new ref = re-render. Wrap in useMemo."_
->
-> **Same answer. 72% fewer tokens. Zero accuracy loss.** ✅
-
-**PT-BR example — [Troglodita](https://github.com/leninejunior/troglodita) mode:**
-
-> **Antes (42 tokens):** _"O problema é que o componente está re-renderizando porque uma nova referência de objeto está sendo criada em cada ciclo de renderização. Eu recomendaria usar useMemo."_
->
-> **Depois (12 tokens):** _"Re-render: ref nova cada ciclo (objeto inline recriado). Usar `useMemo`."_
->
-> **Mesma resposta. ~70% menos tokens. Precisão técnica intacta.** ✅
-
-<br/>
-
-### 🎚️ Beyond the engines — output styles, the adaptive dial & per-request control
-
-The 12 engines above shrink what goes **in**. Three more layers shape **how**, **when**, and what comes **out**:
-
-- **🪄 Output Styles** _(output-axis steering)_ — inject deterministic, cache-safe response-shaping instructions; combinable, each at `lite` / `full` / `ultra` intensity. Adding a style is a one-line registry entry:
-  - **Terse prose** — drop filler / articles / hedging; keep technical substance exact.
-  - **Less code** — "lazy senior dev" YAGNI: smallest working change, no unrequested scaffolding.
-  - **Ponytail (lazy senior dev)** — climb the YAGNI ladder, fix the root cause, smallest working diff.
-  - **I have ADHD (action-first)** — next action leads, steps numbered, one concrete next step, no preamble.
-  - **Terse CJK (文言)** — classical-Chinese ultra-terse style (locale-gated to `zh`).
-- **🎯 Adaptive context-budget** _(the dial)_ — instead of one on/off token threshold, escalate the cheapest, most-lossless engines only as far as needed to **fit the model's context window**. Policy: `reserve-output` (default, model-aware) · `percentage` · `absolute`. Mode: `floor` (guarantee fit) · `replace-autotrigger` (your explicit choice wins) · `off` (legacy threshold).
-- **🎛️ Where compression is decided** _(precedence, high → low)_ — per-request `x-pusula-compression` header › routing-combo override › active named profile › adaptive / auto-trigger › panel default › off. The applied plan echoes back in the `X-Pusula-Compression: <mode>; source=<source>` response header.
-
-Auto-trigger by token threshold, flip on the adaptive dial, pin a named profile, set a one-off per request, or assign a pipeline per routing combo — whichever fits the workload. An opt-in offline **eval harness** (`npm run eval:compression`) scores fidelity vs. savings on a pinned corpus before you promote a change.
-
-📖 [`COMPRESSION_GUIDE.md`](docs/compression/COMPRESSION_GUIDE.md) · [`RTK_COMPRESSION.md`](docs/compression/RTK_COMPRESSION.md) · [`COMPRESSION_ENGINES.md`](docs/compression/COMPRESSION_ENGINES.md)
-
-<br/>
-
-<div align="center">
-
-# ⚡ Quick Start
-
-</div>
-
-**1) Install & run**
-
-```bash
-npm install -g pusula
-pusula
-```
-
-> 💡 See `npm warn ERESOLVE` or peer-dep warnings? [They're harmless](docs/guides/TROUBLESHOOTING.md#npm-install-warnings-eresolve--peer--deprecated).
-> **Using Gemini Web or another web-cookie provider?** The npm package includes
-> Playwright but not its Chromium binary. See the
-> [Playwright Chromium setup](docs/guides/TROUBLESHOOTING.md#gemini-web-and-playwright-chromium)
-> note before making the first web-provider request.
-
-Dashboard at `http://localhost:20128` · API at `http://localhost:20128/v1`.
-
-**2) Connect a FREE provider (no signup)**
-
-Dashboard → **Providers** → connect a keyless provider such as **UncloseAI** or **AI Horde** (no API key, no signup) → done.
-
-**3) Point your coding tool**
+37 CLIs, editors and agents are configured out of the box, Claude Code, Codex CLI and Cursor among them. Change one base URL, keep your workflow.
 
 ```txt
 Base URL: http://localhost:20128/v1
-API Key:  [copy from Dashboard → Endpoints]
-Model:    auto            (zero-config smart routing — or any provider/model)
+API key:  copy it from Dashboard → Endpoints
+Model:    auto        (or any provider/model, or the name of a combo you built)
 ```
 
-**4) Verify it's working**
+Requests in the OpenAI, Anthropic, Gemini and Responses API formats are all accepted. Per-tool setup: [CLI-TOOLS.md](docs/reference/CLI-TOOLS.md).
+
+<img src="./docs/diagrams/cli-terminal.svg" width="100%" alt="The pusula command line listing connected providers in a terminal."/>
+
+<br/>
+
+## 270° · Compression and MCP — make the free tiers go further
+
+Prompts are compressed before they leave and answers are cached when they repeat. Each response header tells you what happened. The pipeline is a 12-engine stack, each engine labeled lossless or lossy, and the savings measured on eligible workloads range from 15% to 95%.
+
+<img src="./docs/diagrams/compression-pipeline.svg" width="100%" alt="Compression pipeline: a prompt passes through the engine stack before it is sent to the provider."/>
+
+The same gateway is also a tool server and an agent, so routing, quota and health become something an agent can ask about:
+
+- **MCP server with 110 tools**, 33 scopes and three transports (stdio, SSE, streamable HTTP): [MCP-SERVER.md](docs/frameworks/MCP-SERVER.md)
+- **A2A agent** over JSON-RPC 2.0: [A2A-SERVER.md](docs/frameworks/A2A-SERVER.md)
+
+How the engines work and how to tune them: [COMPRESSION_GUIDE.md](docs/compression/COMPRESSION_GUIDE.md).
+
+<br/>
+
+## 315° · Dashboard — a dashboard, not a YAML file
+
+Providers, combos, keys, usage, costs and health in one local page. Everything stays on the machine that runs Pusula.
+
+<img src="./docs/screenshots/MainPusula.png" alt="Pusula dashboard" width="820"/>
+
+- **Encrypted at rest.** Credentials are stored with AES-256-GCM in a local SQLite file.
+- **One port.** The API and the dashboard share `20128`.
+- **No account.** Nothing to sign up for; the first run creates the data directory and the encryption key.
+
+<img src="./docs/diagrams/privacy-local.svg" width="100%" alt="Private and local-first: your keys, your machine, your data."/>
+
+<br/>
+
+## ⚡ Quick Start
+
+**Up in three steps.** No build, no config file.
+
+**1) Run it**
 
 ```bash
+npx pusula
+```
+
+Needs Node 22.22.2 or newer (22.x, or 24.x to 26.x). To keep it installed, use `npm install -g pusula` and then run `pusula`.
+
+**2) Connect providers**
+
+Open `http://localhost:20128`, go to **Providers**, and sign in with OAuth, paste an API key, or pick a free tier. Create an API key for each of your clients under **Endpoints**.
+
+**3) Point your tools at it**
+
+Set the base URL to `http://localhost:20128/v1` and use the model name `auto`, or the name of a combo you built.
+
+```bash
+# After connecting at least one provider, `auto` routes across it:
+curl http://localhost:20128/v1/chat/completions \
+  -H "Content-Type: application/json" \
+  -d '{"model":"auto","messages":[{"role":"user","content":"Hello!"}]}'
+
+# List the models your key can reach:
 curl http://localhost:20128/v1/models -H "Authorization: Bearer YOUR_KEY"
 ```
 
-You should see your connected models listed. 🎉 That's it — start coding, and Pusula auto-routes & falls back for you.
-
-If your client cannot send custom headers, Pusula also exposes tokenized compatibility aliases:
-
-```txt
-OpenAI catalog:   http://localhost:20128/api/v1/vscode/YOUR_KEY/
-OpenAI models:    http://localhost:20128/api/v1/vscode/YOUR_KEY/models
-OpenAI chat:      http://localhost:20128/api/v1/vscode/YOUR_KEY/chat/completions
-OpenAI responses: http://localhost:20128/api/v1/vscode/YOUR_KEY/responses
-Ollama chat:      http://localhost:20128/api/v1/vscode/YOUR_KEY/api/chat
-Ollama tags:      http://localhost:20128/api/v1/vscode/YOUR_KEY/api/tags
-```
-
-Use these only for clients that cannot attach `Authorization: Bearer ...`. Header auth remains the preferred mode.
+Full walkthrough: [QUICK-START.md](docs/getting-started/QUICK-START.md) · Trouble installing: [TROUBLESHOOTING.md](docs/guides/TROUBLESHOOTING.md)
 
 <br/>
 
@@ -821,7 +278,7 @@ same process on one port, so there is no separate CLI-only package today.
 
 <div align="center">
 
-# 📧 Community & Help
+## 📧 Community & Help
 
 > Everything happens on GitHub — open an issue or send a pull request.
 

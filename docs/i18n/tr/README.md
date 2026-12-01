@@ -6,98 +6,32 @@
 
 <div align="center">
 
-<img src="../../screenshots/MainPusula.png" alt="Pusula Kontrol Paneli" width="820"/>
+<img src="../../diagrams/readme-compass-hero.svg" width="100%" alt="Pusula. Tek uç nokta. Her sağlayıcı. Rotayı tek bir ibre seçer. npx pusula ile çalıştırın; API ve pano 20128 numaralı bağlantı noktasını paylaşır."/>
 
-<br/>
-<br/>
+# 🧭 Pusula
 
-# 🧭 Pusula — Ücretsiz Yapay Zeka Ağ Geçidi
+**Her yapay zekâ sağlayıcısı için tek uç nokta ve rotayı seçen bir pusula.**
 
-<img src="../../diagrams/readme-hero.svg" width="100%" alt="Pusula — Kodlamaya hiç ara vermeyin. Her yapay zeka aracı → 375 sağlayıcı — 150'den fazlası ücretsiz — tek bir uç nokta üzerinden. Claude Code, Codex, Cursor, Cline, Copilot ve Antigravity'yi otomatik geri dönüşle ÜCRETSİZ Claude / GPT / Gemini'ye bağlayın. RTK + Caveman katmanlı sıkıştırma %15–95 token tasarrufu sağlar (ortalama ~%89) — limitlere takılmazsınız. 375 yapay zeka sağlayıcısı · 150'den fazla ücretsiz katman · ayda ~1,62 milyar ücretsiz token · 20 yönlendirme stratejisi · başlamak için 0 $."/>
-
-</div>
-
-<div align="center">
-
-## 💰 Ayda ~1,62 Milyar Ücretsiz Token
-
-</div>
-
-> Ücretsiz katmanları elle bir araya getirmek zahmetlidir — onlarca SDK, onlarca hız sınırı ve gerçekte ne kadar kotanız olduğuna dair hiçbir fikir yok. Pusula, **34 yinelenen havuz anahtarında 467 ücretsiz katman girdisini** kataloglar ve token başlığını, **yayımlanmış pozitif aylık bütçeye sahip 17 havuz ile modele özel beş Groq sınırından**, ortak havuzları tekilleştirerek hesaplar. Yalnızca bölgesel kimlik doğrulamasından sonra kullanılabilen kotalar (bugün için: ModelScope) ayrı gösterilir; bölgesel kimlik doğrulamasının arkasındaki +~6M hiçbir zaman başlıktaki toplama dahil edilmez. Sonuç kontrol panelinde (`/dashboard/free-tiers`) görünür kalır.
-
-<img src="../../diagrams/free-tier-budget.svg" width="100%" alt="Pusula ücretsiz katman bütçe kartı: ayda düzenli olarak ~1,62 milyar ücretsiz token; kayıt kredileriyle ilk ayda ~2,22 milyara kadar; tek bir uç noktanın arkasında kataloglanmış 467 ücretsiz katman girdisini kapsayan, belgelenmiş 34 yinelenen havuz anahtarından. Ortak havuzları tekilleştiren dürüst hesaplama — yayımlanmış pozitif aylık token bütçesine sahip 17 yinelenen havuz ve modele özel beş Groq sınırı dahil olmak üzere her ortak havuz yalnızca bir kez sayılır; ücretsiz katman kataloğunda 12 sağlayıcı kaçınılacak olarak işaretlenmiştir, böylece kararı siz verirsiniz. Bütçe çubuğunda Mistral 1B, Nara 210M, LLM7 150M, xKiro 150M, Groq 30M (modele özel beş sınır) ve daha küçük havuzlar bulunur; ayrıca ilk ay kayıt kredileri ile kalıcı olarak ücretsiz ve token sınırı olmayan sağlayıcılar, başlıktaki sayıyı hiçbir zaman şişirmemeleri için ayrı gösterilir. Canlı kullanılan/kalan değerleri /dashboard/free-tiers üzerinde."/>
-
-> Canlı `/dashboard/free-tiers` sayfasının animasyonlu özeti. Tam metodoloji (havuz tekilleştirme, kredi katmanları, sağlayıcı koşulları): **[docs/reference/FREE_TIERS.md](docs/reference/FREE_TIERS.md)**.
->
-> <sub>Bu rakamlar doğrudan ücretsiz katman kataloğundan gelir (son düzenleme: 2026-10-19) ve **her iki yönde de değişir** — bir sağlayıcı ücretsiz katmanını sonlandırırsa sayı düşer; yenisi eklenirse yükselir. Yuvarlanarak artırılmış en iyi senaryoyu değil, her zaman kataloğun gerçekten hesapladığı değeri yayımlarız.</sub>
-
-<br/>
-
-<div align="center">
-
-<h3>
-
-⭐ PUSULA para tasarrufu yapmanıza ve işinizi kolaylaştırmanıza yardımcı olduysa repoya yıldız verin.
-
-</h3>
-
-[![Yıldızlar](https://img.shields.io/github/stars/Ferhat-Yasinoglu/pusula?style=social)](https://github.com/Ferhat-Yasinoglu/pusula)
-
-### 💬 Sorular ve destek
-
-[![GitHub Issues](https://img.shields.io/badge/GitHub-Issues-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ferhat-Yasinoglu/pusula/issues)
-
-**Hatalar, özellik istekleri ve sorular → [bir issue açın](https://github.com/Ferhat-Yasinoglu/pusula/issues) · Planlananlar → [ROADMAP.md](../../../ROADMAP.md)**
-
-<br/>
-
-## 🧩 Kullanılabilir
-
-[![npm sürümü](https://img.shields.io/npm/v/pusula?color=cb3837&logo=npm)](https://www.npmjs.com/package/pusula)
-![Aylık NPM](https://img.shields.io/npm/dm/pusula?label=npm/month&color=cb3837&logo=npm)
+[![npm version](https://img.shields.io/npm/v/pusula?color=cb3837&logo=npm)](https://www.npmjs.com/package/pusula)
 [![GHCR](https://img.shields.io/badge/GHCR-ghcr.io%2Fferhat--yasinoglu%2Fpusula-2496ED?logo=docker&logoColor=white)](https://github.com/Ferhat-Yasinoglu/pusula/pkgs/container/pusula)
-[![Lisans: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](../../../LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](../../../LICENSE)
+[![Stars](https://img.shields.io/github/stars/Ferhat-Yasinoglu/pusula?style=social)](https://github.com/Ferhat-Yasinoglu/pusula)
 
-<table>
-  <tr>
-    <td align="right"><b>🚀 Başlangıç</b></td>
-    <td align="center"><a href="#-hızlı-başlangıç">🚀 Hızlı Başlangıç</a></td>
-    <td align="center"><a href="#-daha-fazla-kurulum-yöntemi--docker-bun-kaynak-kod-pnpm-nix-podman">📦 Kurulum</a></td>
-    <td align="center"><a href="#-kur-sağlayıcı-bağla-yönlendir">🆓 İlk istek</a></td>
-  </tr>
-  <tr>
-    <td align="right"><b>💡 Öğrenin</b></td>
-    <td align="center"><a href="#-vaat">💥 Vaat</a></td>
-    <td align="center"><a href="#-neden-pusula">🤔 Neden Pusula?</a></td>
-    <td align="center"><a href="#-pusulayı-farklı-kılan-nedir">🏆 Fark Yaratan Özellikler</a></td>
-  </tr>
-  <tr>
-    <td align="right"><b>⚙️ Özellikler</b></td>
-    <td align="center"><a href="#-kombolar--amiral-gemisi">🎯 Kombolar</a></td>
-    <td align="center"><a href="#-375-ai-sağlayıcısı--153ü-katalogda-ücretsiz-etiketli">🌐 Sağlayıcılar</a></td>
-    <td align="center"><a href="#-tam-cli--a2a-ve-mcp">🔌 CLI ve MCP</a></td>
-  </tr>
-  <tr>
-    <td align="right"></td>
-    <td align="center"><a href="#%EF%B8%8F-tokenlardan-1595-tasarruf-edin--otomatik-olarak">🗜️ Sıkıştırma</a></td>
-    <td align="center"><a href="#%EF%B8%8F-pusula-nerede-çalışır--her-yerde">🖥️ Nerede Çalışır?</a></td>
-    <td align="center"><a href="#-gizli-ve-önce-yerel-local-first">🔒 Gizli</a></td>
-  </tr>
-  <tr>
-    <td align="right"><b>👀 Görün</b></td>
-    <td align="center"><a href="#-uyumlu-clilar-ve-kodlama-ajanları">🤖 Uyumlu CLI'lar</a></td>
-    <td align="center"><a href="#-topluluk-ve-yardım">💬 Topluluk ve Yardım</a></td>
-    <td align="center"><a href="#-katkıda-bulunma">👥 Katkıda Bulunma</a></td>
-  </tr>
-  <tr>
-    <td align="right"><b>📦 Proje</b></td>
-    <td align="center"><a href="#%EF%B8%8F-teknoloji-yığını">🛠️ Teknoloji Yığını</a></td>
-    <td align="center"><a href="#-dokümantasyon">📖 Belgeler</a></td>
-    <td align="center"><a href="#-lisans">📄 Lisans</a></td>
-  </tr>
-</table>
+[Web sitesi](https://pusula.fyajan.com/landing) · [Belgeler](https://pusula.fyajan.com/docs) · [Hızlı başlangıç](#quick-start) · [Yol haritası](../../../ROADMAP.md) · [Sorunlar](https://github.com/Ferhat-Yasinoglu/pusula/issues)
 
 </div>
+
+Claude Code, Codex, Cursor ve diğer araçlarınızı olduğu gibi bırakın. Temel URL'lerini Pusula'ya yöneltin; her istek 375 sağlayıcı arasında yönlendirilir (157'sinin ücretsiz katmanı var ya da anahtar gerektirmiyor) ve biri çöktüğünde ya da hız sınırına takıldığında otomatik olarak yedeğe geçilir.
+
+```bash
+npx pusula
+```
+
+API ve pano tek bağlantı noktasında açılır: `http://localhost:20128`.
+
+|      375 sağlayıcı      | 157 ücretsiz katman ya da anahtarsız | 20 yönlendirme stratejisi  |          16 etken           |    37 CLI ve ajan     |    110 araçlı MCP sunucusu    |
+| :---------------------: | :----------------------------------: | :------------------------: | :-------------------------: | :-------------------: | :---------------------------: |
+| tek bir `/v1` arkasında |            aynı katalogda            | ya da kendinizinkini kurun | her `auto` isteğini puanlar | hazır yapılandırılmış | stdio · SSE · streamable HTTP |
 
 <div align="center">
   <b>🌐 4 dilde</b>
@@ -109,609 +43,134 @@
 </div>
 
 <br/>
-<br/>
 
-<div align="center">
+## 045° · Ağ — her isteğin kendi rotası
 
-## 🆓 Kur, sağlayıcı bağla, yönlendir
+Pusula harekete geçmeden önce haritayı okur: her istek puanlanır, en iyi rotadan gönderilir ve bir yol kapandığında kendiliğinden yedeğe geçer.
 
-</div>
-
-<img src="../../diagrams/works-zero-config.svg" width="100%" alt="Önce bağlayın, sonra yönlendirin. Üç adım: 1. Kurun ve başlatın — npm i -g pusula, ardından pusula komutunu çalıştırıp localhost:20128 adresini açın. 2. Bir sağlayıcı bağlayın — Pano → Providers, kendi hesabınızla ya da API anahtarınızla; sağlayıcının koşullarını ve limitlerini gözden geçirin. 3. Aracınızı kullanın — aracı http://localhost:20128/v1 adresine yönlendirin ve modeli auto yapın; auto, uygun bağlantılarınız arasında geri dönüşlü yönlendirme yapar; erişilebilirlik ve sağlayıcı limitleri yine geçerlidir."/>
-
-```bash
-# Kurun ve başlatın — pano ve API http://localhost:20128 adresinde
-npm install -g pusula
-pusula
-```
-
-```bash
-# En az bir sağlayıcı bağladıktan sonra (Pano → Sağlayıcılar), `auto` onun üzerinden yönlendirir:
-curl http://localhost:20128/v1/chat/completions \
-  -H "Content-Type: application/json" \
-  -d '{"model":"auto","messages":[{"role":"user","content":"Hello!"}]}'
-```
-
-<sub>Belirli bir arka ucu mu tercih ediyorsunuz? Onu doğrudan `<alias>/<model>` biçiminde çağırın (takma adlar [docs/reference/PROVIDER_REFERENCE.md](docs/reference/PROVIDER_REFERENCE.md) sayfasında listelenir). Ardından `auto`'ya geçin ve seçimi Pusula'ya bırakın.</sub>
-
-<sub>📦 **Python, Node.js, PHP ve cURL** için kopyala-yapıştır hızlı başlangıç betikleri → [`examples/quickstart/`](../../../examples/quickstart/)</sub>
+<img src="../../diagrams/tier-cascade.svg" width="100%" alt="İstek akışı: IDE'niz veya CLI'niz tek bir yerel uç noktayı, http://localhost:20128/v1 adresini çağırır. Pusula yönlendiricisi, sağlıklı bir hedef kaldığı sürece dört sağlayıcı katmanı arasında geçiş yapabilir: abonelik, API anahtarı, ucuz ve ücretsiz."/>
 
 <br/>
 
-<div align="center">
+## 090° · Katalog — 375 sağlayıcı, tek katalog
 
-# 💥 Vaat
+Büyük laboratuvarlardan ücretsiz katmanlara; sohbet ve kodlama, web araması, web getirme, gömme ve video. 157'sinin ücretsiz katmanı var ya da anahtar gerektirmiyor; 4'ü yerel CLI köprüsü.
 
-</div>
+Ücretsiz katmanlar toplamda **ayda ~1,62 milyar ücretsiz token** eder. Pusula **34 yinelenen havuz anahtarında 467 ücretsiz katman girdisini** kataloglar ve paylaşılan her havuzu bir kez sayar; yalnızca bölgesel kimlik doğrulamasından sonra açılan kotalar ayrı gösterilir (bölgesel kimlik doğrulamasının ardında +~6M) ve başlık rakamına hiçbir zaman eklenmez. Canlı rakam panoda `/dashboard/free-tiers` sayfasındadır; yöntem [FREE_TIERS.md](docs/reference/FREE_TIERS.md) belgesindedir.
 
-<img src="../../diagrams/promise-pillars.svg" width="100%" alt="Vaat — Tek bir uç nokta ve 375 sağlayıcı. Sağlıklı başka bir hedef bulunduğu sürece otomatik geri dönüş yönlendirmeyi sürdürür. Altı temel ilke: 375 sağlayıcı arasında dayanıklı geri dönüş · uygun iş yüklerinde %95'e varan token tasarrufu · 150'den fazla ücretsiz katman ve 51 yinelenen/anahtarsız, sonsuza dek ücretsiz sağlayıcıyla başlamak için 0 $ · tek yapılandırmayla 37 CLI/ajan entegrasyonu · /v1 adresinde OpenAI, Claude, Gemini ve Responses API uyumluluğu · devre kesiciler, TLS gizliliği, 110 araçlı MCP, A2A, bellek, koruma kalkanları, değerlendirmeler ve 7.900'den fazla takip edilen test dosyasında 56.000'den fazla statik test bildirimi dahil üretim kontrolleri."/>
+<img src="../../diagrams/free-tier-budget.svg" width="100%" alt="Ücretsiz katman bütçe kartı: ayda yaklaşık 1,62 milyar ücretsiz token, paylaşılan her havuz bir kez sayılır; kullanılan ve kalan miktarlar panoda canlı görünür."/>
 
-<br/>
-<br/>
-
-<div align="center">
-
-# 🤔 Neden Pusula?
-
-</div>
-
-<img src="../../diagrams/why-pain-fix.svg" width="100%" alt="Neden Pusula — 10 panoyu, ölü API anahtarlarını ve sürpriz faturaları dengelemeyi bırakın. On günlük sorun ve çözümleri: kullanılmayan kota sona eriyor → abonelikleri maksimize edin; kodlama sırasında hız limitleri → 4 katmanlı otomatik geri dönüş (Abonelik → API → Ucuz → Ücretsiz); araç çıktıları token yakıyor → RTK + Caveman sıkıştırma (%15–95); pahalı API'ler → maliyet optimize edilmiş yönlendirme; her aracın kendi kurulumu → tek uç nokta, tek pano; yapay zeka engellendi → 3 seviyeli proxy + TLS gizliliği; ölü anahtarlar → 3 katmanlı esneklik (devre kesiciler, anahtar soğutma, model kilitleme); tek aboneliği paylaşan ekip → adil paylaşımlı kotalara sahip anahtar havuzları; birinin bulutu üzerinden istemler → AES-256-GCM şifreli anahtarlarla yerel öncelikli; harcama görünürlüğü yok → canlı analizler (kullanım, kota, tasarruf, p95 gecikme)."/>
-
-<div align="center">
-
-<img src="../../diagrams/tier-cascade.svg" width="100%" alt="Pusula istek akışı: IDE'niz veya CLI'ınız (Claude Code, Cursor, Cline…) tek bir yerel uç noktayı (http://localhost:20128/v1) çağırır; Pusula Akıllı Yönlendirici (RTK + Caveman sıkıştırma, 20 yönlendirme stratejisi, devre kesiciler, TLS gizliliği, MCP, A2A, koruma kalkanları), uygun sağlıklı bir hedef kaldığı sürece 4 sağlayıcı katmanı arasında geri dönüş yapabilir — Katman 1 Abonelik, Katman 2 API Anahtarı, Katman 3 Ucuz ve Katman 4 Ücretsiz."/>
-
-</div>
+Her sağlayıcı, modelleri ve kimlik doğrulama türüyle: [PROVIDER_REFERENCE.md](docs/reference/PROVIDER_REFERENCE.md).
 
 <br/>
 
-<div align="center">
+## 135° · Yönlendirme — okuyabileceğiniz yönlendirme
 
-## 🎯 Kombolar — Amiral Gemisi
+Bir kombo, bir model listesi ile bir stratejiden oluşur. Modeli `auto` yapın; Pusula önündeki istek için her adayı puanlar. Başka bir strateji seçerseniz sırayı siz belirlersiniz.
 
-</div>
+- **20 yönlendirme stratejisi.** Her biri farklı bir soruyu yanıtlar: en ucuz, en hızlı, en çok kotası kalan, en geniş bağlam ya da konuyu tartışarak karara bağlayan bir panel.
+- **`auto` bir adayı nasıl puanlar: 16 etken.** Her etken, istek başına canlı veriden ölçülür; ağırlıklar her birinin ne kadar oy kullanacağını belirler ve kombo başına yeniden ayarlanabilir.
 
-<img src="../../diagrams/strategies-grid.svg" width="100%" alt="Pusula'nın 20 kombo yönlendirme stratejisinden 18'i için animasyonlu örnekler — her biri için bir kutucuk: priority, fill-first, weighted, round-robin, p2c, least-used, random, strict-random, cost-optimized, headroom, reset-window, reset-aware, context-relay, context-optimized, lkgp, auto, fusion, pipeline. cache-optimized ve quota-weighted aşağıdaki tabloda açıklanmıştır."/>
+<img src="../../diagrams/strategies-grid.svg" width="100%" alt="Yönlendirme stratejisi akışları: priority, fill-first, weighted, round-robin ve diğerleri; her biri bir isteğin hedefleri arasında izlediği yol olarak çizilmiştir."/>
 
-> Bir **kombo**, Pusula'nın **otomatik olarak** yönlendirme yaptığı model zinciridir. Kota bittiğinde, bir sağlayıcı hata verdiğinde ya da maliyetler fırladığında kombo, uygun ve sağlıklı bir sonraki modele geçebilir. 🛡️
-
-### ⚡ Sıfır yapılandırma — sadece `auto` kullanın
-
-Oluşturulacak bir kombo yok. Modelinizi `auto` (veya bir varyantı) olarak ayarlayın; Pusula bağlı sağlayıcılarınızdan canlı olarak puanlanan sanal bir kombo oluşturur:
-
-<table>
-  <tr><th align="left">Model ID</th><th align="left">Neyi optimize eder</th></tr>
-  <tr><td align="left" nowrap><code>auto</code></td><td align="left">🎯 Dengeli varsayılan (LKGP — son başarılı sağlayıcınıza sadık kalır)</td></tr>
-  <tr><td align="left" nowrap><code>auto/coding</code></td><td align="left">🧑‍💻 Kod üretimi için kalite öncelikli ağırlıklar</td></tr>
-  <tr><td align="left" nowrap><code>auto/fast</code></td><td align="left">⚡ Öncelikli olarak en düşük gecikme süresi</td></tr>
-  <tr><td align="left" nowrap><code>auto/cheap</code></td><td align="left">💰 Öncelikli olarak token başına en ucuz model</td></tr>
-  <tr><td align="left" nowrap><code>auto/offline</code></td><td align="left">🔋 Öncelikli olarak en fazla kota / hız sınırı payı olan model</td></tr>
-  <tr><td align="left" nowrap><code>auto/smart</code></td><td align="left">🔭 Kalite öncelikli + daha iyi modeller keşfetmek için %10 keşif payı</td></tr>
-  <tr><td align="left" nowrap><code>auto/lkgp</code></td><td align="left">📌 Son başarılı sağlayıcıya açıkça bağlı kalır (last-known-good-provider)</td></tr>
-  <tr><td align="left" nowrap><code>auto/chaos</code></td><td align="left">🧪 Aynı istemi en kararlı bağlı modellere paralel gönderir ve tüm yanıtları akış halinde geri döndürür (hakem yok)</td></tr>
-</table>
-
-##
-
-### 🔀 Veya kendinizinkini oluşturun — 20 yönlendirme stratejisi
-
-Tüm **20** strateji — kombo adımı başına karıştırın ve eşleştirin:
-
-<table>
-  <tr>
-    <th>#</th>
-    <th align="left">Strateji</th>
-    <th align="left">Ne yapar</th>
-  </tr>
-  <tr>
-    <td align="center">1</td>
-    <td nowrap><code>priority</code></td>
-    <td>İlk hedeften sıralı liste — sonrakine geçmeden önce her birini tüketir 🥇</td>
-  </tr>
-  <tr>
-    <td align="center">2</td>
-    <td nowrap><code>fill-first</code></td>
-    <td>Devam etmeden önce her hedefin kotasını tamamen doldurur</td>
-  </tr>
-  <tr>
-    <td align="center">3</td>
-    <td nowrap><code>weighted</code></td>
-    <td>Hedef başına ağırlığa göre ağırlıklı rastgele seçim</td>
-  </tr>
-  <tr>
-    <td align="center">4</td>
-    <td nowrap><code>round-robin</code></td>
-    <td>Hedefler arasında sırayla döner</td>
-  </tr>
-  <tr>
-    <td align="center">5</td>
-    <td nowrap><code>p2c</code></td>
-    <td>İki seçenekli güç (power-of-two-choices) rastgele yük dengeleme</td>
-  </tr>
-  <tr>
-    <td align="center">6</td>
-    <td nowrap><code>least-used</code></td>
-    <td>Mevcut yükü en düşük olan hedefi seçer</td>
-  </tr>
-  <tr>
-    <td align="center">7</td>
-    <td nowrap><code>random</code></td>
-    <td>Tekdüze rastgele seçim (tekilleştirilmiş)</td>
-  </tr>
-  <tr>
-    <td align="center">8</td>
-    <td nowrap><code>strict-random</code></td>
-    <td>Karıştırılmış deste — yeniden karıştırmadan önce her hedefi bir kez kullanır 🎲</td>
-  </tr>
-  <tr>
-    <td align="center">9</td>
-    <td nowrap><code>cost-optimized</code></td>
-    <td>Canlı katalog fiyatlandırması üzerinden istek başına maliyeti ($) en aza indirir 💸</td>
-  </tr>
-  <tr>
-    <td align="center">10</td>
-    <td nowrap><code>headroom</code></td>
-    <td>En çok kalan kotası olan hedefi seçer</td>
-  </tr>
-  <tr>
-    <td align="center">11</td>
-    <td nowrap><code>quota-weighted</code></td>
-    <td>Kotası tükenmiş hesapları atlar, kalanlar arasından kalan kota ÷ işlemdeki yük oranıyla orantılı seçim yapar; süren konuşmalar aynı hesapta kalır</td>
-  </tr>
-  <tr>
-    <td align="center">12</td>
-    <td nowrap><code>reset-window</code></td>
-    <td>Kota penceresi en erken sıfırlanacak hedefi tercih eder</td>
-  </tr>
-  <tr>
-    <td align="center">13</td>
-    <td nowrap><code>reset-aware</code></td>
-    <td>Kota sıfırlama süresine göre sıralar — kısa pencereler önce 📊</td>
-  </tr>
-  <tr>
-    <td align="center">14</td>
-    <td nowrap><code>context-relay</code></td>
-    <td>Uzun konuşmalarda bağlamı hedefler arasında devreder 🧠</td>
-  </tr>
-  <tr>
-    <td align="center">15</td>
-    <td nowrap><code>context-optimized</code></td>
-    <td>Mevcut bağlam boyutu için en uygun modeli seçer</td>
-  </tr>
-  <tr>
-    <td align="center">16</td>
-    <td nowrap><code>cache-optimized</code></td>
-    <td>Her yeniden kullanılabilir istem önekini aynı hesaba sabitler — istem önbelleği (prompt-cache) isabetlerini maksimize eder 🎯</td>
-  </tr>
-  <tr>
-    <td align="center">17</td>
-    <td nowrap><code>lkgp</code></td>
-    <td>Son Bilinen İyi Yol (Last-Known-Good Path) — son başarılı sağlayıcıya bağlı kalır, ardından kurallara döner</td>
-  </tr>
-  <tr>
-    <td align="center">18</td>
-    <td nowrap><code>auto</code></td>
-    <td>Tüm bağlantılar arasında 16 faktörlü canlı puanlama 🤖</td>
-  </tr>
-  <tr>
-    <td align="center">19</td>
-    <td nowrap><code>fusion</code></td>
-    <td>Bir model paneline paralel dağıtır + bir hakem model tek bir nihai yanıt sentezler 🧬</td>
-  </tr>
-  <tr>
-    <td align="center">20</td>
-    <td nowrap><code>pipeline</code></td>
-    <td>Adımları birbirine bağlar — her hedefin çıktısı sonrakini besler 🔗</td>
-  </tr>
-</table>
-
-<sub>Auto-Combo motoru her adayı **16 faktör** üzerinden puanlar (sağlık, kota, maliyet, gecikme, göreve uygunluk, kalite, oturum uygunluğu…) — bkz. [`docs/routing/AUTO-COMBO.md`](docs/routing/AUTO-COMBO.md).</sub>
-
-##
-
-### 🧱 Dayanıklılık yerleşiktir (3 bağımsız katman)
-
-<img src="../../diagrams/resilience-layers.svg" width="100%" alt="Pusula dayanıklılığı — kendi kendini onaran 3 bağımsız katman; her arızaya doğru katman. Katman 1, sağlayıcı devre kesicisi (tüm sağlayıcı): yalnızca 408/500/502/503/504 durumlarında açılır; eşikler OAuth 8× / API anahtarı 12×; 60 sn / 30 sn sonra HALF-OPEN deneme isteğine geçer (yerel 2× / 15 sn profili tanımlı ama henüz bağlanmadı); tembel kurtarma; devre OPEN iken kombo bir sonraki sağlayıcıya yönlendirir. Katman 2, bağlantı soğuması (tek anahtar/hesap): taban süre OAuth için 5 sn, API anahtarı için 3 sn; eşzamanlı istek yığılmasına (thundering herd) karşı korumalı ×2 üstel geri çekilme; 429 yanıtlarında Retry-After dikkate alınır; başarılı istek tüm hata durumunu temizler; soğumadaki anahtar atlanırken kardeş anahtarlar hizmet vermeyi sürdürür. Katman 3, model kilidi (tek model): modele özel 429, yerel 404 veya mod reddi yalnızca o modeli kilitler — asla tüm bağlantıyı değil. Kalıcı durumlar (yasaklı, süresi dolmuş, kredisi tükenmiş) soğuma değildir; operatörün müdahalesini bekler."/>
-
-<sub>📖 [Auto-Combo Motoru](docs/routing/AUTO-COMBO.md) · [Dayanıklılık Kılavuzu](docs/architecture/RESILIENCE_GUIDE.md)</sub>
+Strateji tablosu ve puanlama ağırlıkları: [AUTO-COMBO.md](docs/routing/AUTO-COMBO.md).
 
 <br/>
 
-<div align="center">
+## 180° · Dayanıklılık — tek bir bozuk anahtar bir sağlayıcıyı düşürmemeli
 
-## 🏆 Pusula'yı Farklı Kılan Nedir
+Hatalar, onları açıklayan en küçük kapsamda yalıtılır. Hız sınırına takılan bir model yalnızca o modeli kilitler, bozuk bir anahtar yalnızca o bağlantıyı bekletir; sağlayıcının tamamı ise ancak yinelenen sunucu hatalarından sonra devre dışı bırakılır.
 
-</div>
+| Bağlantı profili | Devre kesici şu kadar hatadan sonra açılır | Yeniden deneme süresi |
+| ---------------- | -----------------------------------------: | --------------------: |
+| OAuth            |                                     8 hata |                 60 sn |
+| API anahtarı     |                                    12 hata |                 30 sn |
+| Yerel            |                                     2 hata |                 15 sn |
 
-<img src="../../diagrams/comparison-table.svg" width="100%" alt="Pusula'yı farklı kılan nedir — 9router, OpenRouter, CLIProxyAPI ve LiteLLM ile 13 yetenek üzerinden karşılaştırılan, tarihli bir özellik anlık görüntüsü. Pusula: 375 sağlayıcı, 150'den fazla yerleşik ücretsiz katman, 20 yönlendirme stratejisi, 12 motorlu token sıkıştırma, 110 araçlı yerleşik MCP sunucusu, A2A ajan protokolü, kalıcı bellek, koruma kalkanları, bulut ajanları, TLS parmak izi gizliliği, Masaüstü/Termux/PWA ve 4 arayüz dili (İngilizce, Türkçe, Almanca, Farsça). Pusula MIT lisanslıdır ve kendi sunucunuzda barındırılabilir. Rakiplerin yetenekleri ve sayıları değişebilir; bağlantılı metodolojiye bakın."/>
+Her varsayılan ortam değişkenleriyle değiştirilebilir: [RESILIENCE_GUIDE.md](docs/architecture/RESILIENCE_GUIDE.md).
 
-<sub>📊 Tam metodoloji ve özellik bazında detay vs 9router, OpenRouter, CLIProxyAPI &amp; LiteLLM → [`docs/comparison/PUSULA_VS_ALTERNATIVES.md`](docs/comparison/PUSULA_VS_ALTERNATIVES.md)</sub>
-
-<br/>
-
-<div align="center">
-
-## 🤖 Uyumlu CLI'lar ve Kodlama Ajanları
-
-> Tek bir yapılandırma — `http://localhost:20128/v1` — ile **tüm** yapay zekâ IDE'leri veya CLI'ları ücretsiz ve düşük maliyetli modellerde çalışır.
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="76"><a href="https://github.com/anthropics/claude-code"><img src="../../../public/providers/claude.svg" width="40" alt="Claude Code"/><br/><sub><b>Claude Code</b></sub><br/><sub>                           </sub></a></td>
-    <td align="center" width="76"><a href="https://github.com/openai/codex"><img src="../../../public/providers/codex.svg" width="40" alt="Codex CLI"/><br/><sub><b>Codex CLI</b></sub><br/><sub>                           </sub></a></td>
-    <td align="center" width="76"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/cline.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/cline.svg" width="40" alt="Cline"/></picture><br/><sub><b>Cline</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><a href="https://github.com/Kilo-Org/kilocode"><img src="../../../public/providers/cli-generic.svg" width="40" alt="Kilo Code"/><br/><sub><b>Kilo Code</b></sub><br/><sub>                           </sub></a></td>
-    <td align="center" width="76"><a href="https://docs.roocode.com/"><img src="../../../public/providers/roocode.svg" width="40" alt="Roo Code"/><br/><sub><b>Roo Code</b></sub><br/><sub>                           </sub></a></td>
-    <td align="center" width="76"><img src="../../../public/providers/continue.svg" width="40" alt="Continue"/><br/><sub><b>Continue</b></sub><br/><sub>                           </sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="76"><img src="../../../public/providers/cli-generic.svg" width="40" alt="Aider"/><br/><sub><b>Aider</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="../../../public/providers/cli-generic.svg" width="40" alt="ForgeCode"/><br/><sub><b>ForgeCode</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="../../../public/providers/cli-generic.svg" width="40" alt="jcode"/><br/><sub><b>jcode</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="../../../public/providers/deepseek.svg" width="40" alt="DeepSeek TUI"/><br/><sub><b>DeepSeek TUI</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="../../../public/providers/cli-generic.svg" width="40" alt="CodeWhale"/><br/><sub><b>CodeWhale</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><a href="https://github.com/anomalyco/opencode"><img src="../../../public/providers/cli-generic.svg" width="40" alt="OpenCode"/><br/><sub><b>OpenCode</b></sub><br/><sub>                           </sub></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="76"><img src="../../../public/providers/cli-generic.svg" width="40" alt="Factory Droid"/><br/><sub><b>Factory Droid</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="../../../public/providers/copilot.svg" width="40" alt="GitHub Copilot CLI"/><br/><sub><b>Copilot CLI</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="../../../public/providers/cursor.svg" width="40" alt="Cursor CLI"/><br/><sub><b>Cursor CLI</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="../../../public/providers/cli-generic.svg" width="40" alt="Smelt"/><br/><sub><b>Smelt</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="../../../public/providers/cli-generic.svg" width="40" alt="Pi (pi-coding-agent)"/><br/><sub><b>Pi</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="../../../public/providers/grok.svg" width="40" alt="Grok Build (xAI)"/><br/><sub><b>Grok Build</b></sub><br/><sub>                           </sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="76"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/nousresearch.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/nousresearch.svg" width="40" alt="Hermes Agent (Nous Research)"/></picture><br/><sub><b>Hermes Agent</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="../../../public/providers/openclaw.svg" width="40" alt="OpenClaw"/><br/><sub><b>OpenClaw</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/goose.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/goose.svg" width="40" alt="Goose"/></picture><br/><sub><b>Goose</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="../../../public/providers/cli-generic.svg" width="40" alt="Open Interpreter"/><br/><sub><b>Open Interpreter</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="../../../public/providers/cli-generic.svg" width="40" alt="Warp AI"/><br/><sub><b>Warp AI</b></sub><br/><sub>                           </sub></td>
-  </tr>
-</table>
-</div>
-
-<div align="center">
-<b>＋ ayrıca şunlarla da çalışır:</b> · Agent Deck · Crush · Zed · Qwen Code · Oh My Pi · Letta CLI · Prime Agent · 5dive · Kiro / Antigravity (MITM üzerinden) · <b>OpenAI uyumlu herhangi bir araç</b>
-</div>
-
-<sub>📖 37 aracın tümü için araç bazında kurulum (27 CLI Code + 10 CLI Agent) → [`docs/reference/CLI-TOOLS.md`](docs/reference/CLI-TOOLS.md) · 🧩 OpenCode eklentisi → [`@pusula/opencode-plugin`](../../../@pusula/opencode-plugin/README.md) (paketle birlikte gelir; `pusula setup opencode`)</sub>
-
-</div>
+<img src="../../diagrams/resilience-layers.svg" width="100%" alt="Üç dayanıklılık katmanı: sağlayıcı devre kesicisi, bağlantı başına bekleme süresi ve model başına kilit; her birinin kendi kapsamı vardır."/>
 
 <br/>
 
-**Desteklenen herhangi bir CLI'ı Pusula üzerinden tek komutla başlatın** — hiçbir yapılandırma dosyası yazılmaz,
-kimlik bilgileri işlem bazında enjekte edilir, Qwen/Gemini geçici ve yalıtılmış bir ana dizin kullanır:
+## 225° · Araçlar — elinizdeki araçları koruyun
 
-```bash
-pusula run claude   --model openai/gpt-5.4          # Claude Code
-pusula run codex    --model glm/glm-5.2             # OpenAI Codex CLI
-pusula run aider    --model glm/glm-5.2 -- --message "reply OK"
-pusula run goose    --model glm/glm-5.2
-pusula run opencode --model glm/glm-5.2 -- run "reply OK"
-pusula run qwen     --model glm/glm-5.2 -- -p "reply OK"
-pusula run gemini   --model glm/glm-5.2 -- --skip-trust -p "reply OK"
-
-# Veya sağlayıcı+modeli etkileşimli olarak seçip aracın kendi yapılandırmasını yazın:
-pusula configure codex          # ayrıca: claude opencode qwen aider goose gemini cline continue kilo
-```
-
-Her komut etkin uzak bağlama (`pusula connect <host>`) uyar; `--dry-run`,
-çalıştırmadan tam ortam değişkenlerini/argümanları önizler ve `--api-key-env NAME`, gizli bilgileri
-kabuk geçmişinizin dışında tutar. → [CLI Entegrasyonları](docs/guides/CLI-INTEGRATIONS.md)
-
-<br/>
-
-<div align="center">
-
-## 🌐 375 AI Sağlayıcısı — 153'ü Katalogda Ücretsiz Etiketli
-
-</div>
-
-> Standart sohbet, medya, arama, yerel, bulut ajanı ve sistem koleksiyonlarında **375 kayıtlı sağlayıcı** bulunuyor; bunların **153'ü `hasFree: true` keşif meta verisi taşıyor**. Sohbet modeli kayıt defteri **statik modeli olan 239 sağlayıcıyı / 3.059 farklı sağlayıcı-model çiftini / 1.476 farklı model kimliğini** kapsıyor; ayrı ücretsiz kullanım bütçesi kataloğunda ise **model başına 467 satır**, **34 yinelenen havuz** ve **51 yinelenen/anahtarsız, sonsuza kadar ücretsiz sağlayıcı** bulunuyor. Bunlar bilerek farklı tutulan paydalardır; tanımlar ve havuz tekilleştirmeli hesaplamalar [Sağlayıcı Referansı](docs/reference/PROVIDER_REFERENCE.md) ve [Ücretsiz Katmanlar](docs/reference/FREE_TIERS.md) sayfalarında yer alır.
-
-<div align="center">
-
-### 🏢 Tüm büyük laboratuvarlar — tek bir uç nokta üzerinden
-
-<table>
-  <tr>
-    <td align="center" width="80"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/openai.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/openai.svg" width="40" alt="OpenAI"/></picture><br/><sub>OpenAI</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/claude-color.svg" width="40" alt="Anthropic"/><br/><sub>Anthropic</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/gemini-color.svg" width="40" alt="Gemini"/><br/><sub>Gemini</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/grok.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/grok.svg" width="40" alt="xAI Grok"/></picture><br/><sub>xAI Grok</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/deepseek-color.svg" width="40" alt="DeepSeek"/><br/><sub>DeepSeek</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/mistral-color.svg" width="40" alt="Mistral"/><br/><sub>Mistral</sub><br/><sub>                           </sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/qwen-color.svg" width="40" alt="Qwen"/><br/><sub>Qwen</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/meta-color.svg" width="40" alt="Meta Llama"/><br/><sub>Meta Llama</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/groq.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/groq.svg" width="40" alt="Groq"/></picture><br/><sub>Groq</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/nvidia-color.svg" width="40" alt="NVIDIA"/><br/><sub>NVIDIA</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/minimax-color.svg" width="40" alt="MiniMax"/><br/><sub>MiniMax</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/cohere-color.svg" width="40" alt="Cohere"/><br/><sub>Cohere</sub><br/><sub>                           </sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/perplexity-color.svg" width="40" alt="Perplexity"/><br/><sub>Perplexity</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/huggingface-color.svg" width="40" alt="Hugging Face"/><br/><sub>HuggingFace</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/together-color.svg" width="40" alt="Together"/><br/><sub>Together</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/fireworks-color.svg" width="40" alt="Fireworks"/><br/><sub>Fireworks</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/cloudflare-color.svg" width="40" alt="Cloudflare"/><br/><sub>Cloudflare</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/baidu-color.svg" width="40" alt="Baidu"/><br/><sub>Baidu</sub><br/><sub>                           </sub></td>
-  </tr>
-</table>
-
-<sub>…ve 350'den fazlası — her simge doğrudan kontrol panelinin sağlayıcı kataloğundan yüklenir. 📖 [Sağlayıcı Referansı](docs/reference/PROVIDER_REFERENCE.md)</sub>
-
-<br/>
-
-### 🆓 Sonsuza Kadar Ücretsiz — $0, kart gerekmez
-
-<table>
-  <tr>
-    <td align="center" width="150"><img src="../../../public/providers/cli-generic.svg" width="42" alt="OpenCode Zen"/><br/><b>OpenCode Zen</b><br/><sub>DeepSeek V4, Nemotron 3<br/>Token sınırı yok</sub></td>
-    <td align="center" width="150"><img src="../../../public/providers/cli-generic.svg" width="42" alt="Kilo Code"/><br/><b>Kilo Code</b><br/><sub>Otomatik yönlendirici, Tencent Hy3<br/>Sonsuza kadar ücretsiz</sub></td>
-    <td align="center" width="150"><img src="../../../public/providers/requesty.svg" width="42" alt="Requesty"/><br/><b>Requesty</b><br/><sub>GPT-OSS 120B, Nemotron<br/>Sonsuza kadar ücretsiz</sub></td>
-    <td align="center" width="150"><img src="../../../public/providers/zhipu.svg" width="42" alt="Z.AI GLM"/><br/><b>Z.AI GLM</b><br/><sub>GLM-4.7 / 4.5-Flash<br/>Sonsuza kadar ücretsiz</sub></td>
-    <td align="center" width="150"><img src="../../../public/providers/baidu.svg" width="42" alt="Baidu ERNIE"/><br/><b>Baidu ERNIE</b><br/><sub>ERNIE 4.0<br/>Sonsuza kadar ücretsiz</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="150"><img src="../../../public/providers/pollinations.svg" width="42" alt="Pollinations"/><br/><b>Pollinations</b><br/><sub>GPT, DeepSeek, Grok, Mistral<br/>Anahtar gerekmez</sub></td>
-    <td align="center" width="150"><img src="../../../public/providers/cloudflare.svg" width="42" alt="Cloudflare AI"/><br/><b>Cloudflare AI</b><br/><sub>Llama 3.3, Qwen, GLM, Kimi<br/>Günde 10K nöron</sub></td>
-    <td align="center" width="150"><img src="../../../public/providers/nvidia.svg" width="42" alt="NVIDIA NIM"/><br/><b>NVIDIA NIM</b><br/><sub>Kimi, GLM, DeepSeek<br/>Ücretsiz ~40 RPM</sub></td>
-    <td align="center" width="150"><img src="../../../public/providers/openrouter.svg" width="42" alt="OpenRouter"/><br/><b>OpenRouter</b><br/><sub>:free modeller<br/>+$10 → daha yüksek RPM</sub></td>
-  </tr>
-</table>
-
-📖 Makine tarafından okunabilir tam katalog → [`docs/reference/PROVIDER_REFERENCE.md`](docs/reference/PROVIDER_REFERENCE.md)
-
-<br/>
-</div>
-
-<div align="center">
-
-## 🖥️ Pusula Nerede Çalışır — Her Yerde
-
-</div>
-
-> Aynı uygulama, sizin makineniz, sizin kurallarınız. Global npm kurulumundan Termux aracılığıyla **telefonunuza** kadar.
-
-<table>
-  <tr><th align="left">Platform</th><th align="left">Kurulum</th><th align="left">Öne Çıkanlar</th></tr>
-  <tr><td align="left" nowrap>📦 <b>npm (global)</b></td><td align="left" nowrap><code>npm install -g pusula</code></td><td align="left">Tek komut, her işletim sistemi</td></tr>
-  <tr><td align="left" nowrap>🐳 <b>Docker</b></td><td align="left" nowrap><code>docker run … ghcr.io/ferhat-yasinoglu/pusula</code></td><td align="left">Çoklu mimari desteği: <b>AMD64 + ARM64</b></td></tr>
-  <tr><td align="left" nowrap>🖥️ <b>Masaüstü (Electron)</b></td><td align="left" nowrap><code>npm run electron:build</code></td><td align="left">Yerel pencere + sistem tepsisi — <b>Windows / macOS / Linux</b></td></tr>
-  <tr><td align="left" nowrap>💪 <b>ARM</b></td><td align="left" nowrap>yerel <code>arm64</code></td><td align="left">Raspberry Pi, ARM sunucuları, Apple Silicon</td></tr>
-  <tr><td align="left" nowrap>📱 <b>Android (Termux)</b></td><td align="left" nowrap><code>pkg install nodejs && npx -y pusula</code></td><td align="left"><b>Telefonunuzda</b> 7/24 çalışır, root gerektirmez</td></tr>
-  <tr><td align="left" nowrap>📲 <b>PWA</b></td><td align="left" nowrap>"Ana Ekrana Ekle"</td><td align="left">Bağımsız uygulama penceresi, çevrimdışı sayfası, tarayıcıdan kurulabilir</td></tr>
-  <tr><td align="left" nowrap>🧩 <b>OpenCode eklentisi</b></td><td align="left" nowrap><code>pusula setup opencode</code></td><td align="left">Paketle gelen <code>@pusula/opencode-plugin</code> eklentisini OpenCode'a kurar</td></tr>
-  <tr><td align="left" nowrap>🛠️ <b>Kaynak koddan</b></td><td align="left" nowrap><code>npm install && npm run dev</code></td><td align="left">Üzerinde çalışın, katkıda bulunun</td></tr>
-</table>
-
-<sub>📖 [Docker Rehberi](docs/guides/DOCKER_GUIDE.md) · [Masaüstü](../../../electron/README.md) · [Termux](docs/guides/TERMUX_GUIDE.md) · [PWA](docs/guides/PWA_GUIDE.md) · [OpenCode](docs/frameworks/OPENCODE.md)</sub>
-
-<br/>
-
-<div align="center">
-
-## 🔒 Gizli ve Önce Yerel (Local-First)
-
-</div>
-
-<img src="../../diagrams/privacy-local.svg" width="100%" alt="Gizli ve önce yerel — Pusula'nın ağ geçidi ve kontrol düzlemi sizin makinenizde çalışır. İstemler, her istek için seçilen üst kaynak sağlayıcıya gönderilir; Pusula araya barındırılan bir istem işleme adımı eklemez ve telemetri varsayılan olarak kapalıdır. Kimlik bilgileri depolanırken AES-256-GCM ile şifrelenir; denetimler arasında API anahtarı kapsamları, IP filtreleme, hız limitleri, istem enjeksiyonu korumaları, üst kaynak başlıklarının temizlenmesi, isteğe bağlı PII maskeleme, arındırılmış hata mesajları ve yerel bir SQLite denetim kaydı bulunur. Pusula MIT lisanslıdır ve kendi sunucunuzda barındırılabilir."/>
-
-<sub>📖 [Yetkilendirme](docs/architecture/AUTHZ_GUIDE.md) · [Güvenlik Önlemleri](docs/security/GUARDRAILS.md) · [Uyumluluk](docs/security/COMPLIANCE.md)</sub>
-
-<br/>
-
-<div align="center">
-
-## 🔌 Tam CLI + A2A ve MCP
-
-</div>
-
-> Sunucunun ötesinde, Pusula **80'den fazla komuta** sahip **kapsamlı bir komut satırı kokpitidir**; ayrıca bir yapay zeka ajanının onu **kendi başına** yönetebilmesi için açık ajan protokollerine sahiptir.
-
-### ⌨️ Gerçek bir CLI (yalnızca `start` değil)
-
-```bash
-pusula               # ağ geçidini + panoyu sunar (port 20128)
-pusula repl          # etkileşimli TUI sohbet (komutlar: /model /combo /skill /memory)
-pusula setup         # rehberli ilk çalıştırma sihirbazı
-pusula doctor        # yapılandırmayı, veritabanını, portları, Node çalışma zamanını ve yerel bağımlılıkları denetler
-```
-
-### 🛰️ Uzak mod — CLI'ı burada, Pusula'yı bir VPS üzerinde çalıştırın
-
-Pusula bir sunucuda mı kurulu? Dizüstü bilgisayarınızdan **aynı CLI** ile yönetin. Kapsamlı bir erişim tokenıyla bir kez oturum açın; ardından her komut uzak sunucuyu hedefler.
-
-```bash
-pusula connect 192.168.0.15            # şifre → kapsamlı token, bağlam olarak kaydedilir
-pusula models                         # ← UZAK sunucuya karşı çalışır
-pusula configure codex                 # ← uzak bir model seçer, yerel bir Codex profili yazar
-pusula tokens create --name ci --scope read   # diğer makineler için daha dar kapsamlı tokenlar üretir
-pusula contexts use default            # ← yerel sunucuya geri döner
-```
-
-Tokenlar `read` / `write` / `admin` kapsamlarına sahiptir; süreç başlatan rotalar yalnızca yerel döngüde (loopback) kalır.
-<sub>📖 [Uzak Mod](docs/guides/REMOTE-MODE.md)</sub>
-
-<div align="left">
-
-<img src="../../diagrams/cli-terminal.svg" width="50%" alt="Pusula CLI'ını gösteren animasyonlu terminal — pusula providers list, pusula combo list ve pusula health — 89 komutluk üst düzey komut yüzeyinde dolaşır: providers · oauth · keys · combo · nodes · models · cache · compression · cost · usage · quota · health · resilience · telemetry · logs · audit · mcp · a2a · cloud · memory · skills · eval · tunnel · backup · sync · webhooks · policy · pricing · translator · simulate …"/>
-
-</div>
-
-### 🤝 Bir ajan bağlayın — ve Pusula'nın kendisini yönetsin
-
-Pusula'yı **MCP**, **A2A**, bir **REST API**, **webhook'lar** veya bir **uzak CLI** üzerinden kullanıma açın — yetenekli herhangi bir ajan (veya kendi kodunuz) tüm ağ geçidinin anahtarlarını alır: yönlendirme, sağlayıcılar, kombolar, önbellek, sıkıştırma, bellek — tamamen özerk bir şekilde. Aşağıdaki HTTP uç noktaları `http://localhost:20128` altında sunulur.
-
-<table>
-  <tr><th align="left">Arayüz</th><th align="left">Uç nokta / komut</th><th align="left">Kullanım amacı</th></tr>
-  <tr><td align="left" nowrap>🧰 <b>MCP (stdio)</b></td><td align="left" nowrap><code>pusula --mcp</code></td><td align="left">Claude Desktop, Cursor veya herhangi bir MCP istemcisine bağlayın</td></tr>
-  <tr><td align="left" nowrap>🌊 <b>MCP (HTTP)</b></td><td align="left" nowrap><code>/api/mcp/stream</code></td><td align="left">Uzak MCP — <b>110 araç</b>, 33 kapsam (zorunlu kılınması isteğe bağlı), eksiksiz denetim kaydı</td></tr>
-  <tr><td align="left" nowrap>📡 <b>MCP (SSE)</b></td><td align="left" nowrap><code>/api/mcp/sse</code></td><td align="left">Akışlı MCP taşıması</td></tr>
-  <tr><td align="left" nowrap>🤝 <b>A2A</b></td><td align="left" nowrap><code>/.well-known/agent.json</code></td><td align="left">Ajandan ajana (Agent-to-agent), <b>JSON-RPC 2.0</b> + SSE, 6 yetenek</td></tr>
-  <tr><td align="left" nowrap>🌐 <b>REST API</b></td><td align="left" nowrap><code>/v1/*</code></td><td align="left">OpenAI uyumlu — sohbet, embeddings, görseller, ses, OCR</td></tr>
-  <tr><td align="left" nowrap>🔔 <b>Webhook'lar</b></td><td align="left" nowrap><code>/api/webhooks</code></td><td align="left">İstek / kota olaylarını sohbet uygulamalarına veya herhangi bir URL'ye iletin</td></tr>
-  <tr><td align="left" nowrap>🛰️ <b>Uzak CLI</b></td><td align="left" nowrap><code>pusula connect &lt;host&gt;</code></td><td align="left">Kapsamlı erişim tokenlarıyla uzak bir örneği yönetin</td></tr>
-</table>
-
-```bash
-# Claude Code'a MCP üzerinden tam Pusula araç setini verin:
-pusula mcp enable --transport streamable-http
-claude mcp add --transport http pusula http://localhost:20128/api/mcp/stream --header "Authorization: Bearer <api-key-with-management-access>"
-```
-
-<sub>📖 [MCP Sunucusu](docs/frameworks/MCP-SERVER.md) · [A2A Sunucusu](docs/frameworks/A2A-SERVER.md) · [Ajan Protokolleri](docs/frameworks/AGENT_PROTOCOLS_GUIDE.md)</sub>
-
-<br/>
-
-<div align="center">
-
-## 🗜️ Tokenlardan %15–95 Tasarruf Edin — Otomatik Olarak
-
-</div>
-
-### 📖 Nasıl çalışır — işlem hattı, mimari ve tasarruf matematiği
-
-<img src="../../diagrams/compression-pipeline.svg" width="100%" alt="Pusula sıkıştırma işlem hattı: 10.000 token'lık örnek bir istemci isteği 12 birleştirilebilir motordan — Session-Dedup, CCR, Lite, RTK, Responses Tool Output, Headroom, Relevance, Caveman, Aggressive, LLMLingua-2, Ultra ve OmniGlyph — geçer ve belgelenen katmanlı örnekte sağlayıcıya yaklaşık 1.080 token olarak ulaşabilir. Yapılandırılmış içerik koruma kuralları ve adım başına doğruluk kapılarıyla korunur; açıkça seçilen kayıplı veya deneysel modlar uygun içeriği dönüştürebilir."/>
-
-Varsayılan katmanlı kombo `RTK → Caveman` çalıştırır. Her ikisi de aynı araç/bağlam yükü üzerinde çalıştığında, tasarruflar katlanarak artar:
-
-```txt
-combined = 1 − (1 − RTK) × (1 − Caveman_input)
-average  = 1 − (1 − 0.80) × (1 − 0.46) = 89.2%
-range    = 78.4 – 94.6%
-```
-
-Kod blokları, URL'ler, JSON ve yapılandırılmış veriler koruma motoru tarafından **her zaman korunur**.
-
-> **Az token işi görüyorsa neden çok token kullanasınız?** Her istek Pusula'nın sıkıştırma hattından **şeffaf bir şekilde** geçer — istemci değişikliği gerekmez. Artık sırayla çalışan ve yönlendirme kombosu başına karıştırılıp eşleştirilebilen **12 birleştirilebilir motordan oluşan bir yığındır** — [RTK](https://github.com/rtk-ai/rtk), [Caveman](https://github.com/JuliusBrussee/caveman), [LLMLingua-2](https://github.com/microsoft/LLMLingua) ve [Troglodita](https://github.com/leninejunior/troglodita) (PT-BR) fikirleri üzerine inşa edilmiştir.
-
-### 🧱 12 motorlu sıkıştırma yığını
-
-Motorlar işlem hattı sırasına göre çalışır; her biri bağımsız olarak açılıp kapatılabilir ve kombo başına yapılandırılabilir:
-
-<table>
-  <tr><th align="center">#</th><th align="left">Motor</th><th align="left">Ne yapar</th></tr>
-  <tr><td align="center" nowrap>1</td><td align="left" nowrap><b>Session-Dedup</b></td><td align="left">Turlar arasında tekrarlanan içerikleri çıkarır (içerik adresli, turlar arası)</td></tr>
-  <tr><td align="center" nowrap>2</td><td align="left" nowrap><b>CCR</b></td><td align="left">Büyük blokları geri getirme işaretçilerinin arkasında arşivler, talep üzerine getirir</td></tr>
-  <tr><td align="center" nowrap>3</td><td align="left" nowrap><b>Lite</b></td><td align="left">Boşluklar + görsel URL'lerini kırpar (düşük gecikmeli temel hat)</td></tr>
-  <tr><td align="center" nowrap>4</td><td align="left" nowrap><b>RTK</b></td><td align="left">Akıllı araç sonucu filtreleme, tekilleştirme ve kırpma (komut duyarlı)</td></tr>
-  <tr><td align="center" nowrap>5</td><td align="left" nowrap><b>Responses Tool Output</b></td><td align="left">Kabuk/yama/arama/derleme çıktıları için kayıpsız öncelikli JSON + sınırlı tanısal sıkıştırma (Responses API)</td></tr>
-  <tr><td align="center" nowrap>6</td><td align="left" nowrap><b>Headroom</b></td><td align="left">Yerleşik bir <b>GCF</b> codec'i aracılığıyla JSON dizilerinin kayıpsız tablosal sıkıştırılması (~%30)</td></tr>
-  <tr><td align="center" nowrap>7</td><td align="left" nowrap><b>Relevance</b></td><td align="left">Son kullanıcı sorgusuna göre çıkarımsal cümle puanlaması</td></tr>
-  <tr><td align="center" nowrap>8</td><td align="left" nowrap><b>Caveman</b></td><td align="left">Kural tabanlı düz yazı sıkıştırması (çıktıda ~%65–75)</td></tr>
-  <tr><td align="center" nowrap>9</td><td align="left" nowrap><b>Aggressive</b></td><td align="left">Özetleme + eski turların kademeli yaşlandırılması</td></tr>
-  <tr><td align="center" nowrap>10</td><td align="left" nowrap><b>LLMLingua-2</b></td><td align="left">Bir TinyBERT ONNX modeliyle ML anlamsal budama (BERT-base isteğe bağlı) — kod güvenli, asenkron</td></tr>
-  <tr><td align="center" nowrap>11</td><td align="left" nowrap><b>Ultra</b></td><td align="left">İsteğe bağlı küçük model (SLM) katmanıyla sezgisel token budama</td></tr>
-  <tr><td align="center" nowrap>12</td><td align="left" nowrap><b>OmniGlyph</b></td><td align="left">Doğrudan Anthropic kablosu üzerindeki ölçülen Claude Fable 5 için deneysel görüntü olarak bağlam kodlama; GPT 5.6 dönüştürücüleri sağlayıcı dekontları beklenirken kapalı kalır. Dört sıkıştırma profili (agresif varsayılan, dengeli, kodlama güvenli, doğrudan geçiş) (en agresif; isteğe bağlı)</td></tr>
-</table>
-
-Kod blokları, URL'ler ve yapılandırılmış veriler **her zaman byte düzeyinde kusursuz korunur**. **Tek tıkla hazır önayarlar** motorları birleştirir:
-
-<table>
-  <tr><th align="left">Mod</th><th align="left">Tasarruf</th><th align="left">En uygun kullanım</th></tr>
-  <tr><td align="left" nowrap>🪶 <b>Lite</b></td><td align="left" nowrap>~%15</td><td align="left">Her zaman açık güvenli varsayılan</td></tr>
-  <tr><td align="left" nowrap>🪨 <b>Standard (Caveman)</b></td><td align="left" nowrap>~%30</td><td align="left">Günlük kodlama</td></tr>
-  <tr><td align="left" nowrap>⚡ <b>Aggressive</b></td><td align="left" nowrap>~%50</td><td align="left">Uzun araç yoğun oturumlar</td></tr>
-  <tr><td align="left" nowrap>🔥 <b>Ultra</b></td><td align="left" nowrap>~%75</td><td align="left">Maksimum tasarruf</td></tr>
-  <tr><td align="left" nowrap>🧰 <b>RTK</b></td><td align="left" nowrap>%60–90</td><td align="left">Kabuk/test/derleme/git çıktısı</td></tr>
-  <tr><td align="left" nowrap>🔗 <b>Katmanlı (RTK → Caveman)</b></td><td align="left" nowrap><b>%78–95</b></td><td align="left">Karışık istemler + araç günlükleri</td></tr>
-</table>
-
-**Gerçek örnek — Standard mod:**
-
-> **Önce (69 token):** _"The reason your React component is re-rendering is likely because you're creating a new object reference on each render cycle. When you pass an inline object as a prop, React's shallow comparison sees it as a different object every time, which triggers a re-render. I would recommend using useMemo to memoize the object."_
->
-> **Sonra (19 token):** _"New object ref each render. Inline object prop = new ref = re-render. Wrap in useMemo."_
->
-> **Aynı yanıt. %72 daha az token. Sıfır doğruluk kaybı.** ✅
-
-**PT-BR örneği — [Troglodita](https://github.com/leninejunior/troglodita) modu:**
-
-> **Antes (42 tokens):** _"O problema é que o componente está re-renderizando porque uma nova referência de objeto está sendo criada em cada ciclo de renderização. Eu recomendaria usar useMemo."_
->
-> **Depois (12 tokens):** _"Re-render: ref nova cada ciclo (objeto inline recriado). Usar `useMemo`."_
->
-> **Mesma resposta. ~70% menos tokens. Precisão técnica intacta.** ✅
-
-<br/>
-
-### 🎚️ Motorların ötesinde — çıktı stilleri, uyarlanabilir kadran ve istek başına kontrol
-
-Yukarıdaki 12 motor içeri giren metni küçültür. Üç ek katman ise **nasıl**, **ne zaman** ve **neyin** çıkacağını şekillendirir:
-
-- **🪄 Çıktı Stilleri** _(çıktı ekseninde yönlendirme)_ — deterministik, önbellek güvenli yanıt şekillendirme talimatları enjekte eder; birleştirilebilir, her biri `lite` / `full` / `ultra` yoğunluğundadır. Yeni bir stil eklemek tek satırlık bir kayıt işlemidir:
-  - **Terse prose** — dolgu sözcükleri / makaleleri / tereddütlü ifadeleri çıkarır; teknik içeriği eksiksiz korur.
-  - **Less code** — "tembel kıdemli geliştirici" YAGNI yaklaşımı: istenmeyen iskele kodları olmadan çalışan en küçük değişiklik.
-  - **Ponytail (lazy senior dev)** — YAGNI basamaklarını tırmanır, sorunu kökünden düzeltir, çalışan en küçük farkı üretir.
-  - **I have ADHD (action-first)** — önce yapılacak iş gelir, adımlar numaralanır, tek bir somut sonraki adım verilir, giriş cümlesi olmaz.
-  - **Terse CJK (文言)** — klasik Çince ultra kısa stil (`zh` diline kilitli).
-- **🎯 Uyarlanabilir bağlam bütçesi** _(kadran)_ — tek bir açık/kapalı token eşiği yerine, yalnızca **modelin bağlam penceresine sığması için** gereken en ucuz ve en kayıpsız motorları kademeli olarak devreye sokar. İlke: `reserve-output` (varsayılan, model duyarlı) · `percentage` · `absolute`. Mod: `floor` (uyumu garanti eder) · `replace-autotrigger` (açık seçiminiz kazanır) · `off` (eski eşik).
-- **🎛️ Sıkıştırmaya nerede karar verilir** _(öncelik sırası, yüksekten düşüğe)_ — istek başına `x-pusula-compression` başlığı › yönlendirme kombosu geçersiz kılma › aktif adlandırılmış profil › uyarlanabilir / otomatik tetikleyici › panel varsayılanı › kapalı. Uygulanan plan `X-Pusula-Compression: <mode>; source=<source>` yanıt başlığında geri döndürülür.
-
-Token eşiğine göre otomatik tetikleyin, uyarlanabilir kadranı açın, adlandırılmış bir profil sabitleyin, istek başına tek seferlik ayarlayın veya yönlendirme kombosu başına bir işlem hattı atayın — iş yüküne hangisi uyuyorsa. İsteğe bağlı bir çevrimdışı **değerlendirme aracı** (`npm run eval:compression`), bir değişikliği yayımlamadan önce sabit bir külliyat üzerinde doğruluk ile tasarrufu puanlar.
-
-📖 [`COMPRESSION_GUIDE.md`](docs/compression/COMPRESSION_GUIDE.md) · [`RTK_COMPRESSION.md`](docs/compression/RTK_COMPRESSION.md) · [`COMPRESSION_ENGINES.md`](docs/compression/COMPRESSION_ENGINES.md)
-
-<br/>
-
-<div align="center">
-
-# ⚡ Hızlı Başlangıç
-
-</div>
-
-**1) Kurun ve çalıştırın**
-
-```bash
-npm install -g pusula
-pusula
-```
-
-> 💡 `npm warn ERESOLVE` veya eş bağımlılık (peer-dep) uyarıları mı görüyorsunuz? [Zararsızdırlar](docs/guides/TROUBLESHOOTING.md#npm-install-uyarıları-eresolve--eş-bağımlılık--kullanımdan-kaldırılmış).
-> **Gemini Web ya da çerez tabanlı başka bir web sağlayıcısı mı kullanıyorsunuz?** npm paketi
-> Playwright'ı içerir ama onun Chromium ikili dosyasını içermez. İlk web sağlayıcısı isteğinden önce
-> [Playwright Chromium kurulumu](docs/guides/TROUBLESHOOTING.md#gemini-web-ve-playwright-chromium)
-> notuna göz atın.
-
-Pano: `http://localhost:20128` · API: `http://localhost:20128/v1`.
-
-**2) ÜCRETSİZ bir sağlayıcı bağlayın (kayıt gerekmez)**
-
-Pano → **Sağlayıcılar (Providers)** → **UncloseAI** veya **AI Horde** gibi anahtarsız bir sağlayıcı bağlayın (API anahtarı yok, kayıt yok) → tamamlandı.
-
-**3) Kodlama aracınızı yönlendirin**
+37 CLI, düzenleyici ve ajan hazır yapılandırılmış olarak gelir; Claude Code, Codex CLI ve Cursor bunların arasındadır. Tek bir temel URL'yi değiştirin, iş akışınız aynı kalsın.
 
 ```txt
 Base URL: http://localhost:20128/v1
-API Key:  [Pano → Uç Noktalar sayfasından kopyalayın]
-Model:    auto            (sıfır yapılandırmalı akıllı yönlendirme — veya herhangi bir sağlayıcı/model)
+API key:  Pano → Endpoints sayfasından kopyalayın
+Model:    auto        (ya da herhangi bir sağlayıcı/model veya kurduğunuz bir kombonun adı)
 ```
 
-**4) Çalıştığını doğrulayın**
+OpenAI, Anthropic, Gemini ve Responses API biçimlerindeki isteklerin hepsi kabul edilir. Araç başına kurulum: [CLI-TOOLS.md](docs/reference/CLI-TOOLS.md).
+
+<img src="../../diagrams/cli-terminal.svg" width="100%" alt="Bağlı sağlayıcıları bir terminalde listeleyen pusula komut satırı."/>
+
+<br/>
+
+## 270° · Sıkıştırma ve MCP — ücretsiz katmanları daha uzağa taşıyın
+
+İstemler gönderilmeden önce sıkıştırılır, yinelenen yanıtlar önbelleğe alınır. Her yanıt başlığı ne olduğunu söyler. Hat 12 motorlu bir yığındır; her motor kayıpsız ya da kayıplı olarak etiketlenir ve uygun iş yüklerinde ölçülen tasarruf %15 ile %95 arasındadır.
+
+<img src="../../diagrams/compression-pipeline.svg" width="100%" alt="Sıkıştırma hattı: bir istem, sağlayıcıya gönderilmeden önce motor yığınından geçer."/>
+
+Aynı ağ geçidi bir araç sunucusu ve bir ajandır; böylece yönlendirme, kota ve sağlık durumu bir ajanın sorabileceği bilgilere dönüşür:
+
+- **110 araçlı MCP sunucusu**, 33 kapsam ve üç aktarım (stdio, SSE, streamable HTTP): [MCP-SERVER.md](docs/frameworks/MCP-SERVER.md)
+- JSON-RPC 2.0 üzerinden **A2A ajanı**: [A2A-SERVER.md](docs/frameworks/A2A-SERVER.md)
+
+Motorların nasıl çalıştığı ve nasıl ayarlanacağı: [COMPRESSION_GUIDE.md](docs/compression/COMPRESSION_GUIDE.md).
+
+<br/>
+
+## 315° · Pano — bir YAML dosyası değil, bir pano
+
+Sağlayıcılar, kombolar, anahtarlar, kullanım, maliyetler ve sağlık durumu tek bir yerel sayfada. Her şey Pusula'yı çalıştıran makinede kalır.
+
+<img src="../../screenshots/MainPusula.png" alt="Pusula panosu" width="820"/>
+
+- **Beklemede şifreli.** Kimlik bilgileri yerel bir SQLite dosyasında AES-256-GCM ile saklanır.
+- **Tek bağlantı noktası.** API ve pano `20128` numarasını paylaşır.
+- **Hesap yok.** Kaydolacak bir yer yok; ilk çalıştırma veri dizinini ve şifreleme anahtarını oluşturur.
+
+<img src="../../diagrams/privacy-local.svg" width="100%" alt="Özel ve önce yerel: anahtarlarınız, makineniz, verileriniz."/>
+
+<br/>
+
+<a id="quick-start"></a>
+
+## ⚡ Hızlı Başlangıç
+
+**Üç adımda hazır.** Derleme yok, yapılandırma dosyası yok.
+
+**1) Çalıştırın**
 
 ```bash
+npx pusula
+```
+
+Node 22.22.2 ya da daha yenisi gerekir (22.x ya da 24.x–26.x). Kalıcı kurulum için `npm install -g pusula` kullanın, ardından `pusula` komutunu çalıştırın.
+
+**2) Sağlayıcıları bağlayın**
+
+`http://localhost:20128` adresini açın, **Providers** sayfasına gidin ve OAuth ile oturum açın, bir API anahtarı yapıştırın ya da ücretsiz bir katman seçin. **Endpoints** sayfasından her istemciniz için bir API anahtarı oluşturun.
+
+**3) Araçlarınızı ona yöneltin**
+
+Temel URL'yi `http://localhost:20128/v1` yapın ve model adı olarak `auto` ya da kurduğunuz bir kombonun adını kullanın.
+
+```bash
+# En az bir sağlayıcı bağladıktan sonra `auto` onun üzerinden yönlendirir:
+curl http://localhost:20128/v1/chat/completions \
+  -H "Content-Type: application/json" \
+  -d '{"model":"auto","messages":[{"role":"user","content":"Hello!"}]}'
+
+# Anahtarınızın erişebildiği modelleri listeleyin:
 curl http://localhost:20128/v1/models -H "Authorization: Bearer YOUR_KEY"
 ```
 
-Bağlı modellerinizi listelenmiş olarak görmelisiniz. 🎉 İşte bu kadar — kodlamaya başlayın, gerisini Pusula otomatik yönlendirsin ve gerektiğinde diğerine geçsin.
-
-İstemciniz özel başlıklar (custom headers) gönderemiyorsa, Pusula belirteçli uyumluluk takma adları da sunar:
-
-```txt
-OpenAI catalog:   http://localhost:20128/api/v1/vscode/YOUR_KEY/
-OpenAI models:    http://localhost:20128/api/v1/vscode/YOUR_KEY/models
-OpenAI chat:      http://localhost:20128/api/v1/vscode/YOUR_KEY/chat/completions
-OpenAI responses: http://localhost:20128/api/v1/vscode/YOUR_KEY/responses
-Ollama chat:      http://localhost:20128/api/v1/vscode/YOUR_KEY/api/chat
-Ollama tags:      http://localhost:20128/api/v1/vscode/YOUR_KEY/api/tags
-```
-
-Bunları yalnızca `Authorization: Bearer ...` ekleyemeyen istemciler için kullanın. Başlık kimlik doğrulaması tercih edilen mod olmaya devam eder.
+Tam anlatım: [QUICK-START.md](docs/getting-started/QUICK-START.md) · Kurulum sorunları: [TROUBLESHOOTING.md](docs/guides/TROUBLESHOOTING.md)
 
 <br/>
 
@@ -826,7 +285,7 @@ aynı süreç tarafından sunulur, bu nedenle bugün için ayrı bir yalnızca C
 
 <div align="center">
 
-# 📧 Topluluk ve Yardım
+## 📧 Topluluk ve Yardım
 
 > Her şey GitHub üzerinde — bir issue açın ya da bir pull request gönderin.
 
