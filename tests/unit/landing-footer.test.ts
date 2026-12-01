@@ -231,3 +231,14 @@ test("the hover spin is one full turn with only a small overshoot", () => {
   assert.ok(peak - 360 < 15, `overshoot ${peak - 360}`);
   assert.ok(settledAt !== null && settledAt < 2.5, `settled at ${settledAt}`);
 });
+
+test("the footer base row holds the copyright line only, in every locale", () => {
+  for (const locale of LOCALES) {
+    assert.equal("footerUpstream" in landingMessages(locale), false, locale);
+  }
+  const source = readFileSync(
+    join(process.cwd(), "src", "app", "landing", "components", "footer", "Logbook.tsx"),
+    "utf8"
+  );
+  assert.doesNotMatch(source, /UPSTREAM_URL|lb-upstream|footerUpstream/);
+});

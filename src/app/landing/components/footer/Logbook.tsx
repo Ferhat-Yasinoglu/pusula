@@ -60,7 +60,6 @@ import "./footer.css";
  */
 
 const REPO_URL = "https://github.com/Ferhat-Yasinoglu/pusula";
-const UPSTREAM_URL = "https://github.com/diegosouzapw/OmniRoute";
 const NPM_URL = "https://www.npmjs.com/package/pusula";
 
 type FooterLink = { label: string; href: string; external?: boolean };
@@ -630,17 +629,6 @@ export default function Logbook({ stats }: { stats: LandingStats }) {
             })}
             {/* On a phone the brand row folds away and the version rides here. */}
             <span className="lb-base-version"> {version}</span>
-          </p>
-          <p>
-            {t("footerUpstream")}{" "}
-            <a
-              className="lb-upstream"
-              href={UPSTREAM_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              OmniRoute
-            </a>
           </p>
         </div>
       </div>
