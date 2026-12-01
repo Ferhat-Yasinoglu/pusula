@@ -113,6 +113,12 @@
 <img src="./docs/diagrams/works-zero-config.svg" width="100%" alt="Connect, then route. Three steps: 1. Install and start — npm i -g pusula, then run pusula and open localhost:20128. 2. Connect a provider — Dashboard → Providers, with your own account or API key; review provider terms and limits. 3. Use your tool — point it at http://localhost:20128/v1 and set the model to auto, which routes across your eligible connections with fallback; availability and provider limits still apply."/>
 
 ```bash
+# Install and start — dashboard and API on http://localhost:20128
+npm install -g pusula
+pusula
+```
+
+```bash
 # After connecting at least one provider (Dashboard → Providers), `auto` routes across it:
 curl http://localhost:20128/v1/chat/completions \
   -H "Content-Type: application/json" \
@@ -313,6 +319,16 @@ All **20** strategies — mix & match per combo step:
 <img src="./docs/diagrams/comparison-table.svg" width="100%" alt="What sets Pusula apart — a dated feature snapshot vs 9router, OpenRouter, CLIProxyAPI and LiteLLM across 13 capabilities. Pusula: 375 providers, 150+ free tiers built in, 20 routing strategies, 12-engine token compression, built-in MCP server with 110 tools, A2A agent protocol, persistent memory, guardrails, cloud agents, TLS fingerprint stealth, Desktop/Termux/PWA and 4 UI locales (English, Turkish, German, Persian). Pusula is MIT-licensed and self-hostable. Competitor capabilities and counts may change; see the linked methodology."/>
 
 <sub>📊 Full methodology &amp; per-feature detail vs 9router, OpenRouter, CLIProxyAPI &amp; LiteLLM → [`docs/comparison/PUSULA_VS_ALTERNATIVES.md`](docs/comparison/PUSULA_VS_ALTERNATIVES.md)</sub>
+
+### 🧬 Pusula and OmniRoute
+
+Pusula is derived from [OmniRoute](https://github.com/diegosouzapw/OmniRoute) (MIT) and keeps syncing with it — the latest sync is v3.8.52. The routing engine, the provider catalog and the compression pipeline come from upstream. What Pusula changes:
+
+- **Its own face** — a separate landing page, visual design and brand.
+- **Four maintained languages** — the interface and this README in English, Turkish, German and Persian, with right-to-left layout for Persian.
+- **Access requests** (on `main`, ships with the next release) — visitors ask for access from the landing page; the operator approves each request and issues an API key with daily and weekly spending limits.
+
+If none of that matters to you, OmniRoute is the original project and a good choice.
 
 <br/>
 

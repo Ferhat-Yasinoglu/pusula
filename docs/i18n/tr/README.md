@@ -120,6 +120,12 @@
 <img src="../../diagrams/works-zero-config.svg" width="100%" alt="Önce bağlayın, sonra yönlendirin. Üç adım: 1. Kurun ve başlatın — npm i -g pusula, ardından pusula komutunu çalıştırıp localhost:20128 adresini açın. 2. Bir sağlayıcı bağlayın — Pano → Providers, kendi hesabınızla ya da API anahtarınızla; sağlayıcının koşullarını ve limitlerini gözden geçirin. 3. Aracınızı kullanın — aracı http://localhost:20128/v1 adresine yönlendirin ve modeli auto yapın; auto, uygun bağlantılarınız arasında geri dönüşlü yönlendirme yapar; erişilebilirlik ve sağlayıcı limitleri yine geçerlidir."/>
 
 ```bash
+# Kurun ve başlatın — pano ve API http://localhost:20128 adresinde
+npm install -g pusula
+pusula
+```
+
+```bash
 # En az bir sağlayıcı bağladıktan sonra (Pano → Sağlayıcılar), `auto` onun üzerinden yönlendirir:
 curl http://localhost:20128/v1/chat/completions \
   -H "Content-Type: application/json" \
@@ -320,6 +326,16 @@ Tüm **20** strateji — kombo adımı başına karıştırın ve eşleştirin:
 <img src="../../diagrams/comparison-table.svg" width="100%" alt="Pusula'yı farklı kılan nedir — 9router, OpenRouter, CLIProxyAPI ve LiteLLM ile 13 yetenek üzerinden karşılaştırılan, tarihli bir özellik anlık görüntüsü. Pusula: 375 sağlayıcı, 150'den fazla yerleşik ücretsiz katman, 20 yönlendirme stratejisi, 12 motorlu token sıkıştırma, 110 araçlı yerleşik MCP sunucusu, A2A ajan protokolü, kalıcı bellek, koruma kalkanları, bulut ajanları, TLS parmak izi gizliliği, Masaüstü/Termux/PWA ve 4 arayüz dili (İngilizce, Türkçe, Almanca, Farsça). Pusula MIT lisanslıdır ve kendi sunucunuzda barındırılabilir. Rakiplerin yetenekleri ve sayıları değişebilir; bağlantılı metodolojiye bakın."/>
 
 <sub>📊 Tam metodoloji ve özellik bazında detay vs 9router, OpenRouter, CLIProxyAPI &amp; LiteLLM → [`docs/comparison/PUSULA_VS_ALTERNATIVES.md`](docs/comparison/PUSULA_VS_ALTERNATIVES.md)</sub>
+
+### 🧬 Pusula ve OmniRoute
+
+Pusula, [OmniRoute](https://github.com/diegosouzapw/OmniRoute) (MIT) projesinden türetilmiştir ve onunla eşitlenmeye devam eder — son eşitleme v3.8.52. Yönlendirme motoru, sağlayıcı kataloğu ve sıkıştırma hattı upstream'den gelir. Pusula'nın değiştirdikleri:
+
+- **Kendi yüzü** — ayrı bir açılış sayfası, görsel tasarım ve marka.
+- **Bakımı yapılan dört dil** — arayüz ve bu README İngilizce, Türkçe, Almanca ve Farsça; Farsça için sağdan sola düzen.
+- **Erişim istekleri** (`main` dalında, bir sonraki sürümle gelir) — ziyaretçiler açılış sayfasından erişim ister; operatör her isteği onaylar ve günlük ile haftalık harcama sınırı olan bir API anahtarı verir.
+
+Bunların hiçbiri sizin için önemli değilse, OmniRoute özgün projedir ve iyi bir seçimdir.
 
 <br/>
 
