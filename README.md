@@ -320,16 +320,6 @@ All **20** strategies — mix & match per combo step:
 
 <sub>📊 Full methodology &amp; per-feature detail vs 9router, OpenRouter, CLIProxyAPI &amp; LiteLLM → [`docs/comparison/PUSULA_VS_ALTERNATIVES.md`](docs/comparison/PUSULA_VS_ALTERNATIVES.md)</sub>
 
-### 🧬 Pusula and OmniRoute
-
-Pusula is derived from [OmniRoute](https://github.com/diegosouzapw/OmniRoute) (MIT) and keeps syncing with it — the latest sync is v3.8.52. The routing engine, the provider catalog and the compression pipeline come from upstream. What Pusula changes:
-
-- **Its own face** — a separate landing page, visual design and brand.
-- **Four maintained languages** — the interface and this README in English, Turkish, German and Persian, with right-to-left layout for Persian.
-- **Access requests** (on `main`, ships with the next release) — visitors ask for access from the landing page; the operator approves each request and issues an API key with daily and weekly spending limits.
-
-If none of that matters to you, OmniRoute is the original project and a good choice.
-
 <br/>
 
 <div align="center">
@@ -999,16 +989,15 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 </div>
 
-Pusula stands on the shoulders of giants. It is a rebrand and continuation of **[OmniRoute](https://github.com/diegosouzapw/OmniRoute)** (MIT, © diegosouzapw), which itself started as a fork of **[9router](https://github.com/decolua/9router)** and a TypeScript port of the Go project **[CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)** — and from there, every subsystem below was inspired by an open-source project that got there first. Each one shaped a concrete piece of Pusula. This is our thank-you to all of them. 🙏
+Pusula stands on the shoulders of giants. Every subsystem below was inspired by an open-source project that got there first, and each one shaped a concrete piece of Pusula. This is our thank-you to all of them. 🙏 The origin of the codebase and the notices its license requires are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-> ⭐ star counts are a dated snapshot from GitHub's REST API on August 24, 2026, carried over from OmniRoute's README — go give these projects a star. Counts will naturally change.
+> ⭐ star counts are a dated snapshot from GitHub's REST API on August 24, 2026 — go give these projects a star. Counts will naturally change.
 
 ### 🧬 Lineage & gateway
 
 <table>
   <tr><th align="left">Project</th><th align="center">⭐</th><th align="left">How it inspired Pusula</th></tr>
-  <tr><td nowrap><b><a href="https://github.com/diegosouzapw/OmniRoute">OmniRoute</a></b></td><td align="center">—</td><td>The MIT project Pusula is derived from and keeps syncing with (latest sync: v3.8.52).</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/decolua/9router">9router</a></b></td><td align="center">26,161</td><td>The project OmniRoute was originally forked from — OmniRoute extended it with multi-modal APIs and a full TypeScript rewrite, which Pusula inherits.</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/decolua/9router">9router</a></b></td><td align="center">26,161</td><td>The gateway this lineage started from — later extended with multi-modal APIs and a full TypeScript rewrite, which Pusula inherits.</td></tr>
   <tr><td nowrap><b><a href="https://github.com/router-for-me/CLIProxyAPI">CLIProxyAPI</a></b></td><td align="center">48,497</td><td>The Go implementation that inspired this JavaScript / TypeScript port.</td></tr>
   <tr><td nowrap><b><a href="https://github.com/BerriAI/litellm">LiteLLM</a></b></td><td align="center">57,100</td><td>The AI gateway whose public pricing dataset feeds our cost-tracking sync and whose provider-normalization model informed our routing.</td></tr>
   <tr><td nowrap><b><a href="https://github.com/miuuyy/codex-chatgpt-web">codex-chatgpt-web</a></b></td><td align="center">1,410</td><td>MIT source adapted into the vendored ChatGPT Web → Codex Responses bridge, including browser-session, response-framing, usage and web-search adapters.</td></tr>

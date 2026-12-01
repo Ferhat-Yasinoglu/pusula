@@ -327,16 +327,6 @@ Alle **19** Strategien — pro Combo-Schritt frei kombinierbar:
 
 <sub>📊 Vollständige Methodik &amp; Details pro Funktion im Vergleich zu 9router, OpenRouter, CLIProxyAPI &amp; LiteLLM → [`docs/comparison/PUSULA_VS_ALTERNATIVES.md`](docs/comparison/PUSULA_VS_ALTERNATIVES.md)</sub>
 
-### 🧬 Pusula und OmniRoute
-
-Pusula ist von [OmniRoute](https://github.com/diegosouzapw/OmniRoute) (MIT) abgeleitet und wird weiterhin damit synchronisiert — der letzte Abgleich ist v3.8.52. Routing-Engine, Anbieterkatalog und Komprimierungspipeline stammen aus dem Upstream. Was Pusula ändert:
-
-- **Ein eigenes Gesicht** — eigene Landingpage, eigenes visuelles Design und eigene Marke.
-- **Vier gepflegte Sprachen** — Oberfläche und dieses README auf Englisch, Türkisch, Deutsch und Persisch, mit Rechts-nach-links-Layout für Persisch.
-- **Zugangsanfragen** (auf `main`, kommt mit der nächsten Version) — Besucher fragen über die Landingpage Zugang an; der Betreiber gibt jede Anfrage frei und stellt einen API-Schlüssel mit Tages- und Wochenlimit für Ausgaben aus.
-
-Wenn Ihnen nichts davon wichtig ist, ist OmniRoute das Originalprojekt und eine gute Wahl.
-
 <br/>
 
 <div align="center">

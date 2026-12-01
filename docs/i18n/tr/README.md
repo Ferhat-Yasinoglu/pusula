@@ -327,16 +327,6 @@ Tüm **20** strateji — kombo adımı başına karıştırın ve eşleştirin:
 
 <sub>📊 Tam metodoloji ve özellik bazında detay vs 9router, OpenRouter, CLIProxyAPI &amp; LiteLLM → [`docs/comparison/PUSULA_VS_ALTERNATIVES.md`](docs/comparison/PUSULA_VS_ALTERNATIVES.md)</sub>
 
-### 🧬 Pusula ve OmniRoute
-
-Pusula, [OmniRoute](https://github.com/diegosouzapw/OmniRoute) (MIT) projesinden türetilmiştir ve onunla eşitlenmeye devam eder — son eşitleme v3.8.52. Yönlendirme motoru, sağlayıcı kataloğu ve sıkıştırma hattı upstream'den gelir. Pusula'nın değiştirdikleri:
-
-- **Kendi yüzü** — ayrı bir açılış sayfası, görsel tasarım ve marka.
-- **Bakımı yapılan dört dil** — arayüz ve bu README İngilizce, Türkçe, Almanca ve Farsça; Farsça için sağdan sola düzen.
-- **Erişim istekleri** (`main` dalında, bir sonraki sürümle gelir) — ziyaretçiler açılış sayfasından erişim ister; operatör her isteği onaylar ve günlük ile haftalık harcama sınırı olan bir API anahtarı verir.
-
-Bunların hiçbiri sizin için önemli değilse, OmniRoute özgün projedir ve iyi bir seçimdir.
-
 <br/>
 
 <div align="center">
@@ -998,16 +988,15 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 </div>
 
-Pusula devlerin omuzlarında yükseliyor. **[OmniRoute](https://github.com/diegosouzapw/OmniRoute)** projesinin (MIT, © diegosouzapw) yeni adla sürdürülen devamıdır; OmniRoute da **[9router](https://github.com/decolua/9router)** projesinin bir çatalı ve Go projesi **[CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)**'nin bir TypeScript uyarlaması olarak başlamıştı — ve oradan itibaren aşağıdaki her alt sistem, oraya ilk ulaşan bir açık kaynak projesinden ilham aldı. Her biri Pusula'nın somut bir parçasını şekillendirdi. Hepsine teşekkür ederiz. 🙏
+Pusula devlerin omuzlarında yükseliyor. Aşağıdaki her alt sistem, oraya ilk ulaşan bir açık kaynak projesinden ilham aldı ve her biri Pusula'nın somut bir parçasını şekillendirdi. Hepsine teşekkür ederiz. 🙏 Kod tabanının kökeni ve lisansının gerektirdiği bildirimler [THIRD_PARTY_NOTICES.md](../../../THIRD_PARTY_NOTICES.md) dosyasındadır.
 
-> ⭐ Yıldız sayıları, GitHub REST API'sinden 24 Ağustos 2026'da alınmış ve OmniRoute'un README'sinden aktarılmış tarihli bir anlık görüntüdür — bu projelere de bir yıldız verin. Sayılar zamanla doğal olarak değişir.
+> ⭐ Yıldız sayıları, GitHub REST API'sinden 24 Ağustos 2026'da alınmış tarihli bir anlık görüntüdür — bu projelere de bir yıldız verin. Sayılar zamanla doğal olarak değişir.
 
 ### 🧬 Köken ve ağ geçidi
 
 <table>
   <tr><th align="left">Proje</th><th align="center">⭐</th><th align="left">Pusula'ya nasıl ilham verdi</th></tr>
-  <tr><td nowrap><b><a href="https://github.com/diegosouzapw/OmniRoute">OmniRoute</a></b></td><td align="center">—</td><td>Pusula'nın türetildiği ve eşitlenmeye devam ettiği MIT lisanslı proje (son eşitleme: v3.8.52).</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/decolua/9router">9router</a></b></td><td align="center">26.161</td><td>OmniRoute'un ilk çatallandığı proje — OmniRoute onu çok modlu API'ler ve tam bir TypeScript yeniden yazımıyla genişletti; Pusula bunları devraldı.</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/decolua/9router">9router</a></b></td><td align="center">26.161</td><td>Bu soyun başladığı ağ geçidi — sonradan çok modlu API'ler ve tam bir TypeScript yeniden yazımıyla genişletildi; Pusula bunu devralır.</td></tr>
   <tr><td nowrap><b><a href="https://github.com/router-for-me/CLIProxyAPI">CLIProxyAPI</a></b></td><td align="center">48.497</td><td>Bu JavaScript / TypeScript uyarlamasına ilham veren Go uygulaması.</td></tr>
   <tr><td nowrap><b><a href="https://github.com/BerriAI/litellm">LiteLLM</a></b></td><td align="center">57.100</td><td>Kamuya açık fiyatlandırma veri seti maliyet takibi senkronizasyonumuzu besleyen ve sağlayıcı normalizasyon modeli yönlendirmemize yol gösteren yapay zeka ağ geçidi.</td></tr>
   <tr><td nowrap><b><a href="https://github.com/miuuyy/codex-chatgpt-web">codex-chatgpt-web</a></b></td><td align="center">1.410</td><td>Tarayıcı oturumu, yanıt çerçeveleme, kullanım ve web araması bağdaştırıcıları dahil olmak üzere, depoya dahil edilen ChatGPT Web → Codex Responses köprüsüne uyarlanan MIT lisanslı kaynak.</td></tr>
