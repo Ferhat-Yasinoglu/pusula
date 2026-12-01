@@ -8,7 +8,7 @@ Pusula solves the problem of managing multiple AI provider subscriptions, quotas
 
 **Key value:** One endpoint (`http://localhost:20128/v1`), unlimited models, zero downtime, minimal cost.
 
-**Current version:** 1.0.0
+**Current version:** 1.1.0
 
 ## Tech Stack
 
@@ -274,7 +274,7 @@ Pusula solves the problem of managing multiple AI provider subscriptions, quotas
 └── .env.example                  # Environment variable template
 ```
 
-## Key Features (1.0.0)
+## Key Features (1.1.0)
 
 ### Core Proxy
 - **375 AI providers** with automatic format translation
