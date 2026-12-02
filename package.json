@@ -1,6 +1,6 @@
 {
   "name": "pusula",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Pusula: unified AI gateway with 375 providers, RTK+Caveman compression, auto fallback, MCP/A2A, desktop, PWA, and OpenAI-compatible APIs.",
   "type": "module",
   "bin": {
