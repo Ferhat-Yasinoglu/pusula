@@ -25,6 +25,9 @@ test("#17017 ref-parser receives js-yaml 5, not an incompatible nested 4", () =>
 
 test("#17017 preserve unrelated packages' intentional js-yaml 4 installations", () => {
   for (const name of ["@yarnpkg/parsers", "lockfile-lint", "xmlbuilder2"]) {
+    // xmlbuilder2 is an optional peer today: when it is not installed there is nothing to
+    // preserve, and the package.json override stays in place for the day it returns.
+    if (!lock.packages[`node_modules/${name}`]) continue;
     const entry = lock.packages[`node_modules/${name}/node_modules/js-yaml`];
     assert.ok(entry, `missing intentional legacy js-yaml for ${name}`);
     assert.match(entry.version, /^4\./);

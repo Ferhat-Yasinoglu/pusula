@@ -420,7 +420,7 @@
     "keytar": "^7.9.0",
     "onnxruntime-node": "1.30.0",
     "sqlite-vec": "^0.1.9",
-    "wreq-js": "3.3.0"
+    "wreq-js": "3.2.0"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.0",
@@ -523,6 +523,7 @@
     "onnxruntime-node@1.24.3": true
   },
   "overrides": {
+    "cross-spawn": "^7.1.2",
     "browserslist": "^4.28.8",
     "joi": "^18.2.9",
     "onnxruntime-node": "1.30.0",
