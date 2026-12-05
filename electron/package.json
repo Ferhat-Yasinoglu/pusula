@@ -1,6 +1,6 @@
 {
   "name": "pusula-desktop",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Pusula Desktop Application",
   "main": "main.js",
   "author": {
@@ -28,7 +28,7 @@
     "electron-updater": "^6.8.11"
   },
   "devDependencies": {
-    "electron": "^45.2.3",
+    "electron": "^45.5.0",
     "electron-builder": "^26.18.0"
   },
   "overrides": {

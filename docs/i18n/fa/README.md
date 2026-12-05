@@ -6,98 +6,32 @@
 
 <div align="center">
 
-<img src="./docs/screenshots/MainPusula.png" alt="Pusula Dashboard" width="820"/>
+<img src="../../diagrams/readme-compass-hero.svg" width="100%" alt="Pusula. یک نقطهٔ پایانی. همهٔ ارائه‌دهندگان. یک عقربه مسیر را انتخاب می‌کند. با npx pusula اجرا کنید؛ API و داشبورد روی درگاه 20128 هستند."/>
 
-<br/>
-<br/>
+# 🧭 Pusula
 
-# 🧭 Pusula — دروازه هوش مصنوعی رایگان
+**یک نقطهٔ پایانی برای همهٔ ارائه‌دهندگان هوش مصنوعی، و قطب‌نمایی که مسیر را انتخاب می‌کند.**
 
-<img src="./docs/diagrams/readme-hero.svg" width="100%" alt="Pusula — هرگز کدنویسی را متوقف نکنید. هر ابزار هوش مصنوعی ← ۳۵۸ ارائهدهنده — ۱۵۰+ رایگان — از طریق یک نقطه پایانی. Claude Code, Codex, Cursor, Cline, Copilot و Antigravity به Claude / GPT / Gemini رایگان با بازگشت خودکار. فشردهسازی پشتهای RTK + Caveman ۱۵ تا ۹۵ درصد توکنها را ذخیره میکند (میانگین ~۸۹%) — هرگز به محدودیتها نمیرسید. ۳۵۸ ارائهدهنده هوش مصنوعی · ۱۵۰+ سطح رایگان · ~۱.۶۲ میلیارد توکن رایگان در ماه · ۱۹ استراتژی مسیریابی · $۰ برای شروع."/>
-
-</div>
-
-<div align="center">
-
-## 💰 ~1.62B توکن رایگان / ماه
-
-</div>
-
-> رویهمگذاشتن دستی پلنهای رایگان دردسرساز است — دهها SDK، دهها محدودیت نرخ و بدون اینکه بدانید واقعاً چه مقدار در اختیار دارید. Pusula تعداد **489 ورودی پلن رایگان را در 35 کلید استخر تکرارشونده** فهرست میکند و رقم توکن شاخص را از **17 استخری که بودجه ماهانه مثبت و منتشرشده دارند، بهعلاوه پنج سقف Groq برای هر مدل** محاسبه میکند؛ در این محاسبه، استخرهای مشترک تکراری حذف میشوند. سهمیههایی که تنها پس از تأیید هویت منطقهای فعال میشوند (در حال حاضر: ModelScope)، جداگانه نمایش داده میشوند؛ +~6M پشت تأیید هویت منطقهای قرار دارد و هرگز در رقم شاخص جمع زده نمیشود. نتیجه در داشبورد (`/dashboard/free-tiers`) قابل مشاهده باقی میماند.
-
-<img src="./docs/diagrams/free-tier-budget.svg" width="100%" alt="کارت بودجه پلن رایگان Pusula: حدود 1.62B توکن رایگان ثابت در ماه، تا حدود 2.22B در ماه نخست با اعتبارهای ثبتنام، از 35 کلید استخر تکرارشونده مستند که 489 ورودی پلن رایگان فهرستشده را پشت یک نقطه پایانی پوشش میدهند. محاسبهای شفاف با حذف تکرار استخرها — هر استخر مشترک فقط یک بار شمرده میشود، از جمله 17 استخر تکرارشونده با بودجه ماهانه مثبت و منتشرشده برای توکن، بهعلاوه پنج سقف Groq برای هر مدل؛ 13 ارائهدهنده در فهرست ریسک شرایط استفاده با برچسب اجتناب مشخص شدهاند تا خودتان تصمیم بگیرید. نوار بودجه شامل Mistral 1B، Nara 210M، LLM7 150M، xKiro 150M، Groq 30M (پنج سقف برای هر مدل) و استخرهای کوچکتر است؛ همچنین اعتبارهای ثبتنام ماه نخست و ارائهدهندگان همیشگی رایگانِ بدون سقف توکن، جداگانه نمایش داده میشوند تا هرگز رقم شاخص را بهطور مصنوعی افزایش ندهند. میزان مصرفشده/باقیمانده زنده در /dashboard/free-tiers."/>
-
-> خلاصه متحرک صفحه زنده `/dashboard/free-tiers`. روششناسی کامل (حذف تکرار استخرها، سطوح اعتبار، شرایط ارائهدهندگان): **[docs/reference/FREE_TIERS.md](docs/reference/FREE_TIERS.md)**.
->
-> <sub>این ارقام هر دو هفته یکبار بر اساس فهرست زنده مجدداً ممیزی میشوند و **در هر دو جهت تغییر میکنند** — اگر ارائهدهندهای پلن رایگان خود را پایان دهد، عدد کاهش مییابد؛ اگر پلن جدیدی اضافه شود، افزایش پیدا میکند. ما همان چیزی را منتشر میکنیم که فهرست واقعاً محاسبه میکند، نه بهترین حالتِ رو به بالا گردشده.</sub>
-
-<br/>
-
-<div align="center">
-
-<h3>
-
-⭐ اگر PUSULA به شما کمک کرده است در هزینه صرفهجویی کنید و کارتان را آسانتر انجام دهید، به مخزن ستاره بدهید.
-
-</h3>
-
-[![ستارهها](https://img.shields.io/github/stars/Ferhat-Yasinoglu/pusula?style=social)](https://github.com/Ferhat-Yasinoglu/pusula)
-
-### 💬 پرسش و پشتیبانی
-
-**پرسش، پیشنهاد یا مشکلی دارید؟** باگ‌ها و درخواست‌های قابلیت را در [GitHub Issues](https://github.com/Ferhat-Yasinoglu/pusula/issues) ثبت کنید و برای پرسش و پاسخ و گفت‌وگو با دیگر کاربران به [GitHub Discussions](https://github.com/Ferhat-Yasinoglu/pusula/discussions) سر بزنید.
-
-<br/>
-
-## 🧩 در دسترس
-
-[![نسخه npm](https://img.shields.io/npm/v/pusula?color=cb3837&logo=npm)](https://www.npmjs.com/package/pusula)
-![دانلود ماهانه NPM](https://img.shields.io/npm/dm/pusula?label=npm/month&color=cb3837&logo=npm)
+[![npm version](https://img.shields.io/npm/v/pusula?color=cb3837&logo=npm)](https://www.npmjs.com/package/pusula)
 [![GHCR](https://img.shields.io/badge/GHCR-ghcr.io%2Fferhat--yasinoglu%2Fpusula-2496ED?logo=docker&logoColor=white)](https://github.com/Ferhat-Yasinoglu/pusula/pkgs/container/pusula)
-[![مجوز: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
-![دریافتهای Docker](https://img.shields.io/docker/pulls/ferhat-yasinoglu/pusula?label=docker%20pulls&logo=docker&color=2496ED)
-![دانلودهای Electron](https://img.shields.io/github/downloads/ferhat-yasinoglu/pusula/total?style=flat&label=electron%20downloads&logo=electron&color=47848F)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](../../../LICENSE)
+[![Stars](https://img.shields.io/github/stars/Ferhat-Yasinoglu/pusula?style=social)](https://github.com/Ferhat-Yasinoglu/pusula)
 
-<table>
-  <tr>
-    <td align="right"><b>🚀 شروع</b></td>
-    <td align="center"><a href="#-quick-start">🚀 شروع سریع</a></td>
-    <td align="center"><a href="#-more-install-methods--docker-source-pnpm-arch">📦 نصب</a></td>
-    <td align="center"><a href="#-works-the-second-you-install-it--no-keys-no-config">🆓 بدون پیکربندی</a></td>
-  </tr>
-  <tr>
-    <td align="right"><b>💡 یادگیری</b></td>
-    <td align="center"><a href="#-the-promise">💥 وعده</a></td>
-    <td align="center"><a href="#-why-pusula">🤔 چرا Pusula</a></td>
-    <td align="center"><a href="#-what-sets-pusula-apart">🏆 وجه تمایز</a></td>
-  </tr>
-  <tr>
-    <td align="right"><b>⚙️ قابلیتها</b></td>
-    <td align="center"><a href="#-combos--the-flagship">🎯 ترکیبها</a></td>
-    <td align="center"><a href="#-357-ai-providers--152-catalog-marked-free">🌐 ارائهدهندگان</a></td>
-    <td align="center"><a href="#-full-cli--a2a--mcp">🔌 CLI و MCP</a></td>
-  </tr>
-  <tr>
-    <td align="right"></td>
-    <td align="center"><a href="#%EF%B8%8F-save-1595-tokens--automatically">🗜️ فشردهسازی</a></td>
-    <td align="center"><a href="#%EF%B8%8F-where-pusula-runs--anywhere">🖥️ محل اجرا</a></td>
-    <td align="center"><a href="#-private--local-first">🔒 خصوصی</a></td>
-  </tr>
-  <tr>
-    <td align="right"><b>👀 مشاهده</b></td>
-    <td align="center"><a href="#-compatible-clis--coding-agents">🤖 CLIهای سازگار</a></td>
-    <td align="center"><a href="#-community--help">💬 انجمن و راهنما</a></td>
-    <td align="center"><a href="#-contributing">👥 مشارکت</a></td>
-  </tr>
-  <tr>
-    <td align="right"><b>📦 پروژه</b></td>
-    <td align="center"><a href="#%EF%B8%8F-tech-stack">🛠️ پشته فناوری</a></td>
-    <td align="center"><a href="#-documentation">📖 مستندات</a></td>
-    <td align="center"><a href="#-license">📄 مجوز</a></td>
-  </tr>
-</table>
+[وب‌سایت](https://pusula.fyajan.com/landing) · [مستندات](https://pusula.fyajan.com/docs) · [شروع سریع](#quick-start) · [نقشهٔ راه](../../../ROADMAP.md) · [گزارش مشکل](https://github.com/Ferhat-Yasinoglu/pusula/issues)
 
 </div>
+
+Claude Code، Codex، Cursor و دیگر ابزارهایتان را همان‌طور که هستند نگه دارید. نشانی پایهٔ آن‌ها را به Pusula بدهید تا هر درخواست میان 375 ارائه‌دهنده مسیریابی شود (157 مورد لایهٔ رایگان دارند یا کلید نمی‌خواهند) و هر وقت یکی از کار بیفتد یا به سقف نرخ برسد، خودکار به مسیر جایگزین برود.
+
+```bash
+npx pusula
+```
+
+API و داشبورد روی یک درگاه بالا می‌آیند: `http://localhost:20128`.
+
+| 375 ارائه‌دهنده | 157 مورد رایگان یا بدون کلید |     20 راهبرد مسیریابی     |               16 عامل               | 37 ابزار خط فرمان و عامل |     سرور MCP با 110 ابزار     |
+| :-------------: | :--------------------------: | :------------------------: | :---------------------------------: | :----------------------: | :---------------------------: |
+|  پشت یک `/v1`   |        در همان فهرست         | یا راهبرد خودتان را بسازید | هر درخواست `auto` را امتیاز می‌دهند |      آمادهٔ استفاده       | stdio · SSE · streamable HTTP |
 
 <div align="center">
   <b>🌐 به ۴ زبان</b>
@@ -109,597 +43,134 @@
 </div>
 
 <br/>
+
+## 045° · شبکه — هر درخواست، مسیری از آنِ خودش
+
+Pusula پیش از حرکت نقشه را می‌خواند: هر درخواست امتیاز می‌گیرد، از بهترین مسیر فرستاده می‌شود و وقتی راهی بسته شود خودش به مسیر جایگزین می‌رود.
+
+<img src="../../diagrams/tier-cascade.svg" width="100%" alt="جریان درخواست: IDE یا CLI شما یک نقطهٔ پایانی محلی را فراخوانی می‌کند، http://localhost:20128/v1. مسیریاب Pusula تا وقتی مقصد سالمی باقی باشد می‌تواند بین چهار لایهٔ ارائه‌دهنده جابه‌جا شود: اشتراک، کلید API، ارزان و رایگان."/>
+
 <br/>
 
-<div align="center">
+## 090° · فهرست — 375 ارائه‌دهنده، یک فهرست
 
-## 🆓 به محض نصب کار میکند — بدون نیاز به کلید، بدون تنظیمات
+از آزمایشگاه‌های بزرگ تا لایه‌های رایگان؛ برای گفت‌وگو و برنامه‌نویسی، جست‌وجوی وب، دریافت صفحهٔ وب، embedding و ویدیو. 157 مورد لایهٔ رایگان دارند یا کلید نمی‌خواهند؛ 4 مورد پل محلی خط فرمان هستند.
 
-</div>
+لایه‌های رایگان روی هم **حدود ~1.62B توکن رایگان در ماه** می‌شوند. Pusula **467 مدخل لایهٔ رایگان را در 34 کلید استخر تکرارشونده** فهرست می‌کند و هر استخر مشترک را یک بار می‌شمارد؛ سهمیه‌هایی که فقط پس از احراز هویت منطقه‌ای باز می‌شوند جدا نشان داده می‌شوند (+~6M پشت احراز هویت منطقه‌ای) و هرگز به عدد اصلی اضافه نمی‌شوند. عدد زنده در داشبورد در `/dashboard/free-tiers` است و روش محاسبه در [FREE_TIERS.md](docs/reference/FREE_TIERS.md).
 
-<img src="./docs/diagrams/works-zero-config.svg" width="100%" alt="به محض نصب کار میکند — بدون نیاز به تنظیمات. سه مرحله: ۱. نصب — npm i -g pusula، سرور روی localhost:20128 راهاندازی میشود. ۲. ابزار خود را به http://localhost:20128/v1 هدایت کنید — هر ابزار سازگار با OpenAI (مانند Claude Code, Cursor, Cline). ۳. پاسخ میدهد — مدل auto را برای پاسخ فوری فراخوانی کنید، بدون کلید API، بدون ثبتنام، بدون تنظیمات. ارائهدهنده بدون کلید OpenCode Free از پیش در ترکیب auto سیمکشی شده است، بنابراین یک نصب تازه بلافاصله پاسخ میدهد."/>
+<img src="../../diagrams/free-tier-budget.svg" width="100%" alt="کارت بودجهٔ لایهٔ رایگان: حدود 1.62 میلیارد توکن رایگان در ماه، هر استخر مشترک یک بار شمرده می‌شود؛ مقدار مصرف‌شده و باقی‌مانده به‌صورت زنده در داشبورد دیده می‌شود."/>
+
+همهٔ ارائه‌دهندگان با مدل‌ها و نوع احراز هویتشان: [PROVIDER_REFERENCE.md](docs/reference/PROVIDER_REFERENCE.md).
+
+<br/>
+
+## 135° · مسیریابی — مسیریابی‌ای که می‌توان خواند
+
+یک کومبو فهرستی از مدل‌ها به‌اضافهٔ یک راهبرد است. مدل را روی `auto` بگذارید تا Pusula هر نامزد را برای درخواست پیشِ رو امتیاز دهد؛ راهبرد دیگری انتخاب کنید تا ترتیب را خودتان تعیین کنید.
+
+- **20 راهبرد مسیریابی.** هر کدام به پرسش متفاوتی پاسخ می‌دهد: ارزان‌ترین، سریع‌ترین، بیشترین سهمیهٔ باقی‌مانده، بیشترین کانتکست، یا هیئتی که با بحث به پاسخ می‌رسد.
+- **`auto` چگونه به یک نامزد امتیاز می‌دهد: 16 عامل.** هر عامل برای هر درخواست از دادهٔ زنده اندازه‌گیری می‌شود؛ وزن‌ها تعیین می‌کنند هر کدام چقدر در تصمیم سهم دارد و برای هر کومبو قابل تنظیم‌اند.
+
+<img src="../../diagrams/strategies-grid.svg" width="100%" alt="جدول جریان راهبردهای مسیریابی: priority، fill-first، weighted، round-robin و بقیه؛ هر کدام به شکل مسیری که یک درخواست میان مقصدهایش طی می‌کند."/>
+
+جدول راهبردها و وزن‌های امتیازدهی: [AUTO-COMBO.md](docs/routing/AUTO-COMBO.md).
+
+<br/>
+
+## 180° · تاب‌آوری — یک کلید خراب نباید یک ارائه‌دهنده را از کار بیندازد
+
+خطاها در کوچک‌ترین دامنه‌ای که آن‌ها را توضیح می‌دهد جدا می‌شوند. مدلی که به سقف نرخ رسیده فقط همان مدل را قفل می‌کند، کلید خراب فقط همان اتصال را موقتاً کنار می‌گذارد، و کل ارائه‌دهنده تنها پس از خطاهای مکرر سمت سرور دور زده می‌شود.
+
+| نوع اتصال | قطع‌کننده پس از این تعداد خطا باز می‌شود | زمان تلاش دوباره |
+| --------- | ---------------------------------------: | ---------------: |
+| OAuth     |                                    8 خطا |         60 ثانیه |
+| کلید API  |                                   12 خطا |         30 ثانیه |
+| محلی      |                                    2 خطا |         15 ثانیه |
+
+همهٔ پیش‌فرض‌ها با متغیرهای محیطی قابل تغییرند: [RESILIENCE_GUIDE.md](docs/architecture/RESILIENCE_GUIDE.md).
+
+<img src="../../diagrams/resilience-layers.svg" width="100%" alt="سه لایهٔ تاب‌آوری: قطع‌کنندهٔ مدار برای ارائه‌دهنده، زمان استراحت برای هر اتصال و قفل برای هر مدل؛ هر کدام با دامنهٔ خودش."/>
+
+<br/>
+
+## 225° · ابزارها — ابزارهایی را که دارید نگه دارید
+
+37 ابزار خط فرمان، ویرایشگر و عامل از پیش پیکربندی شده‌اند؛ از جمله Claude Code، Codex CLI و Cursor. یک نشانی پایه را عوض کنید و روال کارتان را نگه دارید.
+
+```txt
+Base URL: http://localhost:20128/v1
+API key:  از داشبورد ← Endpoints کپی کنید
+Model:    auto        (یا هر ارائه‌دهنده/مدل، یا نام کومبویی که ساخته‌اید)
+```
+
+درخواست‌ها در قالب‌های OpenAI، Anthropic، Gemini و Responses API همگی پذیرفته می‌شوند. راه‌اندازی هر ابزار: [CLI-TOOLS.md](docs/reference/CLI-TOOLS.md).
+
+<img src="../../diagrams/cli-terminal.svg" width="100%" alt="خط فرمان pusula که ارائه‌دهندگان متصل را در ترمینال فهرست می‌کند."/>
+
+<br/>
+
+## 270° · فشرده‌سازی و MCP — از لایه‌های رایگان بیشتر بهره ببرید
+
+پرامپت‌ها پیش از ارسال فشرده می‌شوند و پاسخ‌های تکراری در حافظهٔ نهان می‌مانند. هر سرآیند پاسخ می‌گوید چه اتفاقی افتاده است. این خط یک پشتهٔ 12 موتوره است؛ هر موتور برچسب بدون‌اتلاف یا بااتلاف دارد و صرفه‌جویی اندازه‌گیری‌شده در بارهای کاری مناسب بین 15٪ تا 95٪ است.
+
+<img src="../../diagrams/compression-pipeline.svg" width="100%" alt="خط فشرده‌سازی: پرامپت پیش از ارسال به ارائه‌دهنده از پشتهٔ موتورها می‌گذرد."/>
+
+همین دروازه یک سرور ابزار و یک عامل هم هست؛ بنابراین مسیریابی، سهمیه و سلامت چیزهایی می‌شوند که یک عامل می‌تواند درباره‌شان بپرسد:
+
+- **سرور MCP با 110 ابزار**، 33 دامنهٔ دسترسی و سه روش انتقال (stdio، SSE، streamable HTTP): [MCP-SERVER.md](docs/frameworks/MCP-SERVER.md)
+- **عامل A2A** روی JSON-RPC 2.0: [A2A-SERVER.md](docs/frameworks/A2A-SERVER.md)
+
+موتورها چگونه کار می‌کنند و چگونه تنظیم می‌شوند: [COMPRESSION_GUIDE.md](docs/compression/COMPRESSION_GUIDE.md).
+
+<br/>
+
+## 315° · داشبورد — یک داشبورد، نه یک فایل YAML
+
+ارائه‌دهندگان، کومبوها، کلیدها، مصرف، هزینه‌ها و سلامت در یک صفحهٔ محلی. همه‌چیز روی همان دستگاهی می‌ماند که Pusula را اجرا می‌کند.
+
+<img src="../../screenshots/MainPusula.png" alt="داشبورد Pusula" width="820"/>
+
+- **رمزنگاری‌شده در حالت ذخیره.** اطلاعات ورود با AES-256-GCM در یک فایل محلی SQLite نگه‌داری می‌شود.
+- **یک درگاه.** API و داشبورد هر دو روی `20128` هستند.
+- **بدون حساب کاربری.** ثبت‌نامی در کار نیست؛ اجرای نخست پوشهٔ داده و کلید رمزنگاری را می‌سازد.
+
+<img src="../../diagrams/privacy-local.svg" width="100%" alt="خصوصی و محلی: کلیدهای شما، دستگاه شما، داده‌های شما."/>
+
+<br/>
+
+<a id="quick-start"></a>
+
+## ⚡ شروع سریع
+
+**در سه گام آماده.** بدون build، بدون فایل پیکربندی.
+
+**1) اجرا کنید**
 
 ```bash
-# نصب تازه، بدون اعتبارنامه — `auto` از قبل کار میکند:
+npx pusula
+```
+
+به Node 22.22.2 یا جدیدتر نیاز دارد (22.x یا 24.x تا 26.x). برای نصب دائمی از `npm install -g pusula` استفاده کنید و سپس `pusula` را اجرا کنید.
+
+**2) ارائه‌دهندگان را وصل کنید**
+
+`http://localhost:20128` را باز کنید، به **Providers** بروید و با OAuth وارد شوید، یک کلید API بچسبانید یا یک لایهٔ رایگان انتخاب کنید. در **Endpoints** برای هر کلاینت خود یک کلید API بسازید.
+
+**3) ابزارهایتان را به آن وصل کنید**
+
+نشانی پایه را `http://localhost:20128/v1` بگذارید و از نام مدل `auto` یا نام کومبویی که ساخته‌اید استفاده کنید.
+
+```bash
+# پس از اتصال دست‌کم یک ارائه‌دهنده، `auto` از طریق آن مسیریابی می‌کند:
 curl http://localhost:20128/v1/chat/completions \
   -H "Content-Type: application/json" \
   -d '{"model":"auto","messages":[{"role":"user","content":"Hello!"}]}'
-```
 
-<sub>یک بکاند رایگان خاص را ترجیح میدهید؟ مستقیماً `oc/…` (OpenCode Free) را فراخوانی کنید. سپس به `auto` ارتقا دهید و اجازه دهید Pusula انتخاب کند.</sub>
-
-<sub>📦 اسکریپتهای شروع سریع را برای **پایتون، Node.js، PHP و cURL** کپی-پیست کنید → [`examples/quickstart/`](examples/quickstart/)</sub>
-
-<br/>
-
-<div align="center">
-
-# 💥 وعده
-
-</div>
-
-<img src="./docs/diagrams/promise-pillars.svg" width="100%" alt="وعده — یک نقطه پایانی و ۳۵۸ ارائهدهنده. بازگشت خودکار (fallback) مسیریابی را تا زمانی که یک هدف سالم دیگر در دسترس باشد، حفظ میکند. شش ستون: بازگشتپذیری انعطافپذیر در میان ۳۵۸ ارائهدهنده · تا ۹۵٪ صرفهجویی در توکن برای بارهای کاری واجد شرایط · شروع با ۰ دلار با بیش از ۱۵۰ سطح رایگان و ۵۴ ارائهدهنده رایگان دائمی/بدون کلید · ۳۶ یکپارچهسازی CLI/عامل از طریق یک پیکربندی · سازگاری با OpenAI، Claude، Gemini و Responses API در /v1 · کنترلهای تولید شامل قطعکنندههای مدار، پنهانسازی TLS، ابزارهای MCP 110، A2A، حافظه، گاردریلها، ارزیابیها و بیش از ۳۹,۰۰۰ اعلان تست استاتیک در بیش از ۵,۱۰۰ فایل تست ردیابی شده."/>
-
-<br/>
-<br/>
-
-<div align="center">
-
-# 🤔 چرا Pusula؟
-
-</div>
-
-<img src="./docs/diagrams/why-pain-fix.svg" width="100%" alt="چرا Pusula — دست از سر و کله زدن با ۱۰ داشبورد، کلیدهای API از کار افتاده و صورتحسابهای غیرمنتظره بردارید. ده مشکل روزمره در مقابل راهحلها: سهمیه منقضی شده استفاده نشده → به حداکثر رساندن اشتراکها؛ محدودیتهای نرخ در حین کدنویسی → بازگشت خودکار ۴ لایه (اشتراک → API → ارزان → رایگان)؛ خروجیهای ابزار که توکنها را میسوزانند → فشردهسازی RTK + Caveman (۱۵-۹۵٪)؛ APIهای گرانقیمت → مسیریابی بهینه شده از نظر هزینه؛ هر ابزار تنظیمات خاص خود را دارد → یک نقطه پایانی، یک داشبورد؛ AI مسدود شده → پروکسی ۳ سطحی + پنهانسازی TLS؛ کلیدهای از کار افتاده → انعطافپذیری ۳ لایه (قطعکنندههای مدار، خنکسازی کلید، قفل مدل)؛ اشتراکگذاری یک اشتراک توسط تیم → مجموعههای کلید با سهمیههای عادلانه؛ پرامپتها از طریق ابر شخص دیگری → اولویت محلی با کلیدهای رمزگذاری شده AES-256-GCM؛ عدم مشاهده هزینهها → تجزیه و تحلیل زنده (استفاده، سهمیه، صرفهجویی، تأخیر p95)."/>
-
-<div align="center">
-
-<img src="./docs/diagrams/tier-cascade.svg" width="100%" alt="جریان درخواست Pusula: IDE یا CLI شما (Claude Code, Cursor, Cline…) یک نقطه پایانی محلی (http://localhost:20128/v1) را فراخوانی میکند؛ روتر هوشمند Pusula (فشردهسازی RTK + Caveman، ۱۹ استراتژی مسیریابی، قطعکنندههای مدار، پنهانسازی TLS، MCP، A2A، گاردریلها) میتواند در میان ۴ سطح ارائهدهنده بازگشت کند تا زمانی که یک هدف سالم واجد شرایط باقی بماند — سطح ۱ اشتراک، سطح ۲ کلید API، سطح ۳ ارزان و سطح ۴ رایگان."/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-## 🎯 کمبوها — قابلیت شاخص
-
-</div>
-
-<img src="./docs/diagrams/strategies-grid.svg" width="100%" alt="نمای متحرک هر 19 راهبرد مسیریابی کمبو — یک کاشی برای هر راهبرد: اولویت، ابتدا پرکردن، وزندار، نوبتی، p2c، کماستفادهترین، تصادفی، تصادفی سختگیرانه، بهینهسازیشده برای هزینه، ظرفیت آزاد، بازه بازنشانی، آگاه از بازنشانی، انتقال زمینه، بهینهسازیشده برای زمینه، بهینهسازیشده برای کش، lkgp، خودکار، همجوشی، خط لوله. برای آشنایی با عملکرد هرکدام، جدول بالا را ببینید."/>
-
-> یک **کمبو** زنجیرهای از مدلها است که Pusula بهصورت **خودکار** درخواستها را میان آنها مسیریابی میکند. اگر سهمیه تمام شود، ارائهدهندهای از کار بیفتد یا هزینهها جهش کنند، کمبو میتواند به مدل سالم و واجد شرایط بعدی منتقل شود. 🛡️
-
-### ⚡ بدون نیاز به پیکربندی — فقط از `auto` استفاده کنید
-
-نیازی به ساخت کمبو نیست. مدل خود را روی `auto` (یا یکی از گونههای آن) تنظیم کنید تا Pusula با استفاده از ارائهدهندگان متصل شما، یک کمبوی مجازی با امتیازدهی زنده بسازد:
-
-<table>
-  <tr><th align="left">شناسه مدل</th><th align="left">برای چه چیزی بهینهسازی میشود</th></tr>
-  <tr><td align="left" nowrap><code>auto</code></td><td align="left">🎯 پیشفرض متعادل (LKGP — ارائهدهنده موفق اخیر شما را حفظ میکند)</td></tr>
-  <tr><td align="left" nowrap><code>auto/coding</code></td><td align="left">🧑💻 وزندهی کیفیتمحور برای تولید کد</td></tr>
-  <tr><td align="left" nowrap><code>auto/fast</code></td><td align="left">⚡ ابتدا کمترین تأخیر</td></tr>
-  <tr><td align="left" nowrap><code>auto/cheap</code></td><td align="left">💰 ابتدا کمهزینهترین گزینه بهازای هر توکن</td></tr>
-  <tr><td align="left" nowrap><code>auto/offline</code></td><td align="left">🔋 ابتدا بیشترین ظرفیت آزاد سهمیه / محدودیت نرخ</td></tr>
-  <tr><td align="left" nowrap><code>auto/smart</code></td><td align="left">🔭 کیفیتمحور + 10٪ کاوش برای یافتن مدلهای بهتر</td></tr>
-  <tr><td align="left" nowrap><code>auto/lkgp</code></td><td align="left">📌 پایبندی صریح به آخرین ارائهدهنده موفق شناختهشده</td></tr>
-  <tr><td align="left" nowrap><code>auto/chaos</code></td><td align="left">🧪 وزندهی تزریق خطا برای آزمون تابآوری (مهندسی آشوب)</td></tr>
-</table>
-
-##
-
-### 🔀 یا کمبوی خودتان را بسازید — 19 راهبرد مسیریابی
-
-همه **19** راهبرد — در هر گام کمبو آنها را با هم ترکیب کنید:
-
-<table>
-  <tr>
-    <th>#</th>
-    <th align="left">راهبرد</th>
-    <th align="left">عملکرد</th>
-  </tr>
-  <tr>
-    <td align="center">1</td>
-    <td nowrap><code>priority</code></td>
-    <td>فهرست مرتبشده با اولویت اولین هدف — هرکدام را پیش از رفتن به بعدی کاملاً مصرف میکند 🥇</td>
-  </tr>
-  <tr>
-    <td align="center">2</td>
-    <td nowrap><code>fill-first</code></td>
-    <td>پیش از رفتن به هدف بعدی، سهمیه هر هدف را کاملاً پر میکند</td>
-  </tr>
-  <tr>
-    <td align="center">3</td>
-    <td nowrap><code>weighted</code></td>
-    <td>انتخاب تصادفی وزندار بر اساس وزن هر هدف</td>
-  </tr>
-  <tr>
-    <td align="center">4</td>
-    <td nowrap><code>round-robin</code></td>
-    <td>گردش میان هدفها بهترتیب</td>
-  </tr>
-  <tr>
-    <td align="center">5</td>
-    <td nowrap><code>p2c</code></td>
-    <td>توازن بار تصادفی با روش انتخاب از میان دو گزینه</td>
-  </tr>
-  <tr>
-    <td align="center">6</td>
-    <td nowrap><code>least-used</code></td>
-    <td>انتخاب هدفی با کمترین بار فعلی</td>
-  </tr>
-  <tr>
-    <td align="center">7</td>
-    <td nowrap><code>random</code></td>
-    <td>انتخاب تصادفی یکنواخت (با حذف موارد تکراری)</td>
-  </tr>
-  <tr>
-    <td align="center">8</td>
-    <td nowrap><code>strict-random</code></td>
-    <td>انتخاب تصادفی بدون حذف تکرارها 🎲</td>
-  </tr>
-  <tr>
-    <td align="center">9</td>
-    <td nowrap><code>cost-optimized</code></td>
-    <td>کمینهسازی هزینه دلاری هر درخواست بر اساس قیمتگذاری زنده کاتالوگ 💸</td>
-  </tr>
-  <tr>
-    <td align="center">10</td>
-    <td nowrap><code>headroom</code></td>
-    <td>انتخاب هدفی با بیشترین سهمیه باقیمانده</td>
-  </tr>
-  <tr>
-    <td align="center">11</td>
-    <td nowrap><code>reset-window</code></td>
-    <td>ترجیح هدفی که بازه سهمیهاش زودتر بازنشانی میشود</td>
-  </tr>
-  <tr>
-    <td align="center">12</td>
-    <td nowrap><code>reset-aware</code></td>
-    <td>رتبهبندی بر اساس زمان بازنشانی سهمیه — ابتدا بازههای کوتاهتر 📊</td>
-  </tr>
-  <tr>
-    <td align="center">13</td>
-    <td nowrap><code>context-relay</code></td>
-    <td>انتقال زمینه میان هدفها برای مکالمات طولانی 🧠</td>
-  </tr>
-  <tr>
-    <td align="center">14</td>
-    <td nowrap><code>context-optimized</code></td>
-    <td>انتخاب مناسبترین گزینه برای اندازه فعلی زمینه</td>
-  </tr>
-  <tr>
-    <td align="center">15</td>
-    <td nowrap><code>cache-optimized</code></td>
-    <td>اختصاص هر پیشوند قابلاستفاده مجدد پرامپت به همان حساب — برای بیشینهسازی اصابتهای کش پرامپت 🎯</td>
-  </tr>
-  <tr>
-    <td align="center">16</td>
-    <td nowrap><code>lkgp</code></td>
-    <td>آخرین مسیر موفق شناختهشده — ارائهدهنده موفق اخیر را حفظ میکند و سپس به قواعد جایگزین برمیگردد</td>
-  </tr>
-  <tr>
-    <td align="center">17</td>
-    <td nowrap><code>auto</code></td>
-    <td>امتیازدهی زنده 16عاملی در تمام اتصالها 🤖</td>
-  </tr>
-  <tr>
-    <td align="center">18</td>
-    <td nowrap><code>fusion</code></td>
-    <td>ارسال همزمان به مجموعهای از مدلها + یک داور که یک پاسخ واحد را ترکیب میکند 🧬</td>
-  </tr>
-  <tr>
-    <td align="center">19</td>
-    <td nowrap><code>pipeline</code></td>
-    <td>زنجیرهسازی گامها — خروجی هر هدف به هدف بعدی داده میشود 🔗</td>
-  </tr>
-</table>
-
-<sub>موتور Auto-Combo هر گزینه را بر اساس **16 عامل** (سلامت، سهمیه، هزینه، تأخیر، تناسب با وظیفه، کیفیت، دسترسپذیری نشست و موارد دیگر) امتیازدهی میکند — به [`docs/routing/AUTO-COMBO.md`](docs/routing/AUTO-COMBO.md) مراجعه کنید.</sub>
-
-##
-
-### 🧱 تابآوری بهصورت داخلی تعبیه شده است (3 لایه مستقل)
-
-<img src="./docs/diagrams/resilience-layers.svg" width="100%" alt="تابآوری Pusula — ۳ لایه مستقل خودترمیمشونده؛ لایه مناسب برای خرابی مناسب. لایه ۱، قطعکننده مدار ارائهدهنده (کل ارائهدهنده): فقط با خطاهای 408/5xx فعال میشود؛ آستانهها: OAuth 8× / کلید API ‏12× / محلی 2×؛ پس از 60s/30s/15s برای یک بررسی HALF-OPEN بازنشانی میشود؛ بازیابی تنبل؛ در حالت OPEN، ترکیب درخواست را به ارائهدهنده بعدی هدایت میکند. لایه ۲، دوره انتظار اتصال (یک کلید/حساب): مقدار پایه 5s برای OAuth / ‏3s برای کلید API؛ عقبنشینی نمایی ×2 همراه با محافظ جلوگیری از هجوم همزمان؛ خطای 429 از Retry-After پیروی میکند؛ موفقیت تمام وضعیتهای خطا را پاک میکند؛ کلیدی که در دوره انتظار است نادیده گرفته میشود، درحالیکه کلیدهای همرده به سرویسدهی ادامه میدهند. لایه ۳، قفل مدل (یک مدل): خطای 429 مختص هر مدل، خطای محلی 404 یا رد شدن حالت، فقط همان مدل را قفل میکند — هرگز کل اتصال را قفل نمیکند. وضعیتهای نهایی (مسدودشده، منقضیشده، اعتبار تمامشده) برای اپراتور هستند، نه دورههای انتظار."/>
-
-<sub>📖 [موتور ترکیب خودکار](docs/routing/AUTO-COMBO.md) · [راهنمای تابآوری](docs/architecture/RESILIENCE_GUIDE.md)</sub>
-
-<br/>
-
-<div align="center">
-
-## 🏆 چه چیزی Pusula را متمایز میکند
-
-</div>
-
-<img src="./docs/diagrams/comparison-table.svg" width="100%" alt="چه چیزی Pusula را متمایز میکند — یک نمای کلی از ویژگیهای قدیمی در مقایسه با 9router، OpenRouter، CLIProxyAPI و LiteLLM در ۱۳ قابلیت. Pusula: ۳۵۸ ارائهدهنده، بیش از ۱۵۰ ردیف رایگان داخلی، ۱۹ استراتژی مسیریابی، فشردهسازی توکن با ۱۲ موتور، سرور MCP داخلی با ۱۱۰ ابزار، پروتکل عامل A2A، حافظه پایدار، گاردریلها، عوامل ابری، پنهانکاری اثر انگشت TLS، دسکتاپ/Termux/PWA و ۴۲ زبان رابط کاربری بینالمللی. Pusula دارای مجوز MIT است و قابلیت میزبانی شخصی دارد. قابلیتها و تعداد رقبا ممکن است تغییر کند؛ به متدولوژی پیوند داده شده مراجعه کنید."/>
-
-<sub>📊 متدولوژی کامل و جزئیات هر ویژگی در مقایسه با 9router، OpenRouter، CLIProxyAPI و LiteLLM → [`docs/comparison/PUSULA_VS_ALTERNATIVES.md`](docs/comparison/PUSULA_VS_ALTERNATIVES.md)</sub>
-
-<br/>
-
-<div align="center">
-
-## 🤖 رابطهای خط فرمان و عاملهای کدنویسی سازگار
-
-> یک پیکربندی — `http://localhost:20128/v1` — و **هر** محیط توسعه یا رابط خط فرمان هوش مصنوعی با مدلهای رایگان و کمهزینه اجرا میشود.
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="76"><a href="https://github.com/anthropics/claude-code"><img src="./public/providers/claude.svg" width="40" alt="Claude Code"/><br/><sub><b>Claude Code</b></sub><br/><sub>                           </sub></a></td>
-    <td align="center" width="76"><a href="https://github.com/openai/codex"><img src="./public/providers/codex.svg" width="40" alt="Codex CLI"/><br/><sub><b>Codex CLI</b></sub><br/><sub>                           </sub></a></td>
-    <td align="center" width="76"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/cline.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/cline.svg" width="40" alt="Cline"/></picture><br/><sub><b>Cline</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><a href="https://github.com/Kilo-Org/kilocode"><img src="./public/providers/cli-generic.svg" width="40" alt="Kilo Code"/><br/><sub><b>Kilo Code</b></sub><br/><sub>                           </sub></a></td>
-    <td align="center" width="76"><a href="https://github.com/Zoo-Code-Org/Zoo-Code"><img src="./public/providers/cli-generic.svg" width="40" alt="Zoo Code"/><br/><sub><b>Zoo Code</b></sub><br/><sub>                           </sub></a></td>
-    <td align="center" width="76"><img src="./public/providers/continue.svg" width="40" alt="Continue"/><br/><sub><b>Continue</b></sub><br/><sub>                           </sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="Aider"/><br/><sub><b>Aider</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="ForgeCode"/><br/><sub><b>ForgeCode</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="jcode"/><br/><sub><b>jcode</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/deepseek.svg" width="40" alt="DeepSeek TUI"/><br/><sub><b>DeepSeek TUI</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="CodeWhale"/><br/><sub><b>CodeWhale</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><a href="https://github.com/anomalyco/opencode"><img src="./public/providers/cli-generic.svg" width="40" alt="OpenCode"/><br/><sub><b>OpenCode</b></sub><br/><sub>                           </sub></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="Factory Droid"/><br/><sub><b>Factory Droid</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/copilot.svg" width="40" alt="GitHub Copilot CLI"/><br/><sub><b>Copilot CLI</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/cursor.svg" width="40" alt="Cursor CLI"/><br/><sub><b>Cursor CLI</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="Smelt"/><br/><sub><b>Smelt</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="Pi (pi-coding-agent)"/><br/><sub><b>Pi</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/grok.svg" width="40" alt="Grok Build (xAI)"/><br/><sub><b>Grok Build</b></sub><br/><sub>                           </sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="76"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/nousresearch.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/nousresearch.svg" width="40" alt="Hermes Agent (Nous Research)"/></picture><br/><sub><b>Hermes Agent</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/openclaw.svg" width="40" alt="OpenClaw"/><br/><sub><b>OpenClaw</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/goose.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/goose.svg" width="40" alt="Goose"/></picture><br/><sub><b>Goose</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="Open Interpreter"/><br/><sub><b>Open Interpreter</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="Warp AI"/><br/><sub><b>Warp AI</b></sub><br/><sub>                           </sub></td>
-  </tr>
-</table>
-</div>
-
-<div align="center">
-<b>＋ با این موارد نیز کار میکند</b> · Agent Deck · Kiro · Command Code · Antigravity · Windsurf · AMP · <b>هر ابزار سازگار با OpenAI</b>
-</div>
-
-<sub>📖 راهاندازی اختصاصی هر ابزار برای همهٔ ۳۶ ابزار (۲۶ ابزار CLI Code و ۱۰ عامل CLI) ← [`docs/reference/CLI-TOOLS.md`](docs/reference/CLI-TOOLS.md) · 🧩 افزونهٔ OpenCode ← [`@pusula/opencode-provider`](https://www.npmjs.com/package/@pusula/opencode-provider)</sub>
-
-</div>
-
-<br/>
-
-**هر CLI پشتیبانیشده را تنها با یک فرمان از طریق Pusula اجرا کنید** — بدون نوشتن فایل پیکربندی،
-با تزریق اعتبارنامهها بهصورت جداگانه برای هر فرایند و یک پوشهٔ خانگی موقت و ایزوله برای Qwen/Gemini:
-
-```bash
-pusula run claude   --model openai/gpt-5.4          # Claude Code
-pusula run codex    --model glm/glm-5.2             # OpenAI Codex CLI
-pusula run aider    --model glm/glm-5.2 -- --message "reply OK"
-pusula run goose    --model glm/glm-5.2
-pusula run opencode --model glm/glm-5.2 -- run "reply OK"
-pusula run qwen     --model glm/glm-5.2 -- -p "reply OK"
-pusula run gemini   --model glm/glm-5.2 -- --skip-trust -p "reply OK"
-
-# یا ارائهدهنده و مدل را بهصورت تعاملی انتخاب کنید و پیکربندی خود ابزار را بنویسید:
-pusula configure codex          # همچنین: claude opencode qwen aider goose gemini cline continue kilo
-```
-
-هر فرمان از زمینهٔ راهدور فعال (`pusula connect <host>`) پیروی میکند، `--dry-run`
-متغیرهای محیطی/آرگومانهای دقیق را بدون اجرا پیشنمایش میکند، و `--api-key-env NAME` اسرار را
-از تاریخچهٔ پوستهٔ شما دور نگه میدارد. ← [یکپارچهسازیهای CLI](docs/guides/CLI-INTEGRATIONS.md)
-
-<br/>
-
-<div align="center">
-
-## 🌐 357 ارائهدهندهٔ هوش مصنوعی — 152 مورد با برچسب رایگان در کاتالوگ
-
-</div>
-
-> **357 ارائهدهندهٔ ثبتشده** در مجموعههای مرجع چت، رسانه، جستوجو، محلی، عامل ابری و سیستم، شامل **152 مورد دارای فرادادهٔ اکتشافی `hasFree: true`**. رجیستری مدلهای چت شامل **229 ارائهدهنده / 2,554 جفت متمایز ارائهدهنده-مدل / 1,283 شناسهٔ خام مدل** است؛ کاتالوگ جداگانهٔ بودجهٔ رایگان نیز **491 ردیف بهازای هر مدل**، **35 مخزن دورهای** و **54 ارائهدهندهٔ رایگان همیشگیِ دورهای/بدون کلید** دارد. این مخرجها آگاهانه متفاوتاند؛ تعریفها و محاسباتی که مخزنهای تکراری از آنها حذف شدهاند، در [مرجع ارائهدهندگان](docs/reference/PROVIDER_REFERENCE.md) و [سطوح رایگان](docs/reference/FREE_TIERS.md) آمدهاند.
-
-<div align="center">
-
-### 🏢 همهٔ آزمایشگاههای بزرگ — از طریق یک نقطهٔ پایانی
-
-<table>
-  <tr>
-    <td align="center" width="80"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/openai.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/openai.svg" width="40" alt="OpenAI"/></picture><br/><sub>OpenAI</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/claude-color.svg" width="40" alt="Anthropic"/><br/><sub>Anthropic</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/gemini-color.svg" width="40" alt="Gemini"/><br/><sub>Gemini</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/grok.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/grok.svg" width="40" alt="xAI Grok"/></picture><br/><sub>xAI Grok</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/deepseek-color.svg" width="40" alt="DeepSeek"/><br/><sub>DeepSeek</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/mistral-color.svg" width="40" alt="Mistral"/><br/><sub>Mistral</sub><br/><sub>                           </sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/qwen-color.svg" width="40" alt="Qwen"/><br/><sub>Qwen</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/meta-color.svg" width="40" alt="Meta Llama"/><br/><sub>Meta Llama</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/groq.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/groq.svg" width="40" alt="Groq"/></picture><br/><sub>Groq</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/nvidia-color.svg" width="40" alt="NVIDIA"/><br/><sub>NVIDIA</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/minimax-color.svg" width="40" alt="MiniMax"/><br/><sub>MiniMax</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/cohere-color.svg" width="40" alt="Cohere"/><br/><sub>Cohere</sub><br/><sub>                           </sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/perplexity-color.svg" width="40" alt="Perplexity"/><br/><sub>Perplexity</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/huggingface-color.svg" width="40" alt="Hugging Face"/><br/><sub>HuggingFace</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/together-color.svg" width="40" alt="Together"/><br/><sub>Together</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/fireworks-color.svg" width="40" alt="Fireworks"/><br/><sub>Fireworks</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/cloudflare-color.svg" width="40" alt="Cloudflare"/><br/><sub>Cloudflare</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/baidu-color.svg" width="40" alt="Baidu"/><br/><sub>Baidu</sub><br/><sub>                           </sub></td>
-  </tr>
-</table>
-
-<sub>…و بیش از 330 مورد دیگر — همهٔ آیکونها بهصورت زنده از کاتالوگ ارائهدهندگان داشبورد بارگیری میشوند. 📖 [مرجع ارائهدهندگان](docs/reference/PROVIDER_REFERENCE.md)</sub>
-
-<br/>
-
-### 🆓 رایگان برای همیشه — $0، بدون نیاز به کارت بانکی
-
-<table>
-  <tr>
-    <td align="center" width="150"><img src="./public/providers/cli-generic.svg" width="42" alt="OpenCode Zen"/><br/><b>OpenCode Zen</b><br/><sub>DeepSeek V4, Nemotron 3<br/>بدون محدودیت توکن</sub></td>
-    <td align="center" width="150"><img src="./public/providers/cli-generic.svg" width="42" alt="Kilo Code"/><br/><b>Kilo Code</b><br/><sub>مسیریاب خودکار، Tencent Hy3<br/>برای همیشه رایگان</sub></td>
-    <td align="center" width="150"><img src="./public/providers/requesty.svg" width="42" alt="Requesty"/><br/><b>Requesty</b><br/><sub>GPT-OSS 120B, Nemotron<br/>برای همیشه رایگان</sub></td>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/siliconcloud-color.svg" width="42" alt="SiliconFlow"/><br/><b>SiliconFlow</b><br/><sub>DeepSeek V3.2 / R1<br/>سطح رایگان</sub></td>
-    <td align="center" width="150"><img src="./public/providers/zhipu.svg" width="42" alt="Z.AI GLM"/><br/><b>Z.AI GLM</b><br/><sub>GLM-4.7 / 4.5-Flash<br/>برای همیشه رایگان</sub></td>
-    <td align="center" width="150"><img src="./public/providers/baidu.svg" width="42" alt="Baidu ERNIE"/><br/><b>Baidu ERNIE</b><br/><sub>ERNIE 4.0<br/>برای همیشه رایگان</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/qoder-color.svg" width="42" alt="Qoder AI"/><br/><b>Qoder AI</b><br/><sub>Qwen3-Max, Kimi-K2<br/>رایگان و نامحدود</sub></td>
-    <td align="center" width="150"><img src="./public/providers/pollinations.svg" width="42" alt="Pollinations"/><br/><b>Pollinations</b><br/><sub>GPT, Llama, Claude<br/>بدون نیاز به کلید</sub></td>
-    <td align="center" width="150"><img src="./public/providers/cloudflare.svg" width="42" alt="Cloudflare AI"/><br/><b>Cloudflare AI</b><br/><sub>بیش از 50 مدل<br/>10K نورون در روز</sub></td>
-    <td align="center" width="150"><img src="./public/providers/nvidia.svg" width="42" alt="NVIDIA NIM"/><br/><b>NVIDIA NIM</b><br/><sub>GLM, MiniMax<br/>حدود 40 RPM رایگان</sub></td>
-    <td align="center" width="150"><img src="./public/providers/cerebras.svg" width="42" alt="Cerebras"/><br/><b>Cerebras</b><br/><sub>GLM 4.7، GPT-OSS<br/>1M توکن در روز</sub></td>
-    <td align="center" width="150"><img src="./public/providers/openrouter.svg" width="42" alt="OpenRouter"/><br/><b>OpenRouter</b><br/><sub>مدلهای :free<br/>+$10 ← RPM بالاتر</sub></td>
-  </tr>
-</table>
-
-📖 فهرست کاملِ قابلخواندن توسط ماشین ← [`docs/reference/PROVIDER_REFERENCE.md`](docs/reference/PROVIDER_REFERENCE.md)
-
-<br/>
-</div>
-
-<div align="center">
-
-## 🖥️ Pusula کجا اجرا میشود — همهجا
-
-</div>
-
-> همان برنامه، دستگاه شما، قوانین شما. از نصب سراسری با npm گرفته تا اجرا روی **گوشی شما** از طریق Termux.
-
-<table>
-  <tr><th align="left">پلتفرم</th><th align="left">نصب</th><th align="left">ویژگیهای برجسته</th></tr>
-  <tr><td align="left" nowrap>📦 <b>npm (سراسری)</b></td><td align="left" nowrap><code>npm install -g pusula</code></td><td align="left">یک فرمان، روی هر سیستمعامل</td></tr>
-  <tr><td align="left" nowrap>🐳 <b>Docker</b></td><td align="left" nowrap><code>docker run … ferhat-yasinoglu/pusula</code></td><td align="left">چندمعماری <b>AMD64 + ARM64</b></td></tr>
-  <tr><td align="left" nowrap>🖥️ <b>دسکتاپ (Electron)</b></td><td align="left" nowrap><code>npm run electron:build</code></td><td align="left">پنجره بومی + سینی سیستم — <b>Windows / macOS / Linux</b></td></tr>
-  <tr><td align="left" nowrap>💪 <b>ARM</b></td><td align="left" nowrap><code>arm64</code> بومی</td><td align="left">Raspberry Pi، سرورهای ARM، Apple Silicon</td></tr>
-  <tr><td align="left" nowrap>📱 <b>Android (Termux)</b></td><td align="left" nowrap><code>pkg install nodejs && npx -y pusula</code></td><td align="left">بدون نیاز به روت، بهصورت ۲۴/۷ <b>روی گوشی شما</b> اجرا میشود</td></tr>
-  <tr><td align="left" nowrap>📲 <b>PWA</b></td><td align="left" nowrap>«افزودن به صفحه اصلی»</td><td align="left">تمامصفحه، آفلاین، قابل نصب از مرورگر</td></tr>
-  <tr><td align="left" nowrap>🧩 <b>افزونه OpenCode</b></td><td align="left" nowrap><code>@pusula/opencode-provider</code></td><td align="left">یکپارچهسازی بومی با OpenCode</td></tr>
-  <tr><td align="left" nowrap>🛠️ <b>از کد منبع</b></td><td align="left" nowrap><code>npm install && npm run dev</code></td><td align="left">تغییرش دهید و مشارکت کنید</td></tr>
-</table>
-
-<sub>📖 [راهنمای Docker](docs/guides/DOCKER_GUIDE.md) · [دسکتاپ](electron/README.md) · [Termux](docs/guides/TERMUX_GUIDE.md) · [PWA](docs/guides/PWA_GUIDE.md) · [OpenCode](docs/frameworks/OPENCODE.md)</sub>
-
-<br/>
-
-<div align="center">
-
-## 🔒 خصوصی و با اولویت اجرای محلی
-
-</div>
-
-<img src="./docs/diagrams/privacy-local.svg" width="100%" alt="خصوصی و با اولویت اجرای محلی — دروازه و صفحهٔ کنترل Pusula روی دستگاه شما اجرا میشوند. پرامپتها به ارائهدهندهٔ بالادستیِ انتخابشده برای هر درخواست ارسال میشوند؛ Pusula هیچ واسط میزبانیشدهای برای پردازش پرامپت اضافه نمیکند و تلهمتری بهصورت پیشفرض غیرفعال است. اطلاعات احراز هویت در حالت ذخیرهشده با AES-256-GCM رمزنگاری میشوند؛ کنترلها شامل محدودسازی دامنهٔ کلید API، فیلترکردن IP، محدودیت نرخ، محافظت در برابر تزریق پرامپت، پاکسازی هدرهای بالادستی، حذف اختیاری اطلاعات شناسایی شخصی، خطاهای پاکسازیشده و یک ردپای ممیزی محلی SQLite هستند. Pusula با مجوز MIT عرضه شده و قابلیت میزبانی شخصی دارد."/>
-
-<sub>📖 [مجوزدهی](docs/architecture/AUTHZ_GUIDE.md) · [محافظها](docs/security/GUARDRAILS.md) · [انطباق](docs/security/COMPLIANCE.md)</sub>
-
-<br/>
-
-<div align="center">
-
-## 🔌 CLI کامل + A2A و MCP
-
-</div>
-
-> فراتر از سرور، Pusula یک **مرکز کنترل کامل خط فرمان** با **بیش از 80 فرمان** است و در کنار آن پروتکلهای باز عامل را ارائه میدهد تا یک عامل هوش مصنوعی بتواند **بهتنهایی** آن را کنترل کند.
-
-### ⌨️ یک CLI واقعی (نه فقط `start`)
-
-```bash
-pusula               # ارائهٔ دروازه + داشبورد (درگاه 20128)
-pusula chat          # کلاینت تعاملی گفتوگوی TUI (دستورهای اسلش: /model /combo /skill /memory)
-pusula setup         # راهانداز هدایتشده برای نخستین اجرا
-pusula doctor        # عیبیابی ارائهدهندگان، درگاهها و وابستگیهای بومی
-```
-
-### 🛰️ حالت راه دور — CLI را اینجا و Pusula را روی یک VPS اجرا کنید
-
-Pusula روی یک سرور است؟ با **همان CLI** آن را از لپتاپ خود کنترل کنید. یک بار
-با یک توکن دسترسی دارای دامنهٔ محدود وارد شوید؛ سپس هر فرمان، سرور راه دور را هدف قرار میدهد.
-
-```bash
-pusula connect 192.168.0.15            # گذرواژه ← توکن دارای دامنهٔ محدود، ذخیرهشده بهعنوان یک زمینه
-pusula models list                     # ← روی سرور راه دور اجرا میشود
-pusula configure codex                 # ← یک مدل راه دور را انتخاب و یک پروفایل محلی Codex ایجاد میکند
-pusula tokens create --name ci --scope read   # ایجاد توکنهایی با دسترسی محدودتر برای دستگاههای دیگر
-pusula contexts use default            # ← بازگشت به سرور محلی
-```
-
-دامنهٔ دسترسی توکنها `read` / `write` / `admin` است؛ مسیرهایی که فرایند اجرا میکنند فقط به رابط حلقهٔ محلی محدود میمانند.
-<sub>📖 [حالت راه دور](docs/guides/REMOTE-MODE.md)</sub>
-
-<div align="left">
-
-<img src="./docs/diagrams/cli-terminal.svg" width="50%" alt="نمایش متحرک ترمینال از CLI مربوط به Pusula — شامل pusula providers list،‏ pusula combo list و pusula health — با گردش میان مجموعهٔ سطحبالای 86 فرمان: providers · oauth · keys · combo · nodes · models · cache · compression · cost · usage · quota · health · resilience · telemetry · logs · audit · mcp · a2a · cloud · memory · skills · eval · tunnel · backup · sync · webhooks · policy · pricing · translator · simulate …"/>
-
-</div>
-
-### 🤝 یک عامل را متصل کنید — تا خود Pusula را کنترل کند
-
-Pusula را از طریق **MCP**،‏ **A2A**، یک **REST API**،‏ **وبهوکها** یا یک **CLI راه دور** در دسترس قرار دهید — هر عامل توانمند (یا کد خودتان) کلیدهای کنترل تمام دروازه را در اختیار میگیرد: مسیریابی، ارائهدهندگان، ترکیبها، حافظهٔ نهان، فشردهسازی و حافظه — بهصورت خودمختار. نقاط پایانی HTTP زیر در `http://localhost:20128` ارائه میشوند.
-
-<table>
-  <tr><th align="left">رابط</th><th align="left">نقطهٔ پایانی / فرمان</th><th align="left">کاربرد</th></tr>
-  <tr><td align="left" nowrap>🧰 <b>MCP (stdio)</b></td><td align="left" nowrap><code>pusula --mcp</code></td><td align="left">اتصال به Claude Desktop،‏ Cursor یا هر کلاینت MCP</td></tr>
-  <tr><td align="left" nowrap>🌊 <b>MCP (HTTP)</b></td><td align="left" nowrap><code>/api/mcp/stream</code></td><td align="left">MCP راه دور — <b>110 ابزار</b>، 33 دامنهٔ دسترسی (اعمال محدودیت بهصورت اختیاری)، ردپای ممیزی کامل</td></tr>
-  <tr><td align="left" nowrap>📡 <b>MCP (SSE)</b></td><td align="left" nowrap><code>/api/mcp/sse</code></td><td align="left">انتقال جریانی MCP</td></tr>
-  <tr><td align="left" nowrap>🤝 <b>A2A</b></td><td align="left" nowrap><code>/.well-known/agent.json</code></td><td align="left">ارتباط عاملبهعامل،‏ <b>JSON-RPC 2.0</b> + SSE،‏ 6 مهارت</td></tr>
-  <tr><td align="left" nowrap>🌐 <b>REST API</b></td><td align="left" nowrap><code>/v1/*</code></td><td align="left">سازگار با OpenAI — گفتوگو، تعبیهسازیها، تصاویر، صدا و OCR</td></tr>
-  <tr><td align="left" nowrap>🔔 <b>وبهوکها</b></td><td align="left" nowrap><code>/api/webhooks</code></td><td align="left">ارسال رویدادهای درخواست / سهمیه به Slack یا هر URL دلخواه</td></tr>
-  <tr><td align="left" nowrap>🛰️ <b>CLI راه دور</b></td><td align="left" nowrap><code>pusula connect <host></code></td><td align="left">کنترل یک نمونهٔ راه دور با توکنهای دسترسی دارای دامنهٔ محدود</td></tr>
-</table>
-
-```bash
-# مجموعهابزار کامل Pusula را از طریق MCP در اختیار Claude Code قرار دهید:
-claude mcp add-server pusula --type http --url http://localhost:20128/api/mcp/stream
-```
-
-<sub>📖 [سرور MCP](docs/frameworks/MCP-SERVER.md) · [سرور A2A](docs/frameworks/A2A-SERVER.md) · [پروتکلهای عامل](docs/frameworks/AGENT_PROTOCOLS_GUIDE.md)</sub>
-
-<br/>
-
-<div align="center">
-
-## 🗜️ صرفهجویی خودکار ۱۵ تا ۹۵٪ در توکنها
-
-</div>
-
-### 📖 نحوه کار — خط لوله، معماری و محاسبات صرفهجویی
-
-<img src="./docs/diagrams/compression-pipeline.svg" width="100%" alt="خط لوله فشردهسازی Pusula: یک درخواست نمونه ۱۰٬۰۰۰ توکنی از سمت کلاینت از میان ۱۲ موتور ترکیبپذیر — Session-Dedup، CCR، Lite، RTK، Responses Tool Output، Headroom، Relevance، Caveman، Aggressive، LLMLingua-2، Ultra و OmniGlyph — عبور میکند و در نمونه پشتهای مستندشده میتواند با حدود ۱٬۰۸۰ توکن به ارائهدهنده برسد. محتوای ساختاریافته با محافظهای نگهداشت و دروازههای صحتسنجی هر مرحله محافظت میشود؛ حالتهای صریحاً اتلافی یا آزمایشی ممکن است محتوای واجد شرایط را تغییر دهند."/>
-
-ترکیب پشتهای پیشفرض، `RTK → Caveman` را اجرا میکند. وقتی هر دو روی یک محموله ابزار/زمینه یکسان اعمال شوند، صرفهجوییها بهصورت مرکب محاسبه میشوند:
-
-```txt
-combined = 1 − (1 − RTK) × (1 − Caveman_input)
-average  = 1 − (1 − 0.80) × (1 − 0.46) = 89.2%
-range    = 78.4 – 94.6%
-```
-
-بلوکهای کد، URLها، JSON و دادههای ساختاریافته **همیشه توسط موتور نگهداشت محافظت میشوند**.
-
-> **وقتی چند توکن کار را راه میاندازند، چرا از توکنهای زیاد استفاده کنیم؟** هر درخواست بهصورت **شفاف** از خط لوله فشردهسازی Pusula عبور میکند — بدون نیاز به تغییر در کلاینت. اکنون این خط لوله **پشتهای از ۱۲ موتور ترکیبپذیر** است که بهترتیب اجرا میشوند و برای هر ترکیب مسیریابی قابل ترکیب و تطبیق هستند — با تکیه بر ایدههایی از [RTK](https://github.com/rtk-ai/rtk)، [Caveman](https://github.com/JuliusBrussee/caveman) (⭐ بیش از 90K)، [LLMLingua-2](https://github.com/microsoft/LLMLingua) و [Troglodita](https://github.com/leninejunior/troglodita) (PT-BR).
-
-### 🧱 پشته ۱۲ موتوره
-
-موتورها بهترتیب خط لوله اجرا میشوند؛ هرکدام را میتوان بهطور مستقل فعال یا غیرفعال کرد و برای هر ترکیب پیکربندی نمود:
-
-<table>
-  <tr><th align="center">#</th><th align="left">موتور</th><th align="left">کارکرد</th></tr>
-  <tr><td align="center" nowrap>1</td><td align="left" nowrap><b>Session-Dedup</b></td><td align="left">محتوای تکرارشده در نوبتهای مختلف را حذف میکند (محتوامحور، بیننوبتی)</td></tr>
-  <tr><td align="center" nowrap>2</td><td align="left" nowrap><b>CCR</b></td><td align="left">بلوکهای بزرگ را پشت نشانگرهای بازیابی بایگانی میکند تا در صورت نیاز واکشی شوند</td></tr>
-  <tr><td align="center" nowrap>3</td><td align="left" nowrap><b>Lite</b></td><td align="left">حذف فضای خالی + کوتاهسازی URL تصاویر (خط مبنای سبک از نظر تأخیر)</td></tr>
-  <tr><td align="center" nowrap>4</td><td align="left" nowrap><b>RTK</b></td><td align="left">فیلتر هوشمند نتایج ابزار، حذف موارد تکراری و کوتاهسازی (آگاه از فرمان)</td></tr>
-  <tr><td align="center" nowrap>5</td><td align="left" nowrap><b>Responses Tool Output</b></td><td align="left">JSON با اولویت حفظ بدون اتلاف + فشردهسازی تشخیصی محدود برای خروجیهای پوسته/وصله/جستوجو/ساخت (Responses API)</td></tr>
-  <tr><td align="center" nowrap>6</td><td align="left" nowrap><b>Headroom</b></td><td align="left">فشردهسازی جدولی و بدون اتلاف آرایههای JSON (حدود ۳۰٪) با استفاده از کدک داخلیشده <b>GCF</b></td></tr>
-  <tr><td align="center" nowrap>7</td><td align="left" nowrap><b>Relevance</b></td><td align="left">امتیازدهی استخراجی به جملهها بر اساس آخرین پرسش کاربر</td></tr>
-  <tr><td align="center" nowrap>8</td><td align="left" nowrap><b>Caveman</b></td><td align="left">فشردهسازی قاعدهمحور نثر (حدود ۶۵ تا ۷۵٪ در خروجی)</td></tr>
-  <tr><td align="center" nowrap>9</td><td align="left" nowrap><b>Aggressive</b></td><td align="left">خلاصهسازی + پیرسازی تدریجی نوبتهای قدیمی</td></tr>
-  <tr><td align="center" nowrap>10</td><td align="left" nowrap><b>LLMLingua-2</b></td><td align="left">هرس معنایی مبتنی بر یادگیری ماشین با MobileBERT ONNX — ایمن برای کد، ناهمگام</td></tr>
-  <tr><td align="center" nowrap>11</td><td align="left" nowrap><b>Ultra</b></td><td align="left">هرس ابتکاری توکنها با یک سطح اختیاری مدل کوچک (SLM)</td></tr>
-  <tr><td align="center" nowrap>12</td><td align="left" nowrap><b>OmniGlyph</b></td><td align="left">رمزگذاری آزمایشی زمینه بهصورت تصویر برای Claude Fable 5 اندازهگیریشده روی اتصال مستقیم Anthropic؛ تبدیلکنندههای GPT 5.6 تا زمان دریافت رسیدهای ارائهدهنده، همچنان در حالت fail-closed باقی میمانند. چهار پروفایل فشردهسازی (پیشفرض تهاجمی، متعادل، ایمن برای کدنویسی، عبور مستقیم) (تهاجمیترین؛ نیازمند فعالسازی دستی)</td></tr>
-</table>
-
-بلوکهای کد، URLها و دادههای ساختاریافته **همیشه** با دقت بایتبهبایت حفظ میشوند. **پیشتنظیمهای تککلیکی** موتورها را با هم ترکیب میکنند:
-
-<table>
-  <tr><th align="left">حالت</th><th align="left">صرفهجویی</th><th align="left">مناسب برای</th></tr>
-  <tr><td align="left" nowrap>🪶 <b>Lite</b></td><td align="left" nowrap>~۱۵٪</td><td align="left">حالت پیشفرض ایمن و همیشهفعال</td></tr>
-  <tr><td align="left" nowrap>🪨 <b>Standard (Caveman)</b></td><td align="left" nowrap>~۳۰٪</td><td align="left">کدنویسی روزمره</td></tr>
-  <tr><td align="left" nowrap>⚡ <b>Aggressive</b></td><td align="left" nowrap>~۵۰٪</td><td align="left">جلسات طولانی با استفاده زیاد از ابزارها</td></tr>
-  <tr><td align="left" nowrap>🔥 <b>Ultra</b></td><td align="left" nowrap>~۷۵٪</td><td align="left">حداکثر صرفهجویی</td></tr>
-  <tr><td align="left" nowrap>🧰 <b>RTK</b></td><td align="left" nowrap>۶۰–۹۰٪</td><td align="left">خروجی پوسته/آزمایش/ساخت/git</td></tr>
-  <tr><td align="left" nowrap>🔗 <b>Stacked (RTK → Caveman)</b></td><td align="left" nowrap><b>۷۸–۹۵٪</b></td><td align="left">پرامپتهای ترکیبی + گزارشهای ابزار</td></tr>
-</table>
-
-**نمونه واقعی — حالت Standard:**
-
-> **پیش از فشردهسازی (۶۹ توکن):** _«دلیل رندر مجدد کامپوننت React شما احتمالاً این است که در هر چرخه رندر، یک ارجاع شیء جدید ایجاد میکنید. وقتی یک شیء درونخطی را بهعنوان prop ارسال میکنید، مقایسه سطحی React هر بار آن را یک شیء متفاوت تشخیص میدهد و این باعث رندر مجدد میشود. توصیه میکنم برای بهخاطرسپاری شیء از useMemo استفاده کنید.»_
->
-> **پس از فشردهسازی (۱۹ توکن):** _«در هر رندر یک ارجاع شیء جدید. prop شیء درونخطی = ارجاع جدید = رندر مجدد. آن را در useMemo قرار دهید.»_
->
-> **همان پاسخ. ۷۲٪ توکن کمتر. بدون افت دقت.** ✅
-
-**نمونه PT-BR — حالت [Troglodita](https://github.com/leninejunior/troglodita):**
-
-> **قبل (42 توکن):** _«مشکل این است که کامپوننت دوباره رندر میشود، چون در هر چرخهٔ رندر یک ارجاع جدید به شیء ایجاد میشود. پیشنهاد میکنم از useMemo استفاده کنید.»_
->
-> **بعد (12 توکن):** _«رندر مجدد: ارجاع جدید در هر چرخه (بازسازی شیء درونخطی). استفاده از `useMemo`.»_
->
-> **همان پاسخ. حدود 70٪ توکن کمتر. دقت فنی دستنخورده.** ✅
-
-<br/>
-
-### 🎚️ فراتر از موتورهای پردازش — سبکهای خروجی، تنظیمگر تطبیقی و کنترل در سطح هر درخواست
-
-12 موتور بالا آنچه را **وارد میشود** فشرده میکنند. سه لایهٔ دیگر تعیین میکنند خروجی **چگونه**، **چه زمانی** و به چه شکلی **ارائه شود**:
-
-- **🪄 سبکهای خروجی** _(هدایت در محور خروجی)_ — دستورالعملهای قطعی و سازگار با کش را برای شکلدهی پاسخ تزریق میکنند؛ قابل ترکیباند و هرکدام شدت `lite` / `full` / `ultra` دارند. افزودن یک سبک فقط به یک ورودی تکخطی در رجیستری نیاز دارد:
-  - **نثر موجز** — حذف حشو، حروف تعریف و تردیدگویی؛ حفظ دقیق محتوای فنی.
-  - **کد کمتر** — رویکرد YAGNI یک «توسعهدهندهٔ ارشد کمزحمت»: کوچکترین تغییر عملی، بدون زیرساختهای درخواستنشده.
-  - **Ponytail (توسعهدهندهٔ ارشد کمزحمت)** — حرکت در نردبان YAGNI، رفع علت ریشهای و ارائهٔ کوچکترین تفاوت عملی.
-  - **من ADHD دارم (اول اقدام)** — شروع با اقدام بعدی، مراحل شمارهگذاریشده، یک گام بعدی مشخص و بدون مقدمه.
-  - **CJK موجز (文言)** — سبک فوقموجز چینی کلاسیک (محدود به locale برابر با `zh`).
-- **🎯 بودجهٔ تطبیقی کانتکست** _(تنظیمگر)_ — بهجای یک آستانهٔ روشن/خاموش برای توکنها، ارزانترین موتورهایی را که کمترین اتلاف را دارند فقط تا حد لازم فعال میکند تا محتوا **در پنجرهٔ کانتکست مدل جا شود**. سیاست: `reserve-output` (پیشفرض و آگاه از مدل) · `percentage` · `absolute`. حالت: `floor` (تضمین جا شدن) · `replace-autotrigger` (انتخاب صریح شما اولویت دارد) · `off` (آستانهٔ قدیمی).
-- **🎛️ محل تصمیمگیری برای فشردهسازی** _(اولویت، از بالا به پایین)_ — هدر `x-pusula-compression` در سطح درخواست › بازنویسی ترکیب مسیریابی › پروفایل نامگذاریشدهٔ فعال › تطبیقی / راهاندازی خودکار › پیشفرض پنل › خاموش. طرح اعمالشده در هدر پاسخ `X-Pusula-Compression: <mode>; source=<source>` بازتاب داده میشود.
-
-راهاندازی خودکار بر اساس آستانهٔ توکن، فعالکردن تنظیمگر تطبیقی، ثابتکردن یک پروفایل نامگذاریشده، تنظیم یکباره برای هر درخواست یا اختصاص یک پایپلاین به هر ترکیب مسیریابی — هرکدام را که با بار کاری سازگار است انتخاب کنید. یک **چارچوب ارزیابی** آفلاین و اختیاری (`npm run eval:compression`) پیش از انتشار تغییر، میزان وفاداری در برابر صرفهجویی را روی یک مجموعهدادهٔ ثابت امتیازدهی میکند.
-
-📖 [`COMPRESSION_GUIDE.md`](docs/compression/COMPRESSION_GUIDE.md) · [`RTK_COMPRESSION.md`](docs/compression/RTK_COMPRESSION.md) · [`COMPRESSION_ENGINES.md`](docs/compression/COMPRESSION_ENGINES.md)
-
-<br/>
-
-<div align="center">
-
-# ⚡ شروع سریع
-
-</div>
-
-**1) نصب و اجرا**
-
-```bash
-npm install -g pusula
-pusula
-```
-
-> 💡 پیام `npm warn ERESOLVE` یا هشدارهای وابستگی همتا میبینید؟ [بیضرر هستند](docs/guides/TROUBLESHOOTING.md#npm-install-warnings-eresolve--peer--deprecated).
-
-داشبورد در `http://localhost:20128` · API در `http://localhost:20128/v1`.
-
-**2) اتصال یک ارائهدهندهٔ رایگان (بدون ثبتنام)**
-
-داشبورد ← **ارائهدهندگان** ← اتصال **Kiro AI** (Claude رایگان، حدود 50 اعتبار در ماه برای هر حساب) یا **OpenCode Free** (بدون احراز هویت) ← تمام.
-
-**3) هدایت ابزار کدنویسی**
-
-```txt
-نشانی پایه: http://localhost:20128/v1
-کلید API:   [از داشبورد ← نقاط پایانی کپی کنید]
-مدل:        auto            (مسیریابی هوشمند بدون پیکربندی — یا هر ارائهدهنده/مدل)
-```
-
-**4) اطمینان از عملکرد صحیح**
-
-```bash
+# مدل‌هایی را که کلید شما به آن‌ها دسترسی دارد فهرست کنید:
 curl http://localhost:20128/v1/models -H "Authorization: Bearer YOUR_KEY"
 ```
 
-باید مدلهای متصلشدهٔ خود را در فهرست ببینید. 🎉 همین است — کدنویسی را شروع کنید؛ Pusula بهصورت خودکار درخواستها را مسیریابی میکند و در صورت نیاز به گزینهٔ جایگزین میرود.
-
-اگر کلاینت شما نمیتواند هدرهای سفارشی ارسال کند، Pusula نامهای مستعار سازگاریِ توکندار را نیز ارائه میدهد:
-
-```txt
-کاتالوگ OpenAI:    http://localhost:20128/vscode/YOUR_KEY/
-مدلهای OpenAI:    http://localhost:20128/vscode/YOUR_KEY/models
-گفتوگوی OpenAI:   http://localhost:20128/vscode/YOUR_KEY/chat/completions
-پاسخهای OpenAI:   http://localhost:20128/vscode/YOUR_KEY/responses
-گفتوگوی Ollama:   http://localhost:20128/vscode/YOUR_KEY/api/chat
-برچسبهای Ollama:  http://localhost:20128/vscode/YOUR_KEY/api/tags
-```
-
-از این موارد فقط برای کلاینتهایی استفاده کنید که نمیتوانند `Authorization: Bearer ...` را پیوست کنند. احراز هویت با هدر همچنان روش ترجیحی است.
+راهنمای کامل: [QUICK-START.md](docs/getting-started/QUICK-START.md) · مشکل در نصب: [TROUBLESHOOTING.md](docs/guides/TROUBLESHOOTING.md)
 
 <br/>
 
@@ -795,9 +266,9 @@ podman compose --profile base up -d --build
 ```
 
 در macOS یا Windows، ‏Podman از یک Podman Machine از راه دور استفاده میکند: از `podman unshare` صرفنظر کنید و
-[راهنمای دایرکتوری داده متناسب با توپولوژی](contrib/podman/README.md#data-directory-permissions-by-topology) را دنبال کنید.
+[راهنمای دایرکتوری داده متناسب با توپولوژی](../../../contrib/podman/README.md#data-directory-permissions-by-topology) را دنبال کنید.
 
-📖 [راهنمای Podman](contrib/podman/README.md) — ساختهای Compose، ‏Podman Machine و
+📖 [راهنمای Podman](../../../contrib/podman/README.md) — ساختهای Compose، ‏Podman Machine و
 راهاندازی Quadlet در Linux/systemd.
 
 **⚡ نصب سریعتر / سبکتر (صرفنظر از build بومی)**
@@ -822,7 +293,7 @@ PUSULA_SKIP_POSTINSTALL=1 npm install -g pusula   # CI=1 نیز از آن صرف
 
 <div align="center">
 
-# 📧 انجمن و راهنما
+## 📧 انجمن و راهنما
 
 > پرسش دارید، باگی پیدا کرده‌اید یا ایده‌ای در سر دارید؟ همه‌چیز در GitHub است.
 
@@ -850,7 +321,7 @@ PUSULA_SKIP_POSTINSTALL=1 npm install -g pusula   # CI=1 نیز از آن صرف
   <tr><td nowrap><b>محیط اجرا</b></td><td>Node.js 22.x / 24.x LTS — <code>&gt;=22.22.2 &lt;23 || &gt;=24.0.0 &lt;27</code></td></tr>
   <tr><td nowrap><b>زبان</b></td><td>TypeScript 6.0 — <b>۱۰۰٪ تایپاسکریپت</b> در سراسر <code>src/</code> و <code>open-sse/</code> (صفر <code>any</code> در هسته از نسخه ۲.۰)</td></tr>
   <tr><td nowrap><b>فریمورک</b></td><td>Next.js 16 + React 19 + Tailwind CSS 4</td></tr>
-  <tr><td nowrap><b>پایگاه داده</b></td><td>better-sqlite3 (SQLite, WAL journaling) + LowDB (JSON legacy) — ۱۲۲ ماژول دامنه، ۲۰۹ مهاجرت</td></tr>
+  <tr><td nowrap><b>پایگاه داده</b></td><td>better-sqlite3 (SQLite, WAL journaling) + LowDB (JSON legacy) — ۱۲۲ ماژول دامنه، ۲۱۰ مهاجرت</td></tr>
   <tr><td nowrap><b>حافظه</b></td><td>SQLite FTS5 تماممتن + جاسازیهای برداری کوانتیزه شده int8، واپاشی تایپشده</td></tr>
   <tr><td nowrap><b>شماتیکها</b></td><td>Zod 4 — اعتبارسنجی ورودی/خروجی ابزار MCP + قراردادهای API</td></tr>
   <tr><td nowrap><b>پروتکلها</b></td><td>MCP (stdio / HTTP / SSE) + A2A v0.3 (JSON-RPC 2.0 + SSE)</td></tr>
@@ -891,7 +362,7 @@ PUSULA_SKIP_POSTINSTALL=1 npm install -g pusula   # CI=1 نیز از آن صرف
 <table>
   <tr><th align="left">سند</th><th align="left">توضیحات</th></tr>
   <tr><td nowrap><b><a href="docs/guides/DOCKER_GUIDE.md">راهنمای Docker</a></b></td><td>اجرای Docker، پروفایلهای Compose، HTTPS با Caddy، تونلها و برچسبهای ایمیج</td></tr>
-  <tr><td nowrap><b><a href="contrib/podman/README.md">راهنمای Podman</a></b></td><td>یکپارچهسازی Quadlet با systemd، podman-compose و SELinux</td></tr>
+  <tr><td nowrap><b><a href="../../../contrib/podman/README.md">راهنمای Podman</a></b></td><td>یکپارچهسازی Quadlet با systemd، podman-compose و SELinux</td></tr>
   <tr><td nowrap><b><a href="docs/ops/VM_DEPLOYMENT_GUIDE.md">استقرار روی VM</a></b></td><td>راهنمای کامل: راهاندازی VM + nginx + Cloudflare</td></tr>
   <tr><td nowrap><b><a href="docs/ops/FLY_IO_DEPLOYMENT_GUIDE.md">استقرار روی Fly.io</a></b></td><td>استقرار روی Fly.io با فضای ذخیرهسازی پایدار</td></tr>
   <tr><td nowrap><b><a href="docs/guides/TERMUX_GUIDE.md">راهنمای Termux</a></b></td><td>اجرای Pusula روی Android از طریق Termux</td></tr>
@@ -923,10 +394,10 @@ PUSULA_SKIP_POSTINSTALL=1 npm install -g pusula   # CI=1 نیز از آن صرف
 <table>
   <tr><th align="left">سند</th><th align="left">توضیحات</th></tr>
   <tr><td nowrap><b><a href="docs/reference/API_REFERENCE.md">مرجع API</a></b></td><td>همه نقاط پایانی همراه با مثال</td></tr>
-  <tr><td nowrap><b><a href="docs/openapi.yaml">مشخصات OpenAPI</a></b></td><td>مشخصات OpenAPI 3.0</td></tr>
-  <tr><td nowrap><b><a href="open-sse/mcp-server/README.md">سرور MCP</a></b></td><td>۱۱۰ ابزار MCP، پیکربندیهای IDE و کلاینتهای Python/TS/Go</td></tr>
+  <tr><td nowrap><b><a href="../../openapi.yaml">مشخصات OpenAPI</a></b></td><td>مشخصات OpenAPI 3.0</td></tr>
+  <tr><td nowrap><b><a href="../../../open-sse/mcp-server/README.md">سرور MCP</a></b></td><td>۱۱۰ ابزار MCP، پیکربندیهای IDE و کلاینتهای Python/TS/Go</td></tr>
   <tr><td nowrap><b><a href="docs/frameworks/MCP-SERVER.md">راهنمای سرور MCP</a></b></td><td>نصب MCP، روشهای انتقال و مرجع ابزارها</td></tr>
-  <tr><td nowrap><b><a href="src/lib/a2a/README.md">سرور A2A</a></b></td><td>پروتکل JSON-RPC 2.0، مهارتها، استریم و مدیریت وظایف</td></tr>
+  <tr><td nowrap><b><a href="../../../src/lib/a2a/README.md">سرور A2A</a></b></td><td>پروتکل JSON-RPC 2.0، مهارتها، استریم و مدیریت وظایف</td></tr>
   <tr><td nowrap><b><a href="docs/frameworks/A2A-SERVER.md">راهنمای سرور A2A</a></b></td><td>کارت عامل A2A، وظایف، مهارتها و استریم</td></tr>
 </table>
 
@@ -1086,7 +557,7 @@ Pusula بر شانههای غولها ایستاده است. این پروژه �
 
 ## 📄 مجوز
 
-مجوز MIT - برای جزئیات به [LICENSE](LICENSE) مراجعه کنید.
+مجوز MIT - برای جزئیات به [LICENSE](../../../LICENSE) مراجعه کنید.
 
 ---
 

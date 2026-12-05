@@ -1,6 +1,6 @@
 {
   "name": "@pusula/open-sse",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Pusula streaming engine — handles provider dispatch, protocol translation, and SSE streaming",
   "type": "module",
   "private": true

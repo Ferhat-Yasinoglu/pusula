@@ -74,6 +74,18 @@ updates:
       # development group PRs, e.g. #12220). Remove this ignore in the adoption PR
       # together with the pin test.
       - dependency-name: "eslint-plugin-react-hooks"
+      # wreq-js is pinned to an exact version whose nine native addons are recorded, with
+      # sizes, integrity hashes and license notices, in config/release/wreq-js-native-manifest.json
+      # and THIRD_PARTY_NOTICES.md (contract tests tests/unit/wreq-native-manifest.test.ts and
+      # tests/unit/tls-client-wreq-residue.test.ts). A version bump without regenerating that
+      # provenance turns four unit shards red — the production group PR #83 did exactly that
+      # with 3.3.0. Move it only in its own PR, together with the manifest and notices.
+      - dependency-name: "wreq-js"
+      # promptfoo is pinned to an exact version that the nightly guard-validation step must
+      # mirror (tests/unit/build/llm-security-nightly-promptfoo-pin.test.ts), because some
+      # releases crash on the guard's 4xx JSON reply. A bump needs the eval re-run against
+      # the new version and the workflow pin moved in the same PR.
+      - dependency-name: "promptfoo"
 
   - package-ecosystem: "github-actions"
     directory: "/"
