@@ -64,6 +64,13 @@ export function parseH2Authority(targetUrl: string): { host: string; port: numbe
   return { host: url.hostname, port: Number(url.port) || 443 };
 }
 
+// Node 26 throws on an IP address as the TLS servername (SNI is hostname-only), so an https://
+// proxy given by IP (e.g. https://10.0.0.5:8443) must connect without one.
+export function tlsProxyConnectOptions(hostname: string, port: number): tls.ConnectionOptions {
+  const host = hostname.replace(/^\[|\]$/g, "");
+  return net.isIP(host) ? { host, port } : { host, port, servername: host };
+}
+
 /**
  * Wrap an established tunnel socket in TLS negotiated for HTTP/2, which is what
  * `http2.connect({ createConnection })` expects to receive.
@@ -217,7 +224,7 @@ export function createProxyTunnelSocket(options: ProxyTunnelOptions): Promise<ne
     // An https:// proxy speaks TLS before CONNECT. Writing CONNECT in cleartext
     // makes it drop the connection and would expose Proxy-Authorization.
     const socket: net.Socket = isTlsProxy
-      ? tls.connect({ host: proxy.hostname, port, servername: proxy.hostname })
+      ? tls.connect(tlsProxyConnectOptions(proxy.hostname, port))
       : net.connect({ host: proxy.hostname, port });
     const readyEvent = isTlsProxy ? "secureConnect" : "connect";
 

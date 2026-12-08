@@ -1,0 +1,1 @@
+- **fix(cursor):** `https://` proxies configured by IP address no longer fail on Node 26, which rejects an IP as the TLS servername ([#112](https://github.com/Ferhat-Yasinoglu/pusula/pull/112))
