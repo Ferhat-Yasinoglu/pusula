@@ -84,8 +84,8 @@ API-Routen folgen einem konsistenten Muster: `Route → CORS Preflight → Zod B
 
 Pusula hat drei verwandte, aber unterschiedliche Mechanismen für temporäre Fehler. Halten Sie ihren
 Bereich beim Debuggen des Routing-Verhaltens getrennt. Siehe das
-[3-Schichten-Resilienzdiagramm](./docs/diagrams/exported/resilience-3layers.svg)
-(Quelle: [docs/diagrams/resilience-3layers.mmd](./docs/diagrams/resilience-3layers.mmd))
+[3-Schichten-Resilienzdiagramm](../../../docs/diagrams/exported/resilience-3layers.svg)
+(Quelle: [docs/diagrams/resilience-3layers.mmd](../../../docs/diagrams/resilience-3layers.mmd))
 für eine Übersichtskarte.
 
 ### Anbieter-Schaltkreisunterbrecher
