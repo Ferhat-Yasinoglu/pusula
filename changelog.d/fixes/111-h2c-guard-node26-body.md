@@ -1,0 +1,1 @@
+- **fix(server):** h2c upgrade guard now delivers request bodies on Node 26, where the parser streams the body through `req` instead of `head` ([#111](https://github.com/Ferhat-Yasinoglu/pusula/pull/111))
