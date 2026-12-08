@@ -247,7 +247,10 @@ test("Next still reads NEXT_MANUAL_SIG_HANDLE synchronously in its listening han
     cleanupDef > listening && afterCleanupDef > cleanupDef && afterCleanupDef < check,
     MOVED
   );
-  const awaits = (s: string) => (s.match(/\bawait\b/g) ?? []).length;
+  // `await serverOptions.beforeStartLog(...)` only runs when a caller passes that option (Next's
+  // own Switchyard path); the standalone wrapper never does, so it cannot delay the check.
+  const awaits = (s: string) =>
+    (s.replace("await serverOptions.beforeStartLog(", "").match(/\bawait\b/g) ?? []).length;
   assert.equal(
     awaits(src.slice(listening, cleanupDef)) + awaits(src.slice(afterCleanupDef, check)),
     1,
