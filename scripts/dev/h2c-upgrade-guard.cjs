@@ -69,13 +69,21 @@ function stripNegotiationTokens(connectionValue) {
 }
 
 // Rebuild the request head from `rawHeaders` (preserves case, order and duplicates).
-function serializeRequestHead(req) {
+// `decodedBodyLength` is set when the body was already de-chunked by Node's parser: the
+// framing headers are then replaced by a plain Content-Length.
+function serializeRequestHead(req, decodedBodyLength) {
   let head = `${req.method} ${req.url} HTTP/${req.httpVersion}\r\n`;
   const raw = req.rawHeaders;
   for (let i = 0; i + 1 < raw.length; i += 2) {
     const name = raw[i];
     const lower = name.toLowerCase();
     if (NEGOTIATION_HEADERS.has(lower)) continue;
+    if (
+      decodedBodyLength !== undefined &&
+      (lower === "transfer-encoding" || lower === "content-length")
+    ) {
+      continue;
+    }
     let value = raw[i + 1];
     if (lower === "connection") {
       value = stripNegotiationTokens(value);
@@ -83,24 +91,57 @@ function serializeRequestHead(req) {
     }
     head += `${name}: ${value}\r\n`;
   }
+  if (decodedBodyLength !== undefined) head += `content-length: ${decodedBodyLength}\r\n`;
   return Buffer.from(`${head}\r\n`, "latin1");
+}
+
+function declaresBody(req) {
+  const length = Number.parseInt(String(req.headers["content-length"] || "0"), 10);
+  return length > 0 || Boolean(req.headers["transfer-encoding"]);
+}
+
+function reinject(server, socket, bytes) {
+  if (socket.destroyed) return;
+  socket.unshift(bytes);
+  server.emit("connection", socket);
 }
 
 /**
  * Serve an h2c upgrade request as plain HTTP/1.1.
  *
+ * Where the request body ends up depends on the Node release: some put the bytes Node
+ * already read into `head`, others (e.g. Node 26) parse them as the request body and
+ * stream them through `req` instead, leaving `head` empty. For requests that declare a
+ * body we therefore wait for `req` to finish and re-inject whatever it delivered; if it
+ * delivered nothing the body is in `head` (or still on the socket) and is passed on as is.
+ *
  * @param {import("node:http").Server} server
  * @param {import("node:http").IncomingMessage} req
  * @param {import("node:net").Socket} socket
- * @param {Buffer} head bytes Node already read past the request head (start of the body)
+ * @param {Buffer} head bytes Node already read past the request head
  * @returns {boolean} true when the request was re-injected (the caller must stop),
  *   false when it is not an h2c upgrade (the caller continues unchanged).
  */
 function handleH2cUpgrade(server, req, socket, head) {
   if (!isCleartextH2cUpgrade(req, socket)) return false;
-  const requestHead = serializeRequestHead(req);
-  socket.unshift(head && head.length > 0 ? Buffer.concat([requestHead, head]) : requestHead);
-  server.emit("connection", socket);
+  const headBytes = head && head.length > 0 ? head : Buffer.alloc(0);
+
+  if (!declaresBody(req)) {
+    reinject(server, socket, Buffer.concat([serializeRequestHead(req), headBytes]));
+    return true;
+  }
+
+  const chunks = [];
+  req.on("data", (chunk) => chunks.push(chunk));
+  req.once("error", () => {});
+  req.once("end", () => {
+    const streamed = Buffer.concat(chunks);
+    if (streamed.length === 0) {
+      reinject(server, socket, Buffer.concat([serializeRequestHead(req), headBytes]));
+      return;
+    }
+    reinject(server, socket, Buffer.concat([serializeRequestHead(req, streamed.length), streamed]));
+  });
   return true;
 }
 
