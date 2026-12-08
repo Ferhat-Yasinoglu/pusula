@@ -222,7 +222,7 @@ Diese Regeln werden durch Werkzeuge und Reviewer durchgesetzt:
 
 Das veröffentlichte npm-Artefakt `pusula` enthält den Next.js-Build mit `output: "standalone"`. Das bedeutet, dass jeder Route-Handler — einschließlich dokumentierter privilegierter Funktionen (MITM, Zed-Import, Cloud Sync, eingebetteter Service-Supervisor) — in minimierten Chunks unter `.next/server/*.js` landet. Heuristische Supply-Chain-Scanner gleichen diese Chunks häufig anhand von Mustern mit Malware-Signaturen ab.
 
-Die von uns verwendete Scanner-Konfiguration befindet sich in [`socket.yml`](socket.yml) im Repository-Stammverzeichnis (Socket.dev-GitHub-App-Format v2 — siehe <https://docs.socket.dev/docs/socket-yml>). Sie schließt nicht ausgelieferte Verzeichnisse (`tests/`, `_tasks/`, `_references/`, `_ideia/`, `_mono_repo/`, `docs/` usw.) explizit aus, sodass der Scanner nur Codepfade meldet, die tatsächlich veröffentlichte Benutzer erreichen — der Scan selbst wird dadurch angestoßen, dass die Socket-GitHub-App diese Datei liest, und nicht durch einen Workflow in diesem Repository.
+Die von uns verwendete Scanner-Konfiguration befindet sich in [`socket.yml`](../../../socket.yml) im Repository-Stammverzeichnis (Socket.dev-GitHub-App-Format v2 — siehe <https://docs.socket.dev/docs/socket-yml>). Sie schließt nicht ausgelieferte Verzeichnisse (`tests/`, `_tasks/`, `_references/`, `_ideia/`, `_mono_repo/`, `docs/` usw.) explizit aus, sodass der Scanner nur Codepfade meldet, die tatsächlich veröffentlichte Benutzer erreichen — der Scan selbst wird dadurch angestoßen, dass die Socket-GitHub-App diese Datei liest, und nicht durch einen Workflow in diesem Repository.
 
 Für jede Ergebniskategorie pflegen wir eine individuelle Bestätigung durch die Maintainer:
 

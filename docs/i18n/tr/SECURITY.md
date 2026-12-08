@@ -226,7 +226,7 @@ derlemesini paketler; bu da belgelenmiş ayrıcalıklı özellikler (MITM, Zed i
 bu parçaları sıklıkla kötü amaçlı yazılım imzalarıyla kalıp eşleştirmesine tabi tutar.
 
 Kullandığımız tarayıcı yapılandırması, depo kökündeki
-[`socket.yml`](socket.yml) dosyasında bulunur (Socket.dev GitHub App biçimi v2 — bkz.
+[`socket.yml`](../../../socket.yml) dosyasında bulunur (Socket.dev GitHub App biçimi v2 — bkz.
 <https://docs.socket.dev/docs/socket-yml>). Bu yapılandırma,
 dağıtıma dahil edilmeyen dizinleri (`tests/`, `_tasks/`, `_references/`, `_ideia/`,
 `_mono_repo/`, `docs/` vb.) açıkça hariç tutar; böylece tarayıcı yalnızca
