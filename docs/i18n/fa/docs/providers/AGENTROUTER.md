@@ -28,7 +28,7 @@ Pusula همچنین از AgentRouter (و رلههای مشابه) از طریق 
 
 ## پیشنیازها
 
-- یک حساب AgentRouter و کلید API. ثبتنامهای جدید از طریق لینک همکاری در [README](../README.md) اعتبار رایگان دریافت میکنند.
+- یک حساب AgentRouter و کلید API. ثبتنامهای جدید از طریق لینک همکاری در [README](../../../../README.md) اعتبار رایگان دریافت میکنند.
 - اجرای Pusula با فعال بودن فلگ قابلیت `ENABLE_CC_COMPATIBLE_PROVIDER` (بخش زیر را ببینید).
 
 ## 1. فعالسازی نوع ارائهدهنده سازگار با CC
@@ -167,5 +167,5 @@ pusula بررسی کنید که مدل واقعاً به کجا نگاشت می�
 - [`docs/providers/CLAUDE_WEB.md`](./CLAUDE_WEB.md) — یادداشتهای یکپارچهسازی ارائهدهنده Claude Web
 - [`docs/reference/FREE_TIERS.md`](../reference/FREE_TIERS.md) — فهرست ارائهدهندگان دارای
   سطح رایگان
-- [`open-sse/services/claudeCodeCompatible.ts`](../../open-sse/services/claudeCodeCompatible.ts)
+- [`open-sse/services/claudeCodeCompatible.ts`](../../../../../open-sse/services/claudeCodeCompatible.ts)
   — پیادهسازی انتقال تصویر

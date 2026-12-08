@@ -316,9 +316,9 @@ Browser-OAuth ist nur verfügbar, wenn der Administrator alle fünf Einstellunge
 nicht konfigurierte Installation sollte einen unterstützten Import von Anmeldedaten verwenden, anstatt davon auszugehen,
 dass der Anmeldevorgang im Browser einsatzbereit ist.
 
-Implementierungsreferenzen: [Qoder-Executor](../../open-sse/executors/qoder.ts),
-[CLI-Laufzeit](../../open-sse/services/qoderCli.ts) und
-[OAuth-Konfiguration](../../src/lib/oauth/constants/oauth.ts). Inkrementelles PAT-Streaming
+Implementierungsreferenzen: [Qoder-Executor](../../../../../open-sse/executors/qoder.ts),
+[CLI-Laufzeit](../../../../../open-sse/services/qoderCli.ts) und
+[OAuth-Konfiguration](../../../../../src/lib/oauth/constants/oauth.ts). Inkrementelles PAT-Streaming
 und ein konfigurierbares Timeout sind separate Erweiterungen; dieses Verhalten stellt sie nicht in Aussicht.
 
 ### Groq

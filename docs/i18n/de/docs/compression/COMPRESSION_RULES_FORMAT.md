@@ -6,7 +6,7 @@
 
 Komprimierungsregeln sind JSON-Dateien, die zur Laufzeit geladen werden. Sie enthalten bewusst ausschließlich Daten, damit neue Sprachpakete und RTK-Befehlsfilter überprüft werden können, ohne den Engine-Code zu ändern.
 
-> **Kanonisches Schema (maßgebliche Quelle):** [`open-sse/services/compression/rules/_schema.json`](../../open-sse/services/compression/rules/_schema.json) (JSON Schema Draft 2020-12).
+> **Kanonisches Schema (maßgebliche Quelle):** [`open-sse/services/compression/rules/_schema.json`](../../../../../open-sse/services/compression/rules/_schema.json) (JSON Schema Draft 2020-12).
 > Die folgenden Beispiele dienen der Veranschaulichung — validieren Sie Ihr Paket im Zweifelsfall anhand von `_schema.json`.
 
 ## Caveman-Regelpakete

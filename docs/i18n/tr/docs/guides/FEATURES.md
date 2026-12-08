@@ -53,7 +53,7 @@ Yapay zekâ sağlayıcı bağlantılarını yönetin: OAuth sağlayıcıları (C
 
 OpenRouter bağlantıları, Advanced Settings bölümünde bağlantı başına bir `preset` saklayabilir. Ayarlandığında Pusula bunu OpenRouter üst düzey istek alanı olarak gönderir; örneğin `"preset": "email-copywriter"`. Ancak istemci isteği kendi `preset` değerini zaten sağladıysa bu değer gönderilmez.
 
-![Sağlayıcılar Panosu](../screenshots/01-providers.png)
+![Sağlayıcılar Panosu](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -79,7 +79,7 @@ Son kombo iyileştirmeleri:
   fusion, chaos, pipeline ve iç içe execute stratejileri henüz
   yer tutucuları genişletmez.
 
-![Kombolar Panosu](../screenshots/02-combos.png)
+![Kombolar Panosu](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -87,7 +87,7 @@ Son kombo iyileştirmeleri:
 
 Token tüketimi, maliyet tahminleri, etkinlik ısı haritaları, haftalık dağılım grafikleri ve sağlayıcı bazında dökümler içeren kapsamlı kullanım analizleri.
 
-![Analiz Panosu](../screenshots/03-analytics.png)
+![Analiz Panosu](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -95,7 +95,7 @@ Token tüketimi, maliyet tahminleri, etkinlik ısı haritaları, haftalık dağ�
 
 Gerçek zamanlı izleme: çalışma süresi, bellek, sürüm, gecikme yüzdelikleri (p50/p95/p99), önbellek istatistikleri, sağlayıcı devre kesici durumları, kota izlenen etkin oturumlar ve kombo hedefi sağlığı.
 
-![Sistem Sağlığı Panosu](../screenshots/04-health.png)
+![Sistem Sağlığı Panosu](../../../../screenshots/04-health.png)
 
 ---
 
@@ -103,7 +103,7 @@ Gerçek zamanlı izleme: çalışma süresi, bellek, sürüm, gecikme yüzdelikl
 
 API çevirilerinde hata ayıklamak için dört mod: **Deneme Alanı** (biçim dönüştürücü), **Sohbet Test Aracı** (canlı istekler), **Test Tezgâhı** (toplu testler) ve **Canlı İzleyici** (gerçek zamanlı akış).
 
-![Çevirmen Deneme Alanı](../screenshots/05-translator.png)
+![Çevirmen Deneme Alanı](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -131,7 +131,7 @@ Tüm kontrol paneli için özelleştirilebilir renk temaları. 7 hazır renkten 
 - **Dayanıklılık** — Hız sınırı kalıcılığı, devre kesici ayarlama, yasaklanan hesapları otomatik olarak devre dışı bırakma, sağlayıcı süre sonu izleme, **Bağlam Aktarımı** devir eşiği ve özet modeli yapılandırması, sağlayıcı başına 429 sınıflandırması ve `useUpstream429BreakerHints` seçeneği, model bekleme süreleri
 - **Gelişmiş** — Yapılandırma geçersiz kılmaları, yapılandırma denetim izi, geri dönüş indirgeme modu, Responses API için arka plan modu indirgemesi
 
-![Ayarlar Kontrol Paneli](../screenshots/06-settings.png)
+![Ayarlar Kontrol Paneli](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -139,7 +139,7 @@ Tüm kontrol paneli için özelleştirilebilir renk temaları. 7 hazır renkten 
 
 Yapay zekâ kodlama araçları için tek tıklamayla yapılandırma: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor ve Factory Droid. Otomatik yapılandırma uygulama/sıfırlama, bağlantı profilleri ve model eşleme özelliklerini içerir.
 
-![CLI Araçları Kontrol Paneli](../screenshots/07-cli-tools.png)
+![CLI Araçları Kontrol Paneli](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -241,7 +241,7 @@ Kontrol panelinden görseller, videolar ve müzik oluşturun. OpenAI, xAI, Toget
 
 Sağlayıcıya, modele, hesaba ve API anahtarına göre filtreleme özellikli gerçek zamanlı istek günlükleri. Durum kodlarını, token kullanımını, gecikme süresini ve yanıt ayrıntılarını gösterir.
 
-![Kullanım Günlükleri](../screenshots/08-usage.png)
+![Kullanım Günlükleri](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -249,7 +249,7 @@ Sağlayıcıya, modele, hesaba ve API anahtarına göre filtreleme özellikli ge
 
 Yetenek dökümüyle birlikte birleşik API uç noktanız: Sohbet Tamamlamaları, Responses API, Embeddings, Görsel Oluşturma, Yeniden Sıralama, Ses Transkripsiyonu, Metinden Konuşmaya, Moderasyonlar ve kayıtlı API anahtarları. Uzaktan erişim için Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel ve bulut proxy desteği mevcuttur.
 
-![Uç Nokta Kontrol Paneli](../screenshots/09-endpoint.png)
+![Uç Nokta Kontrol Paneli](../../../../screenshots/09-endpoint.png)
 
 ---
 
@@ -280,7 +280,7 @@ Temel özellikler:
 - Güçlendirilmiş Electron derleme paketlemesi — bağımsız pakette sembolik bağlantılı `node_modules`, paketlemeden önce algılanıp reddedilir ve çalışma zamanında derleme makinesine bağımlılık önlenir (v2.5.5+)
 - **Düzgün kapatma** — Electron `before-quit`, Next.js'i düzgün bir şekilde kapatarak SQLite WAL veritabanı kilitlerini önler (v3.6.2+)
 
-📖 Belgelerin tamamı için [`electron/README.md`](../../electron/README.md) dosyasına bakın.
+📖 Belgelerin tamamı için [`electron/README.md`](../../../../../electron/README.md) dosyasına bakın.
 
 ---
 

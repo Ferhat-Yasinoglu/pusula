@@ -329,9 +329,9 @@ Dateien auf oberster Ebene in `src/lib/`:
 Singleton-SQLite-Datenbank (`getDbInstance()` in `core.ts`, WAL-Journaling).
 **Niemals rohes SQL in Routen oder Handlern schreiben** — stattdessen diese Module verwenden.
 
-![Übersicht des Datenbankschemas (ausgewählte Kerntabellen)](../diagrams/exported/db-schema-overview.svg)
+![Übersicht des Datenbankschemas (ausgewählte Kerntabellen)](../../../../diagrams/exported/db-schema-overview.svg)
 
-> Quelle: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
+> Quelle: [diagrams/db-schema-overview.mmd](../../../../diagrams/db-schema-overview.mmd)
 
 Domänenmodule (jedes ist für eine oder mehrere Tabellen zuständig): `apiKeys.ts`, `backup.ts`,
 `batches.ts`, `cleanup.ts`, `cliToolState.ts`, `combos.ts`,
@@ -692,9 +692,9 @@ Nach Zweck in 6 Unterordner gegliedert.
 
 ## 9. Anfrage-Pipeline (Zusammenfassung)
 
-![Anfrage-Pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Anfrage-Pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
-> Quelle: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
+> Quelle: [diagrams/request-pipeline.mmd](../../../../diagrams/request-pipeline.mmd)
 
 ```
 Client-Anfrage
@@ -856,4 +856,4 @@ Siehe [A2A-SERVER.md § Hinzufügen eines neuen Skills](../frameworks/A2A-SERVER
 - [CONTRIBUTING.md](../../CONTRIBUTING.md) — Arbeitsablauf für Mitwirkende.
 - [CLAUDE.md](../../CLAUDE.md) — Repository-Regeln für Claude Code (die maßgebliche Quelle
   für viele der oben genannten Konventionen).
-- [AGENTS.md](../../AGENTS.md) — ausführlichere, von Agenten verwendete Architekturübersicht.
+- [AGENTS.md](../../../../../AGENTS.md) — ausführlichere, von Agenten verwendete Architekturübersicht.

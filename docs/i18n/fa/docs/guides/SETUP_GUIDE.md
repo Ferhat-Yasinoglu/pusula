@@ -4,7 +4,7 @@
 
 ---
 
-> مرجع کامل راهاندازی Pusula. برای نسخه سریع، به [شروع سریع در README](../README.md#-quick-start) مراجعه کنید.
+> مرجع کامل راهاندازی Pusula. برای نسخه سریع، به [شروع سریع در README](../../../../README.md#-quick-start) مراجعه کنید.
 
 ## فهرست مطالب
 
@@ -246,7 +246,7 @@ claude mcp add-server pusula --type http --url http://localhost:20128/api/mcp/st
 }
 ```
 
-**مستندات کامل MCP:** [README سرور MCP](../../open-sse/mcp-server/README.md) — شامل 110 ابزار، پیکربندیهای IDE و کلاینتهای Python/TS/Go.
+**مستندات کامل MCP:** [README سرور MCP](../../../../../open-sse/mcp-server/README.md) — شامل 110 ابزار، پیکربندیهای IDE و کلاینتهای Python/TS/Go.
 
 ### راهاندازی A2A (پروتکل عاملبهعامل)
 
@@ -264,7 +264,7 @@ curl -X POST http://localhost:20128/a2a \
   -d '{"jsonrpc":"2.0","id":"quickstart","method":"message/send","params":{"skill":"quota-management","messages":[{"role":"user","content":"Give me a short quota summary."}]}}'
 ```
 
-**مستندات کامل A2A:** [README سرور A2A](../../src/lib/a2a/README.md) — شامل JSON-RPC 2.0، مهارتها، استریم و چرخه عمر وظیفه.
+**مستندات کامل A2A:** [README سرور A2A](../../../../../src/lib/a2a/README.md) — شامل JSON-RPC 2.0، مهارتها، استریم و چرخه عمر وظیفه.
 
 ---
 

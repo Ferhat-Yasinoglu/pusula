@@ -6,7 +6,7 @@
 
 قواعد فشردهسازی فایلهای JSON هستند که در زمان اجرا بارگذاری میشوند. این قواعد عمداً فقط شامل داده هستند تا بستههای زبانی جدید و فیلترهای فرمان RTK بدون تغییر کد موتور قابل بررسی باشند.
 
-> **طرحوارهٔ مرجع (منبع حقیقت):** [`open-sse/services/compression/rules/_schema.json`](../../open-sse/services/compression/rules/_schema.json) (JSON Schema draft 2020-12).
+> **طرحوارهٔ مرجع (منبع حقیقت):** [`open-sse/services/compression/rules/_schema.json`](../../../../../open-sse/services/compression/rules/_schema.json) (JSON Schema draft 2020-12).
 > نمونههای زیر صرفاً جنبهٔ نمایشی دارند — در صورت تردید، بستهٔ خود را با `_schema.json` اعتبارسنجی کنید.
 
 ## بستههای قواعد Caveman

@@ -6,7 +6,7 @@
 
 > Pusula'un davranışını **yeniden dağıtım olmadan** değiştiren çalışma zamanı anahtarları.
 > Burada listelenen her bayrak
-> [`src/shared/constants/featureFlagDefinitions.ts`](../../src/shared/constants/featureFlagDefinitions.ts)
+> [`src/shared/constants/featureFlagDefinitions.ts`](../../../../../src/shared/constants/featureFlagDefinitions.ts)
 > dosyasında tanımlanmıştır ve bu dosya tek doğruluk kaynağıdır. Hem kontrol paneli hem de REST API
 > bu dosyadan okuma yapar; dolayısıyla aşağıdaki tablo bununla 1:1 eşleşecek şekilde oluşturulmuştur.
 
@@ -22,7 +22,7 @@ bayrak; `key`, `label`, `description`, `category`, `defaultValue`, `type` ve
 ### Çözümleme Sırası
 
 Bir bayrağın **etkin değeri**,
-[`resolveFeatureFlag()`](../../src/shared/utils/featureFlags.ts) tarafından şu
+[`resolveFeatureFlag()`](../../../../../src/shared/utils/featureFlags.ts) tarafından şu
 öncelik sırasına göre çözümlenir (en yüksek öncelik kazanır):
 
 1. **DB geçersiz kılma değeri** — `feature_flags` ad alanı altındaki
@@ -196,7 +196,7 @@ Bir boolean bayrağı, etkin değeri `"true"`, `"1"` veya `"yes"` olduğunda
 > `INPUT_SANITIZER_BLOCK_THRESHOLD` ve eski diğer adı
 > `INJECTION_GUARD_BLOCK_THRESHOLD`, `INJECTION_GUARD_MODE` seçeneğinin `block`
 > modunu ayarlar; ancak bunlar
-> [`src/shared/utils/injectionSeverity.ts`](../../src/shared/utils/injectionSeverity.ts)
+> [`src/shared/utils/injectionSeverity.ts`](../../../../../src/shared/utils/injectionSeverity.ts)
 > tarafından okunan normal ortam değişkenleridir, özellik bayrakları değildir:
 > DB geçersiz kılmaları veya kontrol paneli anahtarları yoktur. Bkz.
 > [`ENVIRONMENT.md`](./ENVIRONMENT.md#4-security--authentication).
@@ -231,7 +231,7 @@ Bir boolean bayrağı, etkin değeri `"true"`, `"1"` veya `"yes"` olduğunda
 ### REST API
 
 Tüm işlemler tek bir rota üzerinden gerçekleştirilir:
-[`src/app/api/settings/feature-flags/route.ts`](../../src/app/api/settings/feature-flags/route.ts).
+[`src/app/api/settings/feature-flags/route.ts`](../../../../../src/app/api/settings/feature-flags/route.ts).
 Her yöntem, kimliği doğrulanmış bir kontrol paneli oturumu gerektirir (aksi takdirde `401` döndürülür).
 
 #### `GET /api/settings/feature-flags`
@@ -302,7 +302,7 @@ değerine geri yükler. `{ cleared: <count>, message: "..." }` döndürür.
 ## Acil Durum Bütçe Yedeği
 
 `PUSULA_EMERGENCY_FALLBACK` (`runtime` kategorisi, varsayılan `true`),
-[`open-sse/services/emergencyFallback.ts`](../../open-sse/services/emergencyFallback.ts)
+[`open-sse/services/emergencyFallback.ts`](../../../../../open-sse/services/emergencyFallback.ts)
 dosyasındaki acil durum ücretsiz yedek yolunu kontrol eder. Etkinleştirildiğinde,
 bütçesini tüketen istekler doğrudan başarısız olmak yerine ücretsiz bir yedek
 sağlayıcıya/modele yönlendirilir. Bu davranışı devre dışı bırakmak ve bütçesi
@@ -324,10 +324,10 @@ anlayabilir. Bu üstbilgi diğer tüm yanıtlarda bulunmaz.
 - [Ortam Değişkenleri Referansı](./ENVIRONMENT.md) — çoğu bayrak, burada belgelenen
   aynı adlı bir ortam değişkenine sahiptir (DB geçersiz kılması buna göre
   önceliklidir).
-- [`src/shared/constants/featureFlagDefinitions.ts`](../../src/shared/constants/featureFlagDefinitions.ts)
+- [`src/shared/constants/featureFlagDefinitions.ts`](../../../../../src/shared/constants/featureFlagDefinitions.ts)
   — tüm bayraklar için doğruluk kaynağı.
-- [`src/shared/utils/featureFlags.ts`](../../src/shared/utils/featureFlags.ts)
+- [`src/shared/utils/featureFlags.ts`](../../../../../src/shared/utils/featureFlags.ts)
   — çözümleme mantığı (`resolveFeatureFlag`, `isFeatureFlagEnabled`,
   `resolveAllFeatureFlags`).
-- [`src/lib/db/featureFlags.ts`](../../src/lib/db/featureFlags.ts) — `key_value` tablosunun
+- [`src/lib/db/featureFlags.ts`](../../../../../src/lib/db/featureFlags.ts) — `key_value` tablosunun
   `feature_flags` ad alanındaki DB geçersiz kılmalarının kalıcı olarak saklanması.

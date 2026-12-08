@@ -384,9 +384,9 @@ Herhangi bir v3.8.x sürümünü yayımlamadan önce şu ek öğeleri doğrulay�
 v3.8.59'dan sonraki sürüm 3.9.0'dır ve bu sürümün uç noktası iki uzun ömürlü dala dönüşür:
 `stable/v3` (v3 LTS hattı, npm `latest`) ve `develop` (v4, 4.0.0'a yükseltilmiş, npm
 `nightly`). Dal/kanal modeli, ileri taşıma ve etiketler
-[RELEASE_STRATEGY.md](./RELEASE_STRATEGY.md) dosyasında; plan ise [ROADMAP](../../ROADMAP.md) (Aşama 3) içindedir. Ayrım bir kez çalıştırılır;
+[RELEASE_STRATEGY.md](../../../../ops/RELEASE_STRATEGY.md) dosyasında; plan ise [ROADMAP](../../../../../ROADMAP.md) (Aşama 3) içindedir. Ayrım bir kez çalıştırılır;
 3.8.58 bunu bir fork üzerinde baştan sona prova eder ve 3.8.59
-[GO/NO-GO kontrol listesi](./LTS_GO_NO_GO.md) ile kapanır.
+[GO/NO-GO kontrol listesi](../../../../ops/LTS_GO_NO_GO.md) ile kapanır.
 
 ### Deneme çalıştırması (salt okunur, her zaman güvenli)
 
@@ -466,7 +466,7 @@ asla kaynaktan yeniden derlemeyin.
 
 ### Ayrım (3.9.0, GO sonrasında)
 
-1. GO, [LTS_GO_NO_GO.md](./LTS_GO_NO_GO.md) dosyasına kaydedilir.
+1. GO, [LTS_GO_NO_GO.md](../../../../ops/LTS_GO_NO_GO.md) dosyasına kaydedilir.
 2. `npm run release:dry-run-lts-cut -- --from v3.9.0`, `RESULT: READY` çıktısını verir.
 3. Dalları, deneme çalıştırmasının yazdırdığı komutlarla `origin` üzerinde elle oluşturun —
    betik `origin` hedefine göndermeyi reddeder. İncelenmiş bir develop commit'ini yeniden

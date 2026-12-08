@@ -279,7 +279,7 @@ Diese werden nach einem Cron-Zeitplan (und über `workflow_dispatch`) ausgeführ
 | `nightly-mutation`     | Stryker-Mutation-Testing-Score für den schnellen Unit-Test-Pfad — überlebende Mutanten decken schwache Assertions auf                                                                          | **Hinweischarakter** |
 | `nightly-compat`       | Node-Engine-Kompatibilitätsmatrix über die unterstützten `engines.node`-Bereiche                                                                                                               | **Hinweischarakter** |
 
-Performance-Baselines (Heap, TTFB, Build-Zeit) werden aufgezeichnet, aber nicht als Gate verwendet: siehe [`PERF_BASELINE.md`](../ops/PERF_BASELINE.md) (`npm run perf:lts-baseline`).
+Performance-Baselines (Heap, TTFB, Build-Zeit) werden aufgezeichnet, aber nicht als Gate verwendet: siehe [`PERF_BASELINE.md`](../../../../ops/PERF_BASELINE.md) (`npm run perf:lts-baseline`).
 
 ---
 

@@ -328,9 +328,9 @@ Tablo, gerçek dizinleri ve dikkat çeken üst düzey dosyaları gruplandırır.
 Singleton SQLite veritabanı (`core.ts` içindeki `getDbInstance()`, WAL günlükleme).
 **Rotalarda veya işleyicilerde asla ham SQL yazmayın** — bu modüller üzerinden işlem yapın.
 
-![Veritabanı şemasına genel bakış (seçili temel tablolar)](../diagrams/exported/db-schema-overview.svg)
+![Veritabanı şemasına genel bakış (seçili temel tablolar)](../../../../diagrams/exported/db-schema-overview.svg)
 
-> Kaynak: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
+> Kaynak: [diagrams/db-schema-overview.mmd](../../../../diagrams/db-schema-overview.mmd)
 
 Etki alanı modülleri (her biri bir veya daha fazla tablonun sahibidir): `apiKeys.ts`, `backup.ts`,
 `batches.ts`, `cleanup.ts`, `cliToolState.ts`, `combos.ts`,
@@ -695,9 +695,9 @@ Amaca göre 6 alt klasör halinde düzenlenmiştir.
 
 ## 9. İstek İşlem Hattı (Özet)
 
-![İstek işlem hattı (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![İstek işlem hattı (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
-> Kaynak: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
+> Kaynak: [diagrams/request-pipeline.mmd](../../../../diagrams/request-pipeline.mmd)
 
 ```
 İstemci isteği
@@ -858,4 +858,4 @@ Bkz. [A2A-SERVER.md § Yeni Bir Beceri Ekleme](../frameworks/A2A-SERVER.md). Bec
 - [CONTRIBUTING.md](../../CONTRIBUTING.md) — katkıda bulunanların iş akışı.
 - [CLAUDE.md](../../CLAUDE.md) — Claude Code için depo kuralları (yukarıdaki
   kuralların çoğunun doğruluk kaynağı).
-- [AGENTS.md](../../AGENTS.md) — aracılar tarafından kullanılan daha ayrıntılı mimari referansı.
+- [AGENTS.md](../../../../../AGENTS.md) — aracılar tarafından kullanılan daha ayrıntılı mimari referansı.

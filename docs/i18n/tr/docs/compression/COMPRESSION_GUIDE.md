@@ -4,7 +4,7 @@
 
 ---
 
-> Uygun bağlamda otomatik olarak %15-95 tasarruf edin. Hızlı bir genel bakış için [README Sıkıştırma bölümüne](../README.md#%EF%B8%8F-prompt-compression--save-15-95-eligible-tokens-automatically) bakın.
+> Uygun bağlamda otomatik olarak %15-95 tasarruf edin. Hızlı bir genel bakış için [README Sıkıştırma bölümüne](../../../../README.md#%EF%B8%8F-prompt-compression--save-15-95-eligible-tokens-automatically) bakın.
 
 ## Genel Bakış
 

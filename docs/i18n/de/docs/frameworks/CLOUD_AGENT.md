@@ -16,9 +16,9 @@ Ein Cloud-Agent-Task ist **keine** reguläre Chat-Vervollständigung. Er ist ein
 Arbeitseinheit, deren Ausführung Minuten bis Stunden dauern kann, die einen Pull Request als
 Artefakt erzeugen kann und Folgenachrichten sowie (bei einigen Anbietern) Freigabeschritte für Pläne unterstützt.
 
-![Lebenszyklus eines Cloud-Agent-Tasks](../diagrams/exported/cloud-agent-flow.svg)
+![Lebenszyklus eines Cloud-Agent-Tasks](../../../../diagrams/exported/cloud-agent-flow.svg)
 
-> Quelle: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
+> Quelle: [diagrams/cloud-agent-flow.mmd](../../../../diagrams/cloud-agent-flow.mmd)
 
 ## Unterstützte Agenten
 

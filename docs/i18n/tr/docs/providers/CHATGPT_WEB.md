@@ -38,7 +38,7 @@ Başarılı bir kaydetme işleminden sonra ham çerez saklanmaz. Oturumun süres
 bağlantıyı açın, yeni ve eksiksiz bir Cookie üstbilgisi yapıştırın ve denetimi yeniden çalıştırın. Düzenleme iletişim kutusundaki
 doctor durumu; tarayıcı, depolama durumu, oturum açma, Temporary Chat, tünel,
 bağlayıcı ve araç gidiş dönüşünü ayrı ayrı raporlar. Oturumlar yenilendiğinde çerez güncellemelerini otomatikleştirmek için
-[Tarayıcı Oturumu Eşitleme Uzantısı](../guides/SESSION-SYNC-EXTENSION.md) içindeki yardımcı araca bakın.
+[Tarayıcı Oturumu Eşitleme Uzantısı](../../../../guides/SESSION-SYNC-EXTENSION.md) içindeki yardımcı araca bakın.
 
 > Gerçek bir çerezi, çalışma zamanı anahtarını, depolama durumunu veya yetenek belirtecini asla işlemeyin.
 > Test ve dokümantasyon değerleri her zaman yer tutucu olmalıdır.

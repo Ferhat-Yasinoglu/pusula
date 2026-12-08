@@ -384,9 +384,9 @@ Vor der Veröffentlichung eines v3.8.x-Releases diese zusätzlichen Punkte über
 Nach v3.8.59 ist die nächste Version 3.9.0, und ihre Spitze wird zum Ausgangspunkt zweier langlebiger Branches:
 `stable/v3` (die v3-LTS-Linie, npm `latest`) und `develop` (v4, auf 4.0.0 angehoben, npm
 `nightly`). Das Branch-/Kanalmodell, der Forward-Port und die Labels sind in
-[RELEASE_STRATEGY.md](./RELEASE_STRATEGY.md) beschrieben; der Plan befindet sich in der [ROADMAP](../../ROADMAP.md) (Phase 3). Die Abzweigung wird einmal durchgeführt;
+[RELEASE_STRATEGY.md](../../../../ops/RELEASE_STRATEGY.md) beschrieben; der Plan befindet sich in der [ROADMAP](../../../../../ROADMAP.md) (Phase 3). Die Abzweigung wird einmal durchgeführt;
 3.8.58 erprobt sie vollständig auf einem Fork, und 3.8.59 schließt mit der
-[GO/NO-GO-Checkliste](./LTS_GO_NO_GO.md) ab.
+[GO/NO-GO-Checkliste](../../../../ops/LTS_GO_NO_GO.md) ab.
 
 ### Probelauf (schreibgeschützt, jederzeit sicher)
 
@@ -463,7 +463,7 @@ dem Quellcode bauen.
 
 ### Die Abzweigung (3.9.0, nach GO)
 
-1. GO ist in [LTS_GO_NO_GO.md](./LTS_GO_NO_GO.md) festgehalten.
+1. GO ist in [LTS_GO_NO_GO.md](../../../../ops/LTS_GO_NO_GO.md) festgehalten.
 2. `npm run release:dry-run-lts-cut -- --from v3.9.0` gibt `RESULT: READY` aus.
 3. Erstellen Sie die Branches auf `origin` manuell mit den vom Probelauf ausgegebenen Befehlen — das
    Skript verweigert Pushes zu `origin`. Um einen geprüften develop-Commit wiederzuverwenden, führen Sie

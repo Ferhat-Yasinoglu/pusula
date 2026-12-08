@@ -210,7 +210,7 @@ Kopieren Sie die Anmeldedaten erneut aus einer frischen Netzwerkanfrage, nachdem
 
 Web-Cookie-Anbieter verwenden Ihre bestehende Browsersitzung.
 
-Wenn Ihre Browsersitzung abläuft oder Sie sich abmelden, müssen Sie neue Anmeldedaten kopieren. Informationen zur automatischen Cookie-Erneuerung für unterstützte Webanbieter finden Sie im begleitenden Tool [Browser Session Sync Extension](../guides/SESSION-SYNC-EXTENSION.md).
+Wenn Ihre Browsersitzung abläuft oder Sie sich abmelden, müssen Sie neue Anmeldedaten kopieren. Informationen zur automatischen Cookie-Erneuerung für unterstützte Webanbieter finden Sie im begleitenden Tool [Browser Session Sync Extension](../../../../guides/SESSION-SYNC-EXTENSION.md).
 
 ---
 

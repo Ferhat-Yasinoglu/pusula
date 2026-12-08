@@ -4,7 +4,7 @@
 
 ---
 
-> Eksiksiz Docker dağıtım referansı. Hızlı başlangıç için [README Docker bölümüne](../README.md#-docker) bakın.
+> Eksiksiz Docker dağıtım referansı. Hızlı başlangıç için [README Docker bölümüne](../../../../README.md#-docker) bakın.
 
 ## İçindekiler
 
@@ -30,7 +30,7 @@
 ## Hızlı Çalıştırma
 
 > **Tek komutla kendi sunucunuzda barındırmak mı istiyorsunuz?**  
-> [Kendi Sunucunuzda Barındırma Kılavuzu'na](../getting-started/SELF_HOST_GUIDE.md) bakın —
+> [Kendi Sunucunuzda Barındırma Kılavuzu'na](../../../../getting-started/SELF_HOST_GUIDE.md) bakın —
 > `docker compose -f docker-compose.selfhost.yml up -d` (yayımlanmış imaj +
 > Redis, yalnızca geri döngü arayüzü, profil seçimi yok). Aşağıdaki Hızlı Çalıştırma,
 > Redis'i hâlihazırda başka bir yerde çalıştıran kullanıcılar için tek konteynerli

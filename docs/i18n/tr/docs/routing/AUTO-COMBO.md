@@ -207,9 +207,9 @@ Burada belgelenen ilk karışıklık için
 
 Otomatik Kombo Motoru, **16 faktörlü bir puanlama işlevi** (`open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS` içinde tanımlanmıştır) kullanarak her istek için en iyi sağlayıcıyı/modeli dinamik olarak seçer. Varsayılan ağırlıkların toplamı `1.0` değerindedir; özel ağırlıklar `normalizeScoringWeights()` tarafından yeniden normalize edilir. On altı faktörden ikisi — `cacheAffinity` ve `resetWindowAffinity` — varsayılan olarak `0` ağırlığına sahiptir; `reliability`, `DEFAULT_WEIGHTS` içinde `0`, genel paketlerde ise `0.03` ve `reliability-first` paketinde `0.04` ağırlığına sahiptir; `quality` ise paketlerde `0.02` (`quality-first` paketinde `0.03`) ağırlığına sahiptir: bunlar yine de her aday için hesaplanır ve `cacheAffinity`, puanın dışında istem önbelleği tekilleştirmesini denetler; dolayısıyla varsayılan ağırlığı sıfır olan faktörler varsayılan olarak seçime katkıda bulunmazken paketlerde katkıda bulunur.
 
-![Otomatik Kombo 16 faktörlü puanlama](../diagrams/exported/auto-combo-scoring.svg)
+![Otomatik Kombo 16 faktörlü puanlama](../../../../diagrams/exported/auto-combo-scoring.svg)
 
-> Kaynak: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (`npm run docs:render-diagrams` aracılığıyla yeniden oluşturun). Dosya adı geçmişten kalmadır; kaynak ve oluşturulan diyagram, `DEFAULT_WEIGHTS` içinde bildirilen 16 faktörün tamamını gösterir.
+> Kaynak: [diagrams/auto-combo-scoring.mmd](../../../../diagrams/auto-combo-scoring.mmd) (`npm run docs:render-diagrams` aracılığıyla yeniden oluşturun). Dosya adı geçmişten kalmadır; kaynak ve oluşturulan diyagram, `DEFAULT_WEIGHTS` içinde bildirilen 16 faktörün tamamını gösterir.
 
 | Faktör                | Varsayılan Ağırlık | Açıklama                                                                                                                                                                                                                                                |
 | :-------------------- | :----------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |

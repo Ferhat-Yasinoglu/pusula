@@ -6,10 +6,10 @@
 
 🌐 **Languages:** 🇺🇸 [English](../../../../reference/API_REFERENCE.md) · 🇮🇷 [fa](../../../fa/docs/reference/API_REFERENCE.md) · 🇹🇷 [tr](../../../tr/docs/reference/API_REFERENCE.md)
 
-Zentrale Referenz für die Pusula-API. Sie behandelt die öffentliche `/v1`-Schnittstelle und die am häufigsten verwendeten Verwaltungsendpunkte; die maschinenlesbare Datei [`docs/openapi.yaml`](../openapi.yaml) und der Routenbaum unter `src/app/api/` sind die vollständigen Quellen.
+Zentrale Referenz für die Pusula-API. Sie behandelt die öffentliche `/v1`-Schnittstelle und die am häufigsten verwendeten Verwaltungsendpunkte; die maschinenlesbare Datei [`docs/openapi.yaml`](../../../../openapi.yaml) und der Routenbaum unter `src/app/api/` sind die vollständigen Quellen.
 
 Informationen zum spezifischen OpenAI-kompatiblen Protokoll und zur Funktionsmatrix der Anbieter finden Sie unter
-[`OPENAI_COMPATIBILITY.md`](./OPENAI_COMPATIBILITY.md).
+[`OPENAI_COMPATIBILITY.md`](../../../../reference/OPENAI_COMPATIBILITY.md).
 
 ---
 
@@ -1073,7 +1073,7 @@ gewöhnliche Inferenz-API-Schlüssel autorisiert. Informationen zu Anmeldedatenf
 | `/api/providers/import`                 | POST                      | Eine heterogene Provider-LISTE aus einer eingelesenen CSV-/JSON-Datei importieren (#6836); Ergebnisse mit Teilfehlern pro Zeile                                                                 |
 | `/api/provider-nodes*`                  | Verschiedene              | Verwaltung von Provider-Knoten                                                                                                                                                                  |
 | `/api/provider-models`                  | GET/POST/PUT/PATCH/DELETE | Benutzerdefinierte Modelle und modellspezifische Überschreibungen (hinzufügen, aktualisieren, ausblenden/einblenden, löschen)                                                                   |
-| `/api/provider-models/validate-and-add` | POST                      | Durch die Verwaltung authentifizierte, optionale strikte Verbindungsvalidierung und atomare Registrierung benutzerdefinierter Modelle; siehe [Modellvalidierung](../guides/MODEL-VALIDATION.md) |
+| `/api/provider-models/validate-and-add` | POST                      | Durch die Verwaltung authentifizierte, optionale strikte Verbindungsvalidierung und atomare Registrierung benutzerdefinierter Modelle; siehe [Modellvalidierung](../../../../guides/MODEL-VALIDATION.md) |
 
 Für synchronisierte/importierte Modelle akzeptiert `PUT /api/provider-models` die Werte `provider`, `modelId` und
 `maxOutputTokenOverride`: Eine positive Ganzzahl legt die manuelle Begrenzung der Ausgabe-Token fest, während `null`

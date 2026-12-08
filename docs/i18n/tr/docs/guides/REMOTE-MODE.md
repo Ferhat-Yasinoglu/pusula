@@ -442,4 +442,4 @@ pusula contexts remove 192-168-0-15 --yes   # yerel bağlamı siler (etkin olsa 
 | POST   | `/api/cli/tokens`     | erişim token'ı   | yönetici                          |
 | DELETE | `/api/cli/tokens/:id` | erişim token'ı   | yönetici                          |
 
-Tüm şemalar için [openapi.yaml](../openapi.yaml) dosyasına bakın.
+Tüm şemalar için [openapi.yaml](../../../../openapi.yaml) dosyasına bakın.

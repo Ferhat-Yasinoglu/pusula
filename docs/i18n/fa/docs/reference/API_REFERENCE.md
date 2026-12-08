@@ -6,10 +6,10 @@
 
 🌐 **Languages:** 🇺🇸 [English](../../../../reference/API_REFERENCE.md) · 🇩🇪 [de](../../../de/docs/reference/API_REFERENCE.md) · 🇹🇷 [tr](../../../tr/docs/reference/API_REFERENCE.md)
 
-مرجع اصلی API مربوط به Pusula. این مرجع سطح عمومی `/v1` و پرکاربردترین نقاط پایانی مدیریتی را پوشش میدهد؛ فایل ماشینخوان [`docs/openapi.yaml`](../openapi.yaml) و درخت مسیر زیر `src/app/api/` منابع جامع هستند.
+مرجع اصلی API مربوط به Pusula. این مرجع سطح عمومی `/v1` و پرکاربردترین نقاط پایانی مدیریتی را پوشش میدهد؛ فایل ماشینخوان [`docs/openapi.yaml`](../../../../openapi.yaml) و درخت مسیر زیر `src/app/api/` منابع جامع هستند.
 
 برای پروتکل متمرکز سازگار با OpenAI و ماتریس قابلیتهای ارائهدهندگان، به
-[`OPENAI_COMPATIBILITY.md`](./OPENAI_COMPATIBILITY.md) مراجعه کنید.
+[`OPENAI_COMPATIBILITY.md`](../../../../reference/OPENAI_COMPATIBILITY.md) مراجعه کنید.
 
 ---
 
@@ -1068,7 +1068,7 @@ X-Pusula-No-Cache: true
 | `/api/providers/import`                 | POST                      | واردکردن یک فهرست ناهمگون از ارائهدهندگان از فایل CSV/JSON تجزیهشده (#6836)؛ نتایج شکست جزئی بهازای هر ردیف                                       |
 | `/api/provider-nodes*`                  | مختلف                     | مدیریت گره ارائهدهنده                                                                                                                             |
 | `/api/provider-models`                  | GET/POST/PUT/PATCH/DELETE | مدلهای سفارشی و بازنویسیهای مختص هر مدل (افزودن، بهروزرسانی، پنهان/نمایانکردن، حذف)                                                               |
-| `/api/provider-models/validate-and-add` | POST                      | اعتبارسنجی اختیاری و سختگیرانه اتصال با احراز هویت مدیریتی و ثبت اتمیک مدل سفارشی؛ به [اعتبارسنجی مدل](../guides/MODEL-VALIDATION.md) مراجعه کنید |
+| `/api/provider-models/validate-and-add` | POST                      | اعتبارسنجی اختیاری و سختگیرانه اتصال با احراز هویت مدیریتی و ثبت اتمیک مدل سفارشی؛ به [اعتبارسنجی مدل](../../../../guides/MODEL-VALIDATION.md) مراجعه کنید |
 
 برای مدلهای همگامسازیشده/واردشده، `PUT /api/provider-models` مقادیر `provider`، `modelId` و
 `maxOutputTokenOverride` را میپذیرد: یک عدد صحیح مثبت سقف دستی توکن خروجی را تنظیم میکند و `null`

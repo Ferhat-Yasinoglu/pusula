@@ -33,7 +33,7 @@ open-sse/services/compression/rules/<language>/
 >
 > بسته `pt-BR` بر پایه **[Troglodita](https://github.com/leninejunior/troglodita)** اثر Lenine Júnior است — یک سیستم فشردهسازی که از ابتدا برای دستور زبان پرتغالی برزیلی طراحی شده است (کاهش حشو، حذف عبارات زائد PT-BR و اختصارات فنی برای جامعه توسعهدهندگان برزیلی).
 >
-> فهرست مرجع دستهبندیها و طرحواره هر دستهبندی در [`open-sse/services/compression/rules/_schema.json`](../../open-sse/services/compression/rules/_schema.json) قرار دارد (JSON Schema پیشنویس 2020-12).
+> فهرست مرجع دستهبندیها و طرحواره هر دستهبندی در [`open-sse/services/compression/rules/_schema.json`](../../../../../open-sse/services/compression/rules/_schema.json) قرار دارد (JSON Schema پیشنویس 2020-12).
 
 ## تشخیص زبان
 

@@ -46,7 +46,7 @@ Da es sich bei der Zahl um eine Schätzung handelt:
 ### Die Preisquelle
 
 Die Kosten stammen aus einer Preistabelle, die gemäß der folgenden Prioritätsreihenfolge
-ermittelt wird ([`src/lib/pricingSync.ts`](../../src/lib/pricingSync.ts)):
+ermittelt wird ([`src/lib/pricingSync.ts`](../../../../../src/lib/pricingSync.ts)):
 
 1. **Benutzerdefinierte Überschreibungen** — Preise, die Sie im Dashboard oder über
    `PATCH /api/pricing` festlegen.
@@ -57,7 +57,7 @@ ermittelt wird ([`src/lib/pricingSync.ts`](../../src/lib/pricingSync.ts)):
 3. **Fest codierte Standardwerte** — werden mit Pusula ausgeliefert.
 
 Die externe Preissynchronisierung ist **optional** und standardmäßig deaktiviert.
-Relevante Umgebungsvariablen (siehe [`.env.example`](../../.env.example)):
+Relevante Umgebungsvariablen (siehe [`.env.example`](../../../../../.env.example)):
 
 | Umgebungsvariable       | Standardwert | Zweck                                                                  |
 | ----------------------- | ------------ | ---------------------------------------------------------------------- |
@@ -68,7 +68,7 @@ Relevante Umgebungsvariablen (siehe [`.env.example`](../../.env.example)):
 ### Die Kostenformel
 
 Die Kosten werden pro Anfrage anhand der Token-Anzahl und der Preise pro Million Token in
-[`src/lib/usage/costCalculator.ts`](../../src/lib/usage/costCalculator.ts)
+[`src/lib/usage/costCalculator.ts`](../../../../../src/lib/usage/costCalculator.ts)
 (`computeCostFromPricing` / `calculateCost`) berechnet:
 
 - **Eingabe-Token** (abzüglich Cache-Lese- und Cache-Erstellungs-Token) × `input`-Preis.
@@ -93,9 +93,9 @@ einem Preis zugeordnet werden können.
   Fire-and-forget-Prinzip erfasst, sodass dem Client niemals zusätzliche Latenz
   entsteht. Der Verbrauch des gemeinsamen Kontingents wird für den nächsten Durchlauf
   der Ereignisschleife über
-  [`src/lib/quota/spendRecorder.ts`](../../src/lib/quota/spendRecorder.ts) eingeplant.
+  [`src/lib/quota/spendRecorder.ts`](../../../../../src/lib/quota/spendRecorder.ts) eingeplant.
 - Ausgaben für API-Schlüssel werden gepuffert und vom
-  [`SpendBatchWriter`](../../src/lib/spend/batchWriter.ts) stapelweise geschrieben
+  [`SpendBatchWriter`](../../../../../src/lib/spend/batchWriter.ts) stapelweise geschrieben
   (standardmäßig alle 60 Sekunden, Puffer für 1.000 Einträge). Anpassbar über:
 
   | Umgebungsvariable                   | Standardwert | Zweck                                                   |
@@ -206,7 +206,7 @@ nicht anders angegeben.
 ## CLI
 
 Die CLI von Pusula stellt Befehle für Kosten, Nutzung und Preise bereit (registriert in
-[`bin/cli/commands/registry.mjs`](../../bin/cli/commands/registry.mjs)).
+[`bin/cli/commands/registry.mjs`](../../../../../bin/cli/commands/registry.mjs)).
 
 ### `pusula cost`
 

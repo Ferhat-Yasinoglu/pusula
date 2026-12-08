@@ -6,9 +6,9 @@
 
 Pusula سه سازوکار تابآوری متمایز اما مرتبط دارد. هرکدام دامنه و هدف متفاوتی دارند. هنگام اشکالزدایی رفتار مسیریابی، آنها را از یکدیگر تفکیک کنید.
 
-![مدل سهلایه تابآوری](../diagrams/exported/resilience-3layers.svg)
+![مدل سهلایه تابآوری](../../../../diagrams/exported/resilience-3layers.svg)
 
-> منبع: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
+> منبع: [diagrams/resilience-3layers.mmd](../../../../diagrams/resilience-3layers.mmd)
 
 ## 1. قطعکننده مدار ارائهدهنده
 

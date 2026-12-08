@@ -115,4 +115,4 @@ export function register(program, ctx) {
 
 ## افزونهٔ نمونه
 
-برای مشاهدهٔ یک نمونهٔ عملی حداقلی با `meta` و `register()`، به [`examples/pusula-cmd-hello/`](../../examples/pusula-cmd-hello/index.mjs) مراجعه کنید.
+برای مشاهدهٔ یک نمونهٔ عملی حداقلی با `meta` و `register()`، به [`examples/pusula-cmd-hello/`](../../../../../examples/pusula-cmd-hello/index.mjs) مراجعه کنید.

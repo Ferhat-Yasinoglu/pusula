@@ -4,7 +4,7 @@
 
 ---
 
-> Vollständige Referenz für die Docker-Bereitstellung. Für einen schnellen Einstieg siehe den [Docker-Abschnitt der README](../README.md#-docker).
+> Vollständige Referenz für die Docker-Bereitstellung. Für einen schnellen Einstieg siehe den [Docker-Abschnitt der README](../../../../README.md#-docker).
 
 ## Inhaltsverzeichnis
 
@@ -30,7 +30,7 @@
 ## Schnellstart
 
 > **Self-Hosting mit einem einzigen Befehl?** Siehe den
-> [Self-Hosting-Leitfaden](../getting-started/SELF_HOST_GUIDE.md) —
+> [Self-Hosting-Leitfaden](../../../../getting-started/SELF_HOST_GUIDE.md) —
 > `docker compose -f docker-compose.selfhost.yml up -d` (veröffentlichtes Image +
 > Redis, nur über Loopback erreichbar, keine Profilauswahl). Der nachfolgende Schnellstart
 > beschreibt die Einzelcontainer-Variante für Benutzer, die Redis bereits an anderer Stelle betreiben.

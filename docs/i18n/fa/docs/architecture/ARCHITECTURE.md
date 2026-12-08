@@ -85,16 +85,16 @@ Pusula یک درگاه مسیریابی محلی هوش مصنوعی و داشب
 ## نمودارهای مرجع
 
 منابع متعارف و تحت کنترل نسخه Mermaid برای پلتفرم v3.8.0 در
-[`docs/diagrams/`](../diagrams/README.md) قرار دارند. دو مورد از آنها برای آشنایی در ادامه بازتولید شدهاند؛
+[`docs/diagrams/`](../../../../diagrams/README.md) قرار دارند. دو مورد از آنها برای آشنایی در ادامه بازتولید شدهاند؛
 سایر موارد از راهنماهای مختص دامنهٔ خود پیوند داده شدهاند.
 
-![خط لولهٔ درخواست (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![خط لولهٔ درخواست (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
-> منبع: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
+> منبع: [diagrams/request-pipeline.mmd](../../../../diagrams/request-pipeline.mmd)
 
-![مدل تابآوری سهلایه](../diagrams/exported/resilience-3layers.svg)
+![مدل تابآوری سهلایه](../../../../diagrams/exported/resilience-3layers.svg)
 
-> منبع: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — همچنین از
+> منبع: [diagrams/resilience-3layers.mmd](../../../../diagrams/resilience-3layers.mmd) — همچنین از
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) و مرجع تابآوری `CLAUDE.md` پیوند داده شده است.
 
 ## دامنه و مرزها

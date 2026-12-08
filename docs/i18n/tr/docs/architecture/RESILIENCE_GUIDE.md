@@ -6,9 +6,9 @@
 
 Pusula, birbirinden farklı ancak ilişkili üç dayanıklılık mekanizmasına sahiptir. Her birinin kapsamı ve amacı farklıdır. Yönlendirme davranışındaki hataları ayıklarken bunları birbirinden ayrı tutun.
 
-![3 katmanlı dayanıklılık modeli](../diagrams/exported/resilience-3layers.svg)
+![3 katmanlı dayanıklılık modeli](../../../../diagrams/exported/resilience-3layers.svg)
 
-> Kaynak: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
+> Kaynak: [diagrams/resilience-3layers.mmd](../../../../diagrams/resilience-3layers.mmd)
 
 ## 1. Sağlayıcı Devre Kesici
 

@@ -9,9 +9,9 @@
 
 Pusula, her API isteğini denetleyen rota-farkındalıklı bir yetkilendirme hattına sahiptir. Sınıflandırma **deterministik** ve **kapalı-güvenli**dir — sınıflandırılamayan her şey `MANAGEMENT` olarak sonuçlanır ve bir oturum veya yönetim düzeyinde bir jeton gerektirir. Bu sayfa, rotaları sürdüren veya yeni uç noktalar tasarlayan mühendisler için modeli açıklar.
 
-![Yetkilendirme hattı (3 rota sınıfı + politika değerlendirmesi)](../diagrams/exported/authz-pipeline.svg)
+![Yetkilendirme hattı (3 rota sınıfı + politika değerlendirmesi)](../../../../diagrams/exported/authz-pipeline.svg)
 
-> Kaynak: [diagrams/authz-pipeline.mmd](../diagrams/authz-pipeline.mmd)
+> Kaynak: [diagrams/authz-pipeline.mmd](../../../../diagrams/authz-pipeline.mmd)
 
 ## İki Kimlik Doğrulama Modu
 

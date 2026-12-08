@@ -113,4 +113,4 @@ Eklentiler, `pusula` ile aynı Node.js işlem ayrıcalıklarıyla çalışır. Y
 
 ## Örnek eklenti
 
-`meta` + `register()` içeren, çalışan minimal bir örnek için [`examples/pusula-cmd-hello/`](../../examples/pusula-cmd-hello/index.mjs) dizinine bakın.
+`meta` + `register()` içeren, çalışan minimal bir örnek için [`examples/pusula-cmd-hello/`](../../../../../examples/pusula-cmd-hello/index.mjs) dizinine bakın.

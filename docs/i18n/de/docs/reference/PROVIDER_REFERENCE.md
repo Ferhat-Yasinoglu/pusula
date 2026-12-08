@@ -458,10 +458,10 @@ Verwenden Sie das Dashboard unter `/dashboard/providers`, um die einzelnen Anbie
 
 ## Verbindliche Quellen
 
-- Katalog: [`src/shared/constants/providers.ts`](../../src/shared/constants/providers.ts)
-- Registry (Details pro Modell): [`open-sse/config/providerRegistry.ts`](../../open-sse/config/providerRegistry.ts)
-- Executors: [`open-sse/executors/`](../../open-sse/executors/) (153 Implementierungen)
-- Translators: [`open-sse/translator/`](../../open-sse/translator/)
+- Katalog: [`src/shared/constants/providers.ts`](../../../../../src/shared/constants/providers.ts)
+- Registry (Details pro Modell): [`open-sse/config/providerRegistry.ts`](../../../../../open-sse/config/providerRegistry.ts)
+- Executors: [`open-sse/executors/`](../../../../../open-sse/executors) (153 Implementierungen)
+- Translators: [`open-sse/translator/`](../../../../../open-sse/translator)
 
 ## Siehe auch
 

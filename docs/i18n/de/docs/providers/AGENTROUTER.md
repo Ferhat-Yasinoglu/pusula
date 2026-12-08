@@ -46,7 +46,7 @@ Code aussehen.
 ## Voraussetzungen
 
 - Ein AgentRouter-Konto und ein API-Schlüssel. Neuanmeldungen erhalten über den Affiliate-Link
-  in der Projekt-[README](../README.md) kostenloses Guthaben.
+  in der Projekt-[README](../../../../README.md) kostenloses Guthaben.
 - Eine laufende Pusula-Instanz, bei der das Feature-Flag `ENABLE_CC_COMPATIBLE_PROVIDER` aktiviert ist
   (siehe unten).
 
@@ -197,5 +197,5 @@ eine Wire-Image-Konfiguration noch einen `customUserAgent`.
 - [`docs/providers/CLAUDE_WEB.md`](./CLAUDE_WEB.md) — Hinweise zur Integration des Claude-Web-Providers
 - [`docs/reference/FREE_TIERS.md`](../reference/FREE_TIERS.md) — Katalog der Provider
   mit kostenlosem Tarif
-- [`open-sse/services/claudeCodeCompatible.ts`](../../open-sse/services/claudeCodeCompatible.ts)
+- [`open-sse/services/claudeCodeCompatible.ts`](../../../../../open-sse/services/claudeCodeCompatible.ts)
   — Implementierung der Bildübertragung
