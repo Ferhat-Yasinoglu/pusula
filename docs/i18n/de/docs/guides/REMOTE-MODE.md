@@ -459,4 +459,4 @@ pusula contexts remove 192-168-0-15 --yes   # lokalen Kontext löschen (selbst w
 | POST    | `/api/cli/tokens`     | Zugriffstoken       | Administration                    |
 | DELETE  | `/api/cli/tokens/:id` | Zugriffstoken       | Administration                    |
 
-Die vollständigen Schemas finden Sie in [openapi.yaml](../openapi.yaml).
+Die vollständigen Schemas finden Sie in [openapi.yaml](../../../../openapi.yaml).

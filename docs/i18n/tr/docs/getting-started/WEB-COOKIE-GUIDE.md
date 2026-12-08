@@ -210,7 +210,7 @@ Bir konuşmayı başarıyla açtıktan sonra kimlik bilgilerini yeni bir ağ ist
 
 Web Cookie sağlayıcıları mevcut tarayıcı oturumunuzu kullanır.
 
-Tarayıcı oturumunuzun süresi dolarsa veya oturumu kapatırsanız yeni bir kimlik bilgisi kümesi kopyalamanız gerekir. Desteklenen web sağlayıcılarında çerez yenilemeyi otomatikleştirmek için yardımcı araç olan [Tarayıcı Oturumu Senkronizasyon Uzantısı](../guides/SESSION-SYNC-EXTENSION.md) bölümüne bakın.
+Tarayıcı oturumunuzun süresi dolarsa veya oturumu kapatırsanız yeni bir kimlik bilgisi kümesi kopyalamanız gerekir. Desteklenen web sağlayıcılarında çerez yenilemeyi otomatikleştirmek için yardımcı araç olan [Tarayıcı Oturumu Senkronizasyon Uzantısı](../../../../guides/SESSION-SYNC-EXTENSION.md) bölümüne bakın.
 
 ---
 

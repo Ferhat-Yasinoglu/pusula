@@ -229,7 +229,7 @@ Kubelet **canlılık** yoklamasını `/api/monitoring/health` adresine **yönlen
 
 Bir systemd ana makinesinde Pusula, hazır olduğunda hizmet yöneticisini bilgilendirir ve düzenli olarak sinyal göndermeye devam eder; böylece olay döngüsü takılan bir sunucu çalışır ve sessiz durumda kalmak yerine sonlandırılıp yeniden başlatılır. Sinyaller sunucunun kendi olay döngüsünden gelir: döngü engellendiğinde sinyaller durur ve `WatchdogSec` süresi boyunca sinyal alınmazsa systemd hizmeti yeniden başlatır.
 
-[`pusula autostart enable`](../../bin/cli/tray/autostart.mjs) bunu içeren bir kullanıcı birimini zaten yazar. Kendi yazdığınız birim (varsayılan `Type=simple`) watchdog içermez; bu nedenle aşağıdaki satırları birimin `[Service]` bölümüne ekleyin:
+[`pusula autostart enable`](../../../../../bin/cli/tray/autostart.mjs) bunu içeren bir kullanıcı birimini zaten yazar. Kendi yazdığınız birim (varsayılan `Type=simple`) watchdog içermez; bu nedenle aşağıdaki satırları birimin `[Service]` bölümüne ekleyin:
 
 ```ini
 [Service]

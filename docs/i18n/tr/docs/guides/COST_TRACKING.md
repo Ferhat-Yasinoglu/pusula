@@ -45,7 +45,7 @@ Bu sayı bir tahmin olduğundan:
 ### Fiyatlandırma kaynağı
 
 Maliyetler, aşağıdaki öncelik sırasına göre çözümlenen bir fiyatlandırma tablosundan gelir
-([`src/lib/pricingSync.ts`](../../src/lib/pricingSync.ts)):
+([`src/lib/pricingSync.ts`](../../../../../src/lib/pricingSync.ts)):
 
 1. **Kullanıcı geçersiz kılmaları** — gösterge panelinde / `PATCH /api/pricing`
    aracılığıyla belirlediğiniz fiyatlar.
@@ -57,7 +57,7 @@ Maliyetler, aşağıdaki öncelik sırasına göre çözümlenen bir fiyatlandı
 
 Harici fiyatlandırma senkronizasyonu **isteğe bağlıdır** ve varsayılan olarak devre
 dışıdır. İlgili ortam değişkenleri
-([`.env.example`](../../.env.example) dosyasına bakın):
+([`.env.example`](../../../../../.env.example) dosyasına bakın):
 
 | Ortam değişkeni         | Varsayılan | Amaç                                                                         |
 | ----------------------- | ---------- | ---------------------------------------------------------------------------- |
@@ -68,7 +68,7 @@ dışıdır. İlgili ortam değişkenleri
 ### Maliyet formülü
 
 Maliyet, her istek için token sayılarından ve milyon token başına oranlardan
-[`src/lib/usage/costCalculator.ts`](../../src/lib/usage/costCalculator.ts)
+[`src/lib/usage/costCalculator.ts`](../../../../../src/lib/usage/costCalculator.ts)
 içindeki (`computeCostFromPricing` / `calculateCost`) hesaplanır:
 
 - **Girdi token'ları** (önbellek okumaları ve önbellek oluşturma token'ları çıkarıldıktan sonra) × `input` oranı.
@@ -90,10 +90,10 @@ devam eder.
 
 - İstek başına maliyet, yanıttan sonra hesaplanır ve istemciye hiçbir zaman gecikme
   eklememesi için sonucu beklenmeden kaydedilir. Paylaşılan kota tüketimi, bir sonraki
-  olay döngüsü adımında [`src/lib/quota/spendRecorder.ts`](../../src/lib/quota/spendRecorder.ts)
+  olay döngüsü adımında [`src/lib/quota/spendRecorder.ts`](../../../../../src/lib/quota/spendRecorder.ts)
   aracılığıyla zamanlanır.
 - API anahtarı harcamaları arabelleğe alınır ve
-  [`SpendBatchWriter`](../../src/lib/spend/batchWriter.ts) tarafından toplu olarak
+  [`SpendBatchWriter`](../../../../../src/lib/spend/batchWriter.ts) tarafından toplu olarak
   yazılır (varsayılan 60 saniyelik yazma aralığı, 1.000 girdilik arabellek).
   Şunlarla ayarlanabilir:
 
@@ -192,7 +192,7 @@ Aksi belirtilmedikçe bunların tümü yönetim kimlik doğrulaması gerektirir 
 
 ## CLI
 
-Pusula CLI'ı, maliyet, kullanım ve fiyatlandırma komutlarını sunar ([`bin/cli/commands/registry.mjs`](../../bin/cli/commands/registry.mjs) dosyasında kaydedilmiştir).
+Pusula CLI'ı, maliyet, kullanım ve fiyatlandırma komutlarını sunar ([`bin/cli/commands/registry.mjs`](../../../../../bin/cli/commands/registry.mjs) dosyasında kaydedilmiştir).
 
 ### `pusula cost`
 

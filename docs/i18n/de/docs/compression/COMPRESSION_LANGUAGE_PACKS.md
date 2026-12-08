@@ -33,7 +33,7 @@ Aktuell ausgelieferte Pakete (anhand der Inhalte des Verzeichnisses `rules/` üb
 >
 > Das Paket `pt-BR` basiert auf **[Troglodita](https://github.com/leninejunior/troglodita)** von Lenine Júnior — einem von Grund auf für die brasilianisch-portugiesische Grammatik entwickelten Komprimierungssystem (Reduzierung von Pleonasmen, Entfernung von PT-BR-Füllwörtern, technische Abkürzungen für die brasilianische Entwickler-Community).
 >
-> Die kanonische Kategorienliste und das Schema für jede Kategorie befinden sich in [`open-sse/services/compression/rules/_schema.json`](../../open-sse/services/compression/rules/_schema.json) (JSON-Schema-Entwurf 2020-12).
+> Die kanonische Kategorienliste und das Schema für jede Kategorie befinden sich in [`open-sse/services/compression/rules/_schema.json`](../../../../../open-sse/services/compression/rules/_schema.json) (JSON-Schema-Entwurf 2020-12).
 
 ## Spracherkennung
 

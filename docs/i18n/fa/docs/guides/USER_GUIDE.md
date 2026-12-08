@@ -139,7 +139,7 @@
 
 **نکته حرفهای:** برای وظایف پیچیده از Opus و برای سرعت از Sonnet استفاده کنید. Pusula سهمیه را بهازای هر مدل پیگیری میکند!
 
-روی میزبان Pusula مرورگر ندارید؟ دستور `claude setup-token` را در هر جایی که Claude Code وارد حساب شده است اجرا کنید و توکن یکساله را در زبانه **Setup Token** جایگذاری کنید. به [استفاده از Claude Code با setup token](../providers/CLAUDE_CODE_SETUP_TOKEN.md) مراجعه کنید.
+روی میزبان Pusula مرورگر ندارید؟ دستور `claude setup-token` را در هر جایی که Claude Code وارد حساب شده است اجرا کنید و توکن یکساله را در زبانه **Setup Token** جایگذاری کنید. به [استفاده از Claude Code با setup token](../../../../providers/CLAUDE_CODE_SETUP_TOKEN.md) مراجعه کنید.
 
 مسیرهای سازگار با Claude و Claude Code، میزان تلاش تفکر `max` را برای مدلهای Opus و Sonnet
 حفظ میکنند. مدلهای Haiku سطح تلاش `max` را نمیپذیرند؛ بنابراین Pusula پیش از ارسال درخواست
@@ -605,7 +605,7 @@ post_install() {
 | `PROMPT_CACHE_MAX_SIZE`                 | `50`                              | حداکثر تعداد ورودیهای کش پرامپت                                                                                                          |
 | `SEMANTIC_CACHE_MAX_SIZE`               | `100`                             | حداکثر تعداد ورودیهای کش معنایی                                                                                                          |
 
-برای مرجع کامل متغیرهای محیطی، به [README](../README.md) مراجعه کنید.
+برای مرجع کامل متغیرهای محیطی، به [README](../../../../README.md) مراجعه کنید.
 
 ---
 
@@ -1405,4 +1405,4 @@ npm run build:linux    # Linux (.AppImage)
 | `PUSULA_PORT`      | `20128` | پورت سرور                             |
 | `PUSULA_MEMORY_MB` | `512`   | محدودیت heap در Node.js (64–16384 MB) |
 
-📖 مستندات کامل: [`electron/README.md`](../../electron/README.md)
+📖 مستندات کامل: [`electron/README.md`](../../../../../electron/README.md)

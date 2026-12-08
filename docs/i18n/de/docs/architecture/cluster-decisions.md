@@ -10,16 +10,16 @@
 
 ## Kurzfassung
 
-Zwei optionale Compose-Profile (`memory`, `bifrost`) für die bestehende Bereitstellung mit 8 Diensten in [`docker-compose.yml`](../../docker-compose.yml). Das standardmäßige Startverhalten bleibt **unverändert**: 3 × `pusula`-Replikate + Caddy + Redis + CliproxyAPI. Die beiden neuen Profile fügen Qdrant und Bifrost als optionale Sidecars hinzu, die über `docker compose --profile <name> up` aktiviert werden. **Kein bestehender Dienst wird entfernt oder ersetzt.**
+Zwei optionale Compose-Profile (`memory`, `bifrost`) für die bestehende Bereitstellung mit 8 Diensten in [`docker-compose.yml`](../../../../../docker-compose.yml). Das standardmäßige Startverhalten bleibt **unverändert**: 3 × `pusula`-Replikate + Caddy + Redis + CliproxyAPI. Die beiden neuen Profile fügen Qdrant und Bifrost als optionale Sidecars hinzu, die über `docker compose --profile <name> up` aktiviert werden. **Kein bestehender Dienst wird entfernt oder ersetzt.**
 
 ## Warum dieser Ansatz konservativ ist
 
 Die bestehende Bereitstellungsarchitektur von Pusula ist bereits schlank und bewährt:
 
 - **`redis:7-alpine`** verarbeitet die Rate-Limit- und Cache-Workloads im Produktionsmaßstab.
-- **SQLite + sqlite-vec + FTS5** decken lokalen Speicher sowie Vektor- und Textsuche ab (siehe [`src/lib/memory/vectorStore.ts:108`](../../src/lib/memory/vectorStore.ts)).
-- **Caddy** fungiert bereits als Load Balancer und TLS-Terminator ([`docker-compose.yml`](../../docker-compose.yml)).
-- **Bifrost** ist bereits als Tier-1-Router in [`src/app/api/v1/relay/chat/completions/bifrost/route.ts`](../../src/app/api/v1/relay/chat/completions/bifrost/route.ts) integriert (Sidecar-Proxy mit Notausschalter über die Umgebungsvariable `BIFROST_ENABLED` — auf `=0` setzen, um den Sidecar zu umgehen und auf den TS-Pfad zurückzufallen).
+- **SQLite + sqlite-vec + FTS5** decken lokalen Speicher sowie Vektor- und Textsuche ab (siehe [`src/lib/memory/vectorStore.ts:108`](../../../../../src/lib/memory/vectorStore.ts)).
+- **Caddy** fungiert bereits als Load Balancer und TLS-Terminator ([`docker-compose.yml`](../../../../../docker-compose.yml)).
+- **Bifrost** ist bereits als Tier-1-Router in [`src/app/api/v1/relay/chat/completions/bifrost/route.ts`](../../../../../src/app/api/v1/relay/chat/completions/bifrost/route.ts) integriert (Sidecar-Proxy mit Notausschalter über die Umgebungsvariable `BIFROST_ENABLED` — auf `=0` setzen, um den Sidecar zu umgehen und auf den TS-Pfad zurückzufallen).
 
 Die beiden Profile sind **Skalierungsoptionen für Bereitstellungen, die an die Grenzen von SQLite stoßen** — keine Migrationen. Beide sind standardmäßig deaktiviert.
 
@@ -39,7 +39,7 @@ Die beiden Profile sind **Skalierungsoptionen für Bereitstellungen, die an die 
 | -------- | ----------------------- | ----------- | ------------------------------------------------------- |
 | `qdrant` | `qdrant/qdrant:v1.12.4` | `6333` HTTP | HNSW-Index; persistentes Volume `pusula_qdrant_data` |
 
-**Aktivierung:** `qdrantEnabled = true` in der Einstellungsoberfläche aktivieren **oder** die Umgebungsvariable `QDRANT_HOST=qdrant` setzen. Die Prioritätsregeln (Einstellungstabelle → Umgebungsvariable → Standardwert) sind unter [`src/lib/memory/qdrant.ts:60`](../../src/lib/memory/qdrant.ts) beschrieben.
+**Aktivierung:** `qdrantEnabled = true` in der Einstellungsoberfläche aktivieren **oder** die Umgebungsvariable `QDRANT_HOST=qdrant` setzen. Die Prioritätsregeln (Einstellungstabelle → Umgebungsvariable → Standardwert) sind unter [`src/lib/memory/qdrant.ts:60`](../../../../../src/lib/memory/qdrant.ts) beschrieben.
 
 **Umgebungsvariablen:** `QDRANT_HOST`, `QDRANT_PORT`, `QDRANT_API_KEY`, `QDRANT_COLLECTION`, `QDRANT_VECTOR_SIZE`, `QDRANT_HNSW_EF_CONSTRUCT` (siehe Zeilen 1672–1683 in `.env.example`).
 
@@ -57,7 +57,7 @@ Die beiden Profile sind **Skalierungsoptionen für Bereitstellungen, die an die 
 | --------- | --------------------------------- | ------ | ---------------------------------------------------------------------------------- |
 | `bifrost` | `ghcr.io/maximhq/bifrost:v1.6.11` | `8080` | Go-basierter Tier-1-Router; persistentes Protokoll-Volume `pusula_bifrost_logs` |
 
-**Aktivierung:** `BIFROST_BASE_URL=http://bifrost:8080` in `.env.example` setzen. Die bestehende Sidecar-Proxy-Route unter [`src/app/api/v1/relay/chat/completions/bifrost/route.ts`](../../src/app/api/v1/relay/chat/completions/bifrost/route.ts) (hinzugefügt in PR #4381) übernimmt diese Einstellung automatisch.
+**Aktivierung:** `BIFROST_BASE_URL=http://bifrost:8080` in `.env.example` setzen. Die bestehende Sidecar-Proxy-Route unter [`src/app/api/v1/relay/chat/completions/bifrost/route.ts`](../../../../../src/app/api/v1/relay/chat/completions/bifrost/route.ts) (hinzugefügt in PR #4381) übernimmt diese Einstellung automatisch.
 
 **Umgebungsvariablen:** `BIFROST_BASE_URL`, `BIFROST_API_KEY`, `BIFROST_STREAMING_ENABLED`, `BIFROST_TIMEOUT_MS` (siehe Zeilen 1685–1695 in `.env.example`).
 
@@ -80,7 +80,7 @@ Sollte ein zukünftiger Anwendungsfall eine dieser Komponenten rechtfertigen, is
 ## 4-wöchiger Rollout (bei Genehmigung)
 
 1. **Woche 1** — Diesen PR mergen + Verifizierung der Opt-in-Profile mit einem Compose-Stack aus 3 Repliken.
-2. **Woche 2** — Vollständige Aktivierung von Bifrost für OpenAI/Claude/Gemini/Ollama (4 von mehr als 14 Anbietern) über die Sidecar-Proxy-Route unter [`src/app/api/v1/relay/chat/completions/bifrost/route.ts`](../../src/app/api/v1/relay/chat/completions/bifrost/route.ts) (durch `BIFROST_ENABLED` geschützt und zur Laufzeit per Kill-Switch deaktivierbar).
+2. **Woche 2** — Vollständige Aktivierung von Bifrost für OpenAI/Claude/Gemini/Ollama (4 von mehr als 14 Anbietern) über die Sidecar-Proxy-Route unter [`src/app/api/v1/relay/chat/completions/bifrost/route.ts`](../../../../../src/app/api/v1/relay/chat/completions/bifrost/route.ts) (durch `BIFROST_ENABLED` geschützt und zur Laufzeit per Kill-Switch deaktivierbar).
 3. **Woche 3** — Qdrant-Memory-Profil in einem einzelnen Test-Deployment aktivieren; Latenzunterschied gegenüber sqlite-vec messen.
 4. **Woche 4** — Observability-Healthchecks (`docker compose ps`-Exitcodes + `wget`-Smoke-Tests); Aktualisierung der 71 Säulen gemäß ADR-041.
 

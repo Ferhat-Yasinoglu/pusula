@@ -16,9 +16,9 @@ APIهای مختص هر ارائهدهنده، نتایج را دریافت کن
 است که ممکن است از چند دقیقه تا چند ساعت طول بکشد، میتواند یک Pull Request را بهعنوان
 مصنوع خود تولید کند و از پیامهای پیگیری و (در برخی ارائهدهندگان) دروازههای تأیید طرح پشتیبانی میکند.
 
-![چرخه حیات وظیفه Cloud Agent](../diagrams/exported/cloud-agent-flow.svg)
+![چرخه حیات وظیفه Cloud Agent](../../../../diagrams/exported/cloud-agent-flow.svg)
 
-> منبع: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
+> منبع: [diagrams/cloud-agent-flow.mmd](../../../../diagrams/cloud-agent-flow.mmd)
 
 ## عاملهای پشتیبانیشده
 

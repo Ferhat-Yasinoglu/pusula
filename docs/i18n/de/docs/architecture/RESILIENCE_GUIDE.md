@@ -6,9 +6,9 @@
 
 Pusula verfügt über drei unterschiedliche, aber miteinander verbundene Resilienzmechanismen. Jeder hat einen anderen Geltungsbereich und Zweck. Behalten Sie diese bei der Fehlersuche im Routingverhalten getrennt voneinander.
 
-![3-Schichten-Resilienzmodell](../diagrams/exported/resilience-3layers.svg)
+![3-Schichten-Resilienzmodell](../../../../diagrams/exported/resilience-3layers.svg)
 
-> Quelle: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
+> Quelle: [diagrams/resilience-3layers.mmd](../../../../diagrams/resilience-3layers.mmd)
 
 ## 1. Anbieter-Schutzschalter
 

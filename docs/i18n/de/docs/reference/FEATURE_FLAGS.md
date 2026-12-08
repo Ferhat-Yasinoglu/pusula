@@ -6,7 +6,7 @@
 
 > Laufzeit-Umschalter, die das Verhalten von Pusula **ohne erneute Bereitstellung** ändern.
 > Alle hier aufgeführten Flags sind in
-> [`src/shared/constants/featureFlagDefinitions.ts`](../../src/shared/constants/featureFlagDefinitions.ts)
+> [`src/shared/constants/featureFlagDefinitions.ts`](../../../../../src/shared/constants/featureFlagDefinitions.ts)
 > definiert — der einzigen maßgeblichen Quelle. Sowohl das Dashboard als auch die REST-API lesen aus
 > dieser Datei, daher wird die nachfolgende Tabelle so generiert, dass sie 1:1 mit ihr übereinstimmt.
 
@@ -23,7 +23,7 @@ mit `key`, `label`, `description`, `category`, `defaultValue`, `type` und einem
 ### Auflösungsreihenfolge
 
 Der **effektive Wert** eines Flags wird durch
-[`resolveFeatureFlag()`](../../src/shared/utils/featureFlags.ts) mit folgender
+[`resolveFeatureFlag()`](../../../../../src/shared/utils/featureFlags.ts) mit folgender
 Priorität ermittelt (die höchste gewinnt):
 
 1. **DB-Überschreibung** — ein Wert, der in der Tabelle `key_value` unter dem
@@ -198,7 +198,7 @@ der verwendet wird, wenn weder eine Datenbanküberschreibung noch eine Umgebungs
 > `INPUT_SANITIZER_BLOCK_THRESHOLD` und sein veralteter Alias
 > `INJECTION_GUARD_BLOCK_THRESHOLD` konfigurieren den Modus `block` von
 > `INJECTION_GUARD_MODE`, sind jedoch einfache Umgebungsvariablen, die von
-> [`src/shared/utils/injectionSeverity.ts`](../../src/shared/utils/injectionSeverity.ts)
+> [`src/shared/utils/injectionSeverity.ts`](../../../../../src/shared/utils/injectionSeverity.ts)
 > gelesen werden, und keine Feature-Flags: Für sie gibt es weder eine
 > Datenbanküberschreibung noch einen Schalter im Dashboard. Siehe
 > [`ENVIRONMENT.md`](./ENVIRONMENT.md#4-security--authentication).
@@ -234,7 +234,7 @@ unterstützt:
 ### REST-API
 
 Alle Vorgänge erfolgen über eine einzige Route:
-[`src/app/api/settings/feature-flags/route.ts`](../../src/app/api/settings/feature-flags/route.ts).
+[`src/app/api/settings/feature-flags/route.ts`](../../../../../src/app/api/settings/feature-flags/route.ts).
 Jede Methode erfordert eine authentifizierte Dashboard-Sitzung (andernfalls `401`).
 
 #### `GET /api/settings/feature-flags`
@@ -306,7 +306,7 @@ wieder her. Gibt `{ cleared: <count>, message: "..." }` zurück.
 
 `PUSULA_EMERGENCY_FALLBACK` (Kategorie `runtime`, Standardwert `true`) steuert den
 kostenlosen Notfall-Fallback-Pfad in
-[`open-sse/services/emergencyFallback.ts`](../../open-sse/services/emergencyFallback.ts).
+[`open-sse/services/emergencyFallback.ts`](../../../../../open-sse/services/emergencyFallback.ts).
 Wenn diese Option aktiviert ist, werden Anfragen, deren Budget ausgeschöpft ist, an
 einen kostenlosen Fallback-Anbieter bzw. ein kostenloses Fallback-Modell weitergeleitet,
 anstatt vollständig fehlzuschlagen. Setzen Sie sie auf `false` (oder `0`) — über den
@@ -327,10 +327,10 @@ seiner Anfrage vergleichen zu müssen. Bei allen anderen Antworten fehlt dieser 
 - [Referenz der Umgebungsvariablen](./ENVIRONMENT.md) — für die meisten Flags ist dort eine
   gleichnamige Umgebungsvariable dokumentiert (die DB-Überschreibung hat
   Vorrang vor ihr).
-- [`src/shared/constants/featureFlagDefinitions.ts`](../../src/shared/constants/featureFlagDefinitions.ts)
+- [`src/shared/constants/featureFlagDefinitions.ts`](../../../../../src/shared/constants/featureFlagDefinitions.ts)
   — maßgebliche Quelle für jedes Flag.
-- [`src/shared/utils/featureFlags.ts`](../../src/shared/utils/featureFlags.ts)
+- [`src/shared/utils/featureFlags.ts`](../../../../../src/shared/utils/featureFlags.ts)
   — Auflösungslogik (`resolveFeatureFlag`, `isFeatureFlagEnabled`,
   `resolveAllFeatureFlags`).
-- [`src/lib/db/featureFlags.ts`](../../src/lib/db/featureFlags.ts) — Persistierung der
+- [`src/lib/db/featureFlags.ts`](../../../../../src/lib/db/featureFlags.ts) — Persistierung der
   DB-Überschreibungen im Namensraum `feature_flags` der Tabelle `key_value`.

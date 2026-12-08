@@ -139,7 +139,7 @@ Modelle:
 
 **Profi-Tipp:** Verwenden Sie Opus für komplexe Aufgaben und Sonnet für Geschwindigkeit. Pusula überwacht das Kontingent pro Modell!
 
-Kein Browser auf dem Pusula-Host? Führen Sie `claude setup-token` an einem beliebigen Ort aus, an dem Claude Code angemeldet ist, und fügen Sie das ein Jahr gültige Token in den Tab **Setup-Token** ein. Siehe [Claude Code mit einem Setup-Token](../providers/CLAUDE_CODE_SETUP_TOKEN.md).
+Kein Browser auf dem Pusula-Host? Führen Sie `claude setup-token` an einem beliebigen Ort aus, an dem Claude Code angemeldet ist, und fügen Sie das ein Jahr gültige Token in den Tab **Setup-Token** ein. Siehe [Claude Code mit einem Setup-Token](../../../../providers/CLAUDE_CODE_SETUP_TOKEN.md).
 
 Claude- und Claude-Code-kompatible Routen behalten für Opus- und Sonnet-Modelle den Denkaufwand `max` bei. Haiku-Modelle unterstützen die Aufwandsstufe `max` nicht. Daher stuft Pusula diese Anfrage auf ein hohes Denkbudget herab, bevor sie an den Upstream-Anbieter gesendet wird.
 
@@ -602,7 +602,7 @@ post_install() {
 | `PROMPT_CACHE_MAX_SIZE`                 | `50`                              | Maximale Anzahl der Einträge im Prompt-Cache                                                                                                                                                         |
 | `SEMANTIC_CACHE_MAX_SIZE`               | `100`                             | Maximale Anzahl der Einträge im semantischen Cache                                                                                                                                                   |
 
-Die vollständige Referenz der Umgebungsvariablen finden Sie in der [README](../README.md).
+Die vollständige Referenz der Umgebungsvariablen finden Sie in der [README](../../../../README.md).
 
 ---
 
@@ -1402,4 +1402,4 @@ Ausgabe → `electron/dist-electron/`
 | `PUSULA_PORT`      | `20128`      | Serverport                       |
 | `PUSULA_MEMORY_MB` | `512`        | Node.js-Heap-Limit (64–16384 MB) |
 
-📖 Vollständige Dokumentation: [`electron/README.md`](../../electron/README.md)
+📖 Vollständige Dokumentation: [`electron/README.md`](../../../../../electron/README.md)

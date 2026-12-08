@@ -5,7 +5,7 @@
 ---
 
 Informationen zum gemeinsamen Manifest für ausführbare Dateien, zu eingeschränkten untergeordneten Umgebungen und zur persistenten
-Gemini-Einrichtung finden Sie unter [CLI-Startverträge](./CLI-LAUNCH-CONTRACTS.md).
+Gemini-Einrichtung finden Sie unter [CLI-Startverträge](../../../../guides/CLI-LAUNCH-CONTRACTS.md).
 
 Pusula umfasst eine Familie von `setup-*`-Befehlen, die eine Coding-
 CLI (Codex, Claude Code, OpenCode, Cline, …) so konfigurieren, dass sie Pusula als Backend verwendet — dadurch

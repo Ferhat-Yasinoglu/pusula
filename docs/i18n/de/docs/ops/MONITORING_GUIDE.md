@@ -229,7 +229,7 @@ Siehe auch: [#10052](https://github.com/Ferhat-Yasinoglu/pusula/issues/10052) (P
 
 Auf einem systemd-Host teilt Pusula dem Dienstmanager mit, wann es bereit ist, und sendet weiterhin Pings. Dadurch wird ein Server, dessen Event-Schleife feststeckt, beendet und neu gestartet, statt aktiv und reaktionslos zu bleiben. Die Pings stammen aus der eigenen Event-Schleife des Servers: Wenn sie blockiert, bleiben die Pings aus, und systemd startet den Dienst neu, sobald innerhalb der mit `WatchdogSec` festgelegten Zeit kein Ping eingegangen ist.
 
-[`pusula autostart enable`](../../bin/cli/tray/autostart.mjs) schreibt bereits eine Benutzereinheit mit dieser Konfiguration. Eine selbst erstellte Einheit (standardmäßig `Type=simple`) hat keinen Watchdog. Fügen Sie daher ihrem Abschnitt `[Service]` diese Zeilen hinzu:
+[`pusula autostart enable`](../../../../../bin/cli/tray/autostart.mjs) schreibt bereits eine Benutzereinheit mit dieser Konfiguration. Eine selbst erstellte Einheit (standardmäßig `Type=simple`) hat keinen Watchdog. Fügen Sie daher ihrem Abschnitt `[Service]` diese Zeilen hinzu:
 
 ```ini
 [Service]

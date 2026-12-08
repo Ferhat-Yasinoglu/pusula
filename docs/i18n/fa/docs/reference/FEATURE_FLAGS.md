@@ -6,7 +6,7 @@
 
 > کلیدهای runtime که رفتار Pusula را **بدون استقرار مجدد** تغییر میدهند.
 > تمام فلگهای فهرستشده در اینجا در
-> [`src/shared/constants/featureFlagDefinitions.ts`](../../src/shared/constants/featureFlagDefinitions.ts)
+> [`src/shared/constants/featureFlagDefinitions.ts`](../../../../../src/shared/constants/featureFlagDefinitions.ts)
 > تعریف شدهاند — منبع واحد حقیقت. داشبورد و REST API هر دو از
 > آن فایل میخوانند، بنابراین جدول زیر بهگونهای تولید شده است که دقیقاً بهصورت 1:1 با آن مطابقت داشته باشد.
 
@@ -22,7 +22,7 @@ runtime تغییر داد و در پایگاه داده ذخیره کرد، بد
 ### ترتیب تعیین مقدار
 
 **مقدار مؤثر** یک فلگ توسط
-[`resolveFeatureFlag()`](../../src/shared/utils/featureFlags.ts) و با ترتیب
+[`resolveFeatureFlag()`](../../../../../src/shared/utils/featureFlags.ts) و با ترتیب
 اولویت زیر تعیین میشود (بالاترین اولویت برنده است):
 
 1. **بازنویسی DB** — مقداری که در جدول `key_value` و در فضای نام
@@ -197,7 +197,7 @@ runtime تغییر داد و در پایگاه داده ذخیره کرد، بد
 > `INPUT_SANITIZER_BLOCK_THRESHOLD` و نام مستعار قدیمی آن،
 > `INJECTION_GUARD_BLOCK_THRESHOLD`، حالت `block` مربوط به
 > `INJECTION_GUARD_MODE` را تنظیم میکنند، اما متغیرهای محیطی سادهای هستند که توسط
-> [`src/shared/utils/injectionSeverity.ts`](../../src/shared/utils/injectionSeverity.ts)
+> [`src/shared/utils/injectionSeverity.ts`](../../../../../src/shared/utils/injectionSeverity.ts)
 > خوانده میشوند، نه پرچمهای قابلیت: آنها نه بازنویسی DB دارند و نه کلید تغییر وضعیت در داشبورد. به
 > [`ENVIRONMENT.md`](./ENVIRONMENT.md#4-security--authentication) مراجعه کنید.
 
@@ -231,7 +231,7 @@ runtime تغییر داد و در پایگاه داده ذخیره کرد، بد
 ### API مبتنی بر REST
 
 تمام عملیات از طریق یک مسیر واحد انجام میشوند:
-[`src/app/api/settings/feature-flags/route.ts`](../../src/app/api/settings/feature-flags/route.ts).
+[`src/app/api/settings/feature-flags/route.ts`](../../../../../src/app/api/settings/feature-flags/route.ts).
 هر متد به یک نشست احرازهویتشدهٔ داشبورد نیاز دارد (در غیر این صورت `401`).
 
 #### `GET /api/settings/feature-flags`
@@ -303,7 +303,7 @@ curl -X PUT http://localhost:20128/api/settings/feature-flags \
 
 `PUSULA_EMERGENCY_FALLBACK` (دستهٔ `runtime`، مقدار پیشفرض `true`) مسیر
 جایگزین رایگان اضطراری را در
-[`open-sse/services/emergencyFallback.ts`](../../open-sse/services/emergencyFallback.ts)
+[`open-sse/services/emergencyFallback.ts`](../../../../../open-sse/services/emergencyFallback.ts)
 کنترل میکند. هنگامی که فعال باشد، درخواستهایی که بودجهٔ خود را به پایان
 رساندهاند، بهجای شکست کامل، به یک ارائهدهنده/مدل جایگزین رایگان هدایت
 میشوند. برای غیرفعال کردن این رفتار و شکست خوردن درخواستهایی که بودجهشان
@@ -324,10 +324,10 @@ curl -X PUT http://localhost:20128/api/settings/feature-flags \
 - [مرجع متغیرهای محیطی](./ENVIRONMENT.md) — بیشتر پرچمها دارای یک متغیر محیطی
   همنام هستند که در آنجا مستند شده است (مقدار بازنویسیشده در DB بر آن
   اولویت دارد).
-- [`src/shared/constants/featureFlagDefinitions.ts`](../../src/shared/constants/featureFlagDefinitions.ts)
+- [`src/shared/constants/featureFlagDefinitions.ts`](../../../../../src/shared/constants/featureFlagDefinitions.ts)
   — منبع معتبر برای همهٔ پرچمها.
-- [`src/shared/utils/featureFlags.ts`](../../src/shared/utils/featureFlags.ts)
+- [`src/shared/utils/featureFlags.ts`](../../../../../src/shared/utils/featureFlags.ts)
   — منطق تعیین مقدار (`resolveFeatureFlag`، `isFeatureFlagEnabled`،
   `resolveAllFeatureFlags`).
-- [`src/lib/db/featureFlags.ts`](../../src/lib/db/featureFlags.ts) — ذخیرهسازی
+- [`src/lib/db/featureFlags.ts`](../../../../../src/lib/db/featureFlags.ts) — ذخیرهسازی
   پایدار مقادیر بازنویسیشده در DB، در فضای نام `feature_flags` از جدول `key_value`.

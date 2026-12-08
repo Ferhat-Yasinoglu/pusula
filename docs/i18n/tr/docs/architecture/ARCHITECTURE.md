@@ -85,16 +85,16 @@ Birincil çalışma zamanı modeli:
 ## Referans Diyagramları
 
 v3.8.0 platformuna ait standart, sürüm kontrollü Mermaid kaynakları
-[`docs/diagrams/`](../diagrams/README.md) konumunda bulunur. Yönlendirme amacıyla bunlardan ikisi aşağıda yeniden gösterilmiştir;
+[`docs/diagrams/`](../../../../diagrams/README.md) konumunda bulunur. Yönlendirme amacıyla bunlardan ikisi aşağıda yeniden gösterilmiştir;
 diğerlerine alana özgü kılavuzlardan bağlantı verilmiştir.
 
-![İstek işlem hattı (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![İstek işlem hattı (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
-> Kaynak: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
+> Kaynak: [diagrams/request-pipeline.mmd](../../../../diagrams/request-pipeline.mmd)
 
-![3 katmanlı dayanıklılık modeli](../diagrams/exported/resilience-3layers.svg)
+![3 katmanlı dayanıklılık modeli](../../../../diagrams/exported/resilience-3layers.svg)
 
-> Kaynak: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — ayrıca
+> Kaynak: [diagrams/resilience-3layers.mmd](../../../../diagrams/resilience-3layers.mmd) — ayrıca
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) ve `CLAUDE.md` dayanıklılık referansından da bağlantı verilmiştir.
 
 ## Kapsam ve Sınırlar

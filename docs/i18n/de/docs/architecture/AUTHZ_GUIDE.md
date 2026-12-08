@@ -9,9 +9,9 @@
 
 Pusula verfügt über eine routenabhängige Autorisierungspipeline, die jede API-Anfrage absichert. Die Klassifizierung ist **deterministisch** und erfolgt nach dem **Fail-Closed-Prinzip** — alles, was nicht klassifiziert werden kann, wird als `MANAGEMENT` eingestuft und erfordert eine Sitzung oder ein Token mit Berechtigungen auf Management-Ebene. Diese Seite erläutert das Modell für Entwickler, die Routen verwalten oder neue Endpunkte entwerfen.
 
-![Autorisierungspipeline (3 Routenklassen + Richtlinienauswertung)](../diagrams/exported/authz-pipeline.svg)
+![Autorisierungspipeline (3 Routenklassen + Richtlinienauswertung)](../../../../diagrams/exported/authz-pipeline.svg)
 
-> Quelle: [diagrams/authz-pipeline.mmd](../diagrams/authz-pipeline.mmd)
+> Quelle: [diagrams/authz-pipeline.mmd](../../../../diagrams/authz-pipeline.mmd)
 
 ## Zwei Auth-Modi
 

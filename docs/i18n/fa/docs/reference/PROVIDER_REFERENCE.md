@@ -458,10 +458,10 @@
 
 ## منابع حقیقت
 
-- کاتالوگ: [`src/shared/constants/providers.ts`](../../src/shared/constants/providers.ts)
-- رجیستری (جزئیات هر مدل): [`open-sse/config/providerRegistry.ts`](../../open-sse/config/providerRegistry.ts)
-- اجراکنندهها: [`open-sse/executors/`](../../open-sse/executors/) (153 پیادهسازی)
-- مترجمها: [`open-sse/translator/`](../../open-sse/translator/)
+- کاتالوگ: [`src/shared/constants/providers.ts`](../../../../../src/shared/constants/providers.ts)
+- رجیستری (جزئیات هر مدل): [`open-sse/config/providerRegistry.ts`](../../../../../open-sse/config/providerRegistry.ts)
+- اجراکنندهها: [`open-sse/executors/`](../../../../../open-sse/executors) (153 پیادهسازی)
+- مترجمها: [`open-sse/translator/`](../../../../../open-sse/translator)
 
 ## همچنین ببینید
 

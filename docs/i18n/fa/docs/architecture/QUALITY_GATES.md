@@ -268,7 +268,7 @@ BASE_REF=origin/release/vX.Y.Z npm run i18n:check-value-drift
 | `nightly-mutation`     | امتیاز mutation testing با Stryker روی مسیر سریع unit — mutantهای باقیمانده، assertهای ضعیف را آشکار میکنند                                                          | **توصیهای** |
 | `nightly-compat`       | ماتریس سازگاری engine مربوط به Node در محدودههای پشتیبانیشدهٔ `engines.node`                                                                                         | **توصیهای** |
 
-baselineهای performance (heap، TTFB، زمان build) ثبت میشوند، اما gate نمیشوند: [`PERF_BASELINE.md`](../ops/PERF_BASELINE.md) را ببینید (`npm run perf:lts-baseline`).
+baselineهای performance (heap، TTFB، زمان build) ثبت میشوند، اما gate نمیشوند: [`PERF_BASELINE.md`](../../../../ops/PERF_BASELINE.md) را ببینید (`npm run perf:lts-baseline`).
 
 ---
 

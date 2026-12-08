@@ -433,4 +433,4 @@ pusula contexts remove 192-168-0-15 --yes   # حذف context محلی (حتی ا
 | POST   | `/api/cli/tokens`     | توکن دسترسی      | مدیریت                          |
 | DELETE | `/api/cli/tokens/:id` | توکن دسترسی      | مدیریت                          |
 
-برای طرحوارههای کامل، [openapi.yaml](../openapi.yaml) را ببینید.
+برای طرحوارههای کامل، [openapi.yaml](../../../../openapi.yaml) را ببینید.

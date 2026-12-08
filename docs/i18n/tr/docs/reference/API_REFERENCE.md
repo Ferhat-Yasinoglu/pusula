@@ -6,10 +6,10 @@
 
 🌐 **Languages:** 🇺🇸 [English](../../../../reference/API_REFERENCE.md) · 🇩🇪 [de](../../../de/docs/reference/API_REFERENCE.md) · 🇮🇷 [fa](../../../fa/docs/reference/API_REFERENCE.md)
 
-Pusula API için temel başvuru kaynağı. Genel `/v1` yüzeyini ve en sık kullanılan yönetim uç noktalarını kapsar; makine tarafından okunabilir [`docs/openapi.yaml`](../openapi.yaml) ile `src/app/api/` altındaki rota ağacı eksiksiz kaynaklardır.
+Pusula API için temel başvuru kaynağı. Genel `/v1` yüzeyini ve en sık kullanılan yönetim uç noktalarını kapsar; makine tarafından okunabilir [`docs/openapi.yaml`](../../../../openapi.yaml) ile `src/app/api/` altındaki rota ağacı eksiksiz kaynaklardır.
 
 OpenAI uyumlu protokole ve sağlayıcı yetenekleri matrisine odaklanan bilgiler için
-[`OPENAI_COMPATIBILITY.md`](./OPENAI_COMPATIBILITY.md) belgesine bakın.
+[`OPENAI_COMPATIBILITY.md`](../../../../reference/OPENAI_COMPATIBILITY.md) belgesine bakın.
 
 ---
 
@@ -1057,7 +1057,7 @@ Yönetim rotaları (`/api/*`, herkese açık kimlik doğrulama/oturum açma rota
 | `/api/providers/import`                 | POST                      | Ayrıştırılmış bir CSV/JSON dosyasından heterojen bir sağlayıcı LİSTESİNİ içe aktarma (#6836); satır başına kısmi hata sonuçları                        |
 | `/api/provider-nodes*`                  | Çeşitli                   | Sağlayıcı düğümü yönetimi                                                                                                                              |
 | `/api/provider-models`                  | GET/POST/PUT/PATCH/DELETE | Özel modeller ve model başına geçersiz kılmalar (ekleme, güncelleme, gizleme/gösterme, silme)                                                          |
-| `/api/provider-models/validate-and-add` | POST                      | Yönetim kimlik doğrulamalı, isteğe bağlı katı bağlantı doğrulaması ve atomik özel model kaydı; bkz. [Model doğrulaması](../guides/MODEL-VALIDATION.md) |
+| `/api/provider-models/validate-and-add` | POST                      | Yönetim kimlik doğrulamalı, isteğe bağlı katı bağlantı doğrulaması ve atomik özel model kaydı; bkz. [Model doğrulaması](../../../../guides/MODEL-VALIDATION.md) |
 
 Senkronize/içe aktarılmış modeller için `PUT /api/provider-models`, `provider`, `modelId` ve
 `maxOutputTokenOverride` değerlerini kabul eder: pozitif bir tam sayı, manuel çıktı belirteci sınırını ayarlar ve `null`,

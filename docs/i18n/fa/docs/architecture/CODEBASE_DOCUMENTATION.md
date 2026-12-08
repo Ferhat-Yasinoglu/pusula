@@ -328,9 +328,9 @@ v1/
 پایگاه دادهٔ SQLite تکنمونه (`getDbInstance()` در `core.ts`، با ثبت وقایع WAL).
 **هرگز SQL خام را در routeها یا handlerها ننویسید** — از این ماژولها استفاده کنید.
 
-![نمای کلی شِمای پایگاه داده (جدولهای اصلی منتخب)](../diagrams/exported/db-schema-overview.svg)
+![نمای کلی شِمای پایگاه داده (جدولهای اصلی منتخب)](../../../../diagrams/exported/db-schema-overview.svg)
 
-> منبع: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
+> منبع: [diagrams/db-schema-overview.mmd](../../../../diagrams/db-schema-overview.mmd)
 
 ماژولهای دامنه (هرکدام مالک یک یا چند جدول هستند): `apiKeys.ts`, `backup.ts`,
 `batches.ts`, `cleanup.ts`, `cliToolState.ts`, `combos.ts`,
@@ -693,9 +693,9 @@ bin/
 
 ## 9. خط لوله درخواست (خلاصه)
 
-![خط لوله درخواست (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![خط لوله درخواست (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
-> منبع: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
+> منبع: [diagrams/request-pipeline.mmd](../../../../diagrams/request-pipeline.mmd)
 
 ```
 درخواست کلاینت
@@ -857,4 +857,4 @@ bin/
 - [CONTRIBUTING.md](../../CONTRIBUTING.md) — گردشکار مشارکتکنندگان.
 - [CLAUDE.md](../../CLAUDE.md) — قوانین مخزن برای Claude Code (مرجع اصلی
   بسیاری از قراردادهای بالا).
-- [AGENTS.md](../../AGENTS.md) — مرجع معماری عمیقتر که عاملها از آن استفاده میکنند.
+- [AGENTS.md](../../../../../AGENTS.md) — مرجع معماری عمیقتر که عاملها از آن استفاده میکنند.

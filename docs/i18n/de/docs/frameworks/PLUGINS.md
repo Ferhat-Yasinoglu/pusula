@@ -113,4 +113,4 @@ Plugins werden mit denselben Node.js-Prozessberechtigungen wie `pusula` ausgefü
 
 ## Beispiel-Plugin
 
-Unter [`examples/pusula-cmd-hello/`](../../examples/pusula-cmd-hello/index.mjs) findest du ein minimales funktionsfähiges Beispiel mit `meta` und `register()`.
+Unter [`examples/pusula-cmd-hello/`](../../../../../examples/pusula-cmd-hello/index.mjs) findest du ein minimales funktionsfähiges Beispiel mit `meta` und `register()`.

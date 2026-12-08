@@ -10,16 +10,16 @@
 
 ## خلاصه
 
-دو پروفایل اختیاری Compose (`memory` و `bifrost`) برای استقرار ۸ سرویسی موجود در [`docker-compose.yml`](../../docker-compose.yml). رفتار پیشفرض اجرا **بدون تغییر** باقی میماند: ۳ نمونهٔ `pusula` + Caddy + Redis + CliproxyAPI. دو پروفایل جدید، Qdrant و Bifrost را بهعنوان سرویسهای جانبی اختیاری اضافه میکنند که از طریق `docker compose --profile <name> up` فعال میشوند. **هیچیک از سرویسهای موجود حذف یا جایگزین نمیشود.**
+دو پروفایل اختیاری Compose (`memory` و `bifrost`) برای استقرار ۸ سرویسی موجود در [`docker-compose.yml`](../../../../../docker-compose.yml). رفتار پیشفرض اجرا **بدون تغییر** باقی میماند: ۳ نمونهٔ `pusula` + Caddy + Redis + CliproxyAPI. دو پروفایل جدید، Qdrant و Bifrost را بهعنوان سرویسهای جانبی اختیاری اضافه میکنند که از طریق `docker compose --profile <name> up` فعال میشوند. **هیچیک از سرویسهای موجود حذف یا جایگزین نمیشود.**
 
 ## چرا این رویکرد محافظهکارانه است
 
 ساختار استقرار فعلی Pusula از قبل سبک و اثباتشده است:
 
 - **`redis:7-alpine`** بار کاری محدودسازی نرخ/کش را در مقیاس عملیاتی مدیریت میکند.
-- **SQLite + sqlite-vec + FTS5** حافظهٔ محلی + بردار + جستوجوی متنی را پوشش میدهند (نگاه کنید به [`src/lib/memory/vectorStore.ts:108`](../../src/lib/memory/vectorStore.ts)).
-- **Caddy** از قبل متعادلکنندهٔ بار + خاتمهدهندهٔ TLS است ([`docker-compose.yml`](../../docker-compose.yml)).
-- **Bifrost** از قبل بهعنوان مسیریاب سطح ۱ در [`src/app/api/v1/relay/chat/completions/bifrost/route.ts`](../../src/app/api/v1/relay/chat/completions/bifrost/route.ts) یکپارچه شده است (پراکسی جانبی با کلید توقف از طریق متغیر محیطی `BIFROST_ENABLED` — برای دور زدن سرویس جانبی و بازگشت به مسیر TS، مقدار `=0` را تنظیم کنید).
+- **SQLite + sqlite-vec + FTS5** حافظهٔ محلی + بردار + جستوجوی متنی را پوشش میدهند (نگاه کنید به [`src/lib/memory/vectorStore.ts:108`](../../../../../src/lib/memory/vectorStore.ts)).
+- **Caddy** از قبل متعادلکنندهٔ بار + خاتمهدهندهٔ TLS است ([`docker-compose.yml`](../../../../../docker-compose.yml)).
+- **Bifrost** از قبل بهعنوان مسیریاب سطح ۱ در [`src/app/api/v1/relay/chat/completions/bifrost/route.ts`](../../../../../src/app/api/v1/relay/chat/completions/bifrost/route.ts) یکپارچه شده است (پراکسی جانبی با کلید توقف از طریق متغیر محیطی `BIFROST_ENABLED` — برای دور زدن سرویس جانبی و بازگشت به مسیر TS، مقدار `=0` را تنظیم کنید).
 
 دو پروفایل ارائهشده در اینجا **گزینههایی برای مقیاسپذیری استقرارهایی هستند که به سقف ظرفیت SQLite رسیدهاند** — نه مهاجرت. هر دو بهصورت پیشفرض غیرفعالاند.
 
@@ -39,7 +39,7 @@
 | -------- | ----------------------- | ----------- | -------------------------------------------------- |
 | `qdrant` | `qdrant/qdrant:v1.12.4` | `6333` HTTP | ایندکس HNSW؛ والیوم پایدار `pusula_qdrant_data` |
 
-**فعالسازی:** در رابط کاربری تنظیمات، `qdrantEnabled = true` را فعال کنید **یا** متغیر محیطی `QDRANT_HOST=qdrant` را تنظیم کنید. برای قواعد اولویتبندی (جدول تنظیمات ← متغیر محیطی ← مقدار پیشفرض)، به [`src/lib/memory/qdrant.ts:60`](../../src/lib/memory/qdrant.ts) مراجعه کنید.
+**فعالسازی:** در رابط کاربری تنظیمات، `qdrantEnabled = true` را فعال کنید **یا** متغیر محیطی `QDRANT_HOST=qdrant` را تنظیم کنید. برای قواعد اولویتبندی (جدول تنظیمات ← متغیر محیطی ← مقدار پیشفرض)، به [`src/lib/memory/qdrant.ts:60`](../../../../../src/lib/memory/qdrant.ts) مراجعه کنید.
 
 **متغیرهای محیطی:** `QDRANT_HOST`، `QDRANT_PORT`، `QDRANT_API_KEY`، `QDRANT_COLLECTION`، `QDRANT_VECTOR_SIZE`، `QDRANT_HNSW_EF_CONSTRUCT` (نگاه کنید به خطوط 1672-1683 در `.env.example`).
 
@@ -57,7 +57,7 @@
 | --------- | --------------------------------- | ------ | ----------------------------------------------------------------------- |
 | `bifrost` | `ghcr.io/maximhq/bifrost:v1.6.11` | `8080` | مسیریاب سطح ۱ مبتنی بر Go؛ والیوم پایدار لاگها `pusula_bifrost_logs` |
 
-**فعالسازی:** مقدار `BIFROST_BASE_URL=http://bifrost:8080` را در `.env.example` تنظیم کنید. مسیر پراکسی جانبی موجود در [`src/app/api/v1/relay/chat/completions/bifrost/route.ts`](../../src/app/api/v1/relay/chat/completions/bifrost/route.ts) (اضافهشده در PR #4381) آن را بهطور خودکار دریافت خواهد کرد.
+**فعالسازی:** مقدار `BIFROST_BASE_URL=http://bifrost:8080` را در `.env.example` تنظیم کنید. مسیر پراکسی جانبی موجود در [`src/app/api/v1/relay/chat/completions/bifrost/route.ts`](../../../../../src/app/api/v1/relay/chat/completions/bifrost/route.ts) (اضافهشده در PR #4381) آن را بهطور خودکار دریافت خواهد کرد.
 
 **متغیرهای محیطی:** `BIFROST_BASE_URL`، `BIFROST_API_KEY`، `BIFROST_STREAMING_ENABLED`، `BIFROST_TIMEOUT_MS` (نگاه کنید به خطوط 1685-1695 در `.env.example`).
 
@@ -80,7 +80,7 @@
 ## عرضهٔ ۴هفتهای (در صورت تأیید)
 
 1. **هفتهٔ ۱** — ادغام این PR + راستیآزمایی پروفایلهای opt-in با یک پشتهٔ compose دارای ۳ replica.
-2. **هفتهٔ ۲** — فعالسازی کامل Bifrost برای OpenAI/Claude/Gemini/Ollama (۴ مورد از بیش از ۱۴ ارائهدهنده) با استفاده از مسیر پراکسی sidecar در [`src/app/api/v1/relay/chat/completions/bifrost/route.ts`](../../src/app/api/v1/relay/chat/completions/bifrost/route.ts) (تحت کنترل `BIFROST_ENABLED` و با قابلیت توقف فوری در زمان اجرا).
+2. **هفتهٔ ۲** — فعالسازی کامل Bifrost برای OpenAI/Claude/Gemini/Ollama (۴ مورد از بیش از ۱۴ ارائهدهنده) با استفاده از مسیر پراکسی sidecar در [`src/app/api/v1/relay/chat/completions/bifrost/route.ts`](../../../../../src/app/api/v1/relay/chat/completions/bifrost/route.ts) (تحت کنترل `BIFROST_ENABLED` و با قابلیت توقف فوری در زمان اجرا).
 3. **هفتهٔ ۳** — فعالسازی پروفایل حافظهٔ Qdrant در یک استقرار آزمایشی منفرد؛ اندازهگیری اختلاف تأخیر نسبت به sqlite-vec.
 4. **هفتهٔ ۴** — بررسیهای سلامت مشاهدهپذیری (کدهای خروج `docker compose ps` + آزمونهای سریع `wget`)؛ بهروزرسانی ۷۱ ستون مطابق ADR-041.
 

@@ -285,7 +285,7 @@ Bunlar bir cron zamanlamasıyla (ve `workflow_dispatch` aracılığıyla) çalı
 | `nightly-mutation`     | hızlı birim hattı üzerinde Stryker mutasyon testi puanı — hayatta kalan mutantlar zayıf assert'leri ortaya çıkarır                                                                 | **Tavsiye niteliğinde** |
 | `nightly-compat`       | desteklenen `engines.node` aralıklarında Node motoru uyumluluk matrisi                                                                                                             | **Tavsiye niteliğinde** |
 
-Performans temel çizgileri (heap, TTFB, derleme süresi) kaydedilir, ancak geçit uygulanmaz: bkz. [`PERF_BASELINE.md`](../ops/PERF_BASELINE.md) (`npm run perf:lts-baseline`).
+Performans temel çizgileri (heap, TTFB, derleme süresi) kaydedilir, ancak geçit uygulanmaz: bkz. [`PERF_BASELINE.md`](../../../../ops/PERF_BASELINE.md) (`npm run perf:lts-baseline`).
 
 ---
 

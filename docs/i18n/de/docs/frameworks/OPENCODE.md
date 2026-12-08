@@ -79,7 +79,7 @@ writeFileSync("opencode.json", JSON.stringify(config, null, 2));
 
 Für eine nicht destruktive Zusammenführung mit einer vorhandenen Datei können Sie `mergeOpenCodeConfigText()` aus `opencodeConfig.ts` nachbilden oder den CLI-Generator aufrufen.
 
-Die vollständige API finden Sie in der [README des Pakets](../../@pusula/opencode-provider/README.md).
+Die vollständige API finden Sie in der [README des Pakets](../../../../../@pusula/opencode-provider/README.md).
 
 ---
 
@@ -159,5 +159,5 @@ Bei Clients im Anthropic-Stil, die `x-api-key` + `anthropic-version` senden, ber
 
 - [API-Referenz](../reference/API_REFERENCE.md) — vollständige Pusula-REST-Schnittstelle
 - [Auto-Combo](../routing/AUTO-COMBO.md) — was `model: "auto"` bedeutet
-- [`@pusula/opencode-provider`-README](../../@pusula/opencode-provider/README.md)
+- [`@pusula/opencode-provider`-README](../../../../../@pusula/opencode-provider/README.md)
 - Quellcode: `src/shared/services/opencodeConfig.ts`, `src/lib/cli-helper/config-generator/opencode.ts`, `@pusula/opencode-provider/src/index.ts`

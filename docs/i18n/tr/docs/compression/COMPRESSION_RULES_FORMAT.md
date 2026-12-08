@@ -6,7 +6,7 @@
 
 Sıkıştırma kuralları, çalışma zamanında yüklenen JSON dosyalarıdır. Yeni dil paketlerinin ve RTK komut filtrelerinin motor kodu değiştirilmeden incelenebilmesi için kasıtlı olarak yalnızca veri içerirler.
 
-> **Standart şema (tek doğruluk kaynağı):** [`open-sse/services/compression/rules/_schema.json`](../../open-sse/services/compression/rules/_schema.json) (JSON Schema taslağı 2020-12).
+> **Standart şema (tek doğruluk kaynağı):** [`open-sse/services/compression/rules/_schema.json`](../../../../../open-sse/services/compression/rules/_schema.json) (JSON Schema taslağı 2020-12).
 > Aşağıdaki örnekler yalnızca açıklama amaçlıdır — emin olmadığınız durumlarda paketinizi `_schema.json` ile doğrulayın.
 
 ## Caveman Kural Paketleri

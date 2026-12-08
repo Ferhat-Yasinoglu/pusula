@@ -10,16 +10,16 @@
 
 ## Özet
 
-[`docker-compose.yml`](../../docker-compose.yml) içindeki mevcut 8 hizmetli dağıtım için isteğe bağlı iki Compose profili (`memory`, `bifrost`). Varsayılan başlatma davranışı **değişmemiştir**: 3 × `pusula` replikası + Caddy + Redis + CliproxyAPI. İki yeni profil, `docker compose --profile <name> up` ile etkinleştirilen isteğe bağlı yardımcı konteynerler olarak Qdrant ve Bifrost'u ekler. **Mevcut hiçbir hizmet kaldırılmaz veya değiştirilmez.**
+[`docker-compose.yml`](../../../../../docker-compose.yml) içindeki mevcut 8 hizmetli dağıtım için isteğe bağlı iki Compose profili (`memory`, `bifrost`). Varsayılan başlatma davranışı **değişmemiştir**: 3 × `pusula` replikası + Caddy + Redis + CliproxyAPI. İki yeni profil, `docker compose --profile <name> up` ile etkinleştirilen isteğe bağlı yardımcı konteynerler olarak Qdrant ve Bifrost'u ekler. **Mevcut hiçbir hizmet kaldırılmaz veya değiştirilmez.**
 
 ## Bu yaklaşım neden ihtiyatlıdır?
 
 Pusula'un mevcut dağıtım yapısı zaten yalın ve kendini kanıtlamıştır:
 
 - **`redis:7-alpine`**, üretim ölçeğindeki hız sınırlama/önbellek iş yükünü yönetir.
-- **SQLite + sqlite-vec + FTS5**, yerel bellek + vektör + metin aramasını karşılar (bkz. [`src/lib/memory/vectorStore.ts:108`](../../src/lib/memory/vectorStore.ts)).
-- **Caddy**, zaten yük dengeleyici + TLS sonlandırıcıdır ([`docker-compose.yml`](../../docker-compose.yml)).
-- **Bifrost**, [`src/app/api/v1/relay/chat/completions/bifrost/route.ts`](../../src/app/api/v1/relay/chat/completions/bifrost/route.ts) içinde Katman 1 yönlendiricisi olarak zaten entegre edilmiştir (`BIFROST_ENABLED` ortam değişkeni üzerinden devre dışı bırakma anahtarına sahip yardımcı konteyner proxy'si — yardımcı konteyneri atlayıp TS yoluna devam etmek için `=0` olarak ayarlayın).
+- **SQLite + sqlite-vec + FTS5**, yerel bellek + vektör + metin aramasını karşılar (bkz. [`src/lib/memory/vectorStore.ts:108`](../../../../../src/lib/memory/vectorStore.ts)).
+- **Caddy**, zaten yük dengeleyici + TLS sonlandırıcıdır ([`docker-compose.yml`](../../../../../docker-compose.yml)).
+- **Bifrost**, [`src/app/api/v1/relay/chat/completions/bifrost/route.ts`](../../../../../src/app/api/v1/relay/chat/completions/bifrost/route.ts) içinde Katman 1 yönlendiricisi olarak zaten entegre edilmiştir (`BIFROST_ENABLED` ortam değişkeni üzerinden devre dışı bırakma anahtarına sahip yardımcı konteyner proxy'si — yardımcı konteyneri atlayıp TS yoluna devam etmek için `=0` olarak ayarlayın).
 
 Buradaki iki profil, **SQLite sınırına ulaşan dağıtımlar için ölçek büyütme seçenekleridir** — geçiş değildir. Her ikisi de varsayılan olarak kapalıdır.
 
@@ -39,7 +39,7 @@ Buradaki iki profil, **SQLite sınırına ulaşan dağıtımlar için ölçek b�
 | -------- | ----------------------- | ----------- | -------------------------------------------------- |
 | `qdrant` | `qdrant/qdrant:v1.12.4` | `6333` HTTP | HNSW dizini; kalıcı `pusula_qdrant_data` birimi |
 
-**Etkinleştirme:** Ayarlar kullanıcı arayüzünde `qdrantEnabled = true` olarak ayarlayın **veya** `QDRANT_HOST=qdrant` ortam değişkenini belirleyin. Öncelik kuralları için [`src/lib/memory/qdrant.ts:60`](../../src/lib/memory/qdrant.ts) dosyasına bakın (ayarlar tablosu → ortam değişkeni → varsayılan).
+**Etkinleştirme:** Ayarlar kullanıcı arayüzünde `qdrantEnabled = true` olarak ayarlayın **veya** `QDRANT_HOST=qdrant` ortam değişkenini belirleyin. Öncelik kuralları için [`src/lib/memory/qdrant.ts:60`](../../../../../src/lib/memory/qdrant.ts) dosyasına bakın (ayarlar tablosu → ortam değişkeni → varsayılan).
 
 **Ortam değişkenleri:** `QDRANT_HOST`, `QDRANT_PORT`, `QDRANT_API_KEY`, `QDRANT_COLLECTION`, `QDRANT_VECTOR_SIZE`, `QDRANT_HNSW_EF_CONSTRUCT` (bkz. `.env.example`, 1672-1683. satırlar).
 
@@ -57,7 +57,7 @@ Buradaki iki profil, **SQLite sınırına ulaşan dağıtımlar için ölçek b�
 | --------- | --------------------------------- | ------- | --------------------------------------------------------------------------------- |
 | `bifrost` | `ghcr.io/maximhq/bifrost:v1.6.11` | `8080`  | Go tabanlı Katman 1 yönlendiricisi; kalıcı `pusula_bifrost_logs` günlük birimi |
 
-**Etkinleştirme:** `.env.example` içinde `BIFROST_BASE_URL=http://bifrost:8080` olarak ayarlayın. [`src/app/api/v1/relay/chat/completions/bifrost/route.ts`](../../src/app/api/v1/relay/chat/completions/bifrost/route.ts) içindeki mevcut yardımcı konteyner proxy rotası (PR #4381 ile eklenmiştir) bunu otomatik olarak kullanacaktır.
+**Etkinleştirme:** `.env.example` içinde `BIFROST_BASE_URL=http://bifrost:8080` olarak ayarlayın. [`src/app/api/v1/relay/chat/completions/bifrost/route.ts`](../../../../../src/app/api/v1/relay/chat/completions/bifrost/route.ts) içindeki mevcut yardımcı konteyner proxy rotası (PR #4381 ile eklenmiştir) bunu otomatik olarak kullanacaktır.
 
 **Ortam değişkenleri:** `BIFROST_BASE_URL`, `BIFROST_API_KEY`, `BIFROST_STREAMING_ENABLED`, `BIFROST_TIMEOUT_MS` (bkz. `.env.example`, 1685-1695. satırlar).
 
@@ -80,7 +80,7 @@ Gelecekteki bir kullanım durumu bunlardan birinin gerekliliğini kanıtlarsa de
 ## 4 haftalık kullanıma alma planı (onaylanırsa)
 
 1. **1. Hafta** — Bu PR'ı birleştirme + 3 replikalı bir compose yığınıyla isteğe bağlı profillerin doğrulanması.
-2. **2. Hafta** — [`src/app/api/v1/relay/chat/completions/bifrost/route.ts`](../../src/app/api/v1/relay/chat/completions/bifrost/route.ts) konumundaki sidecar proxy rotası kullanılarak OpenAI/Claude/Gemini/Ollama (14+ sağlayıcının 4'ü) için Bifrost'un tam olarak etkinleştirilmesi (`BIFROST_ENABLED` ile denetlenir, çalışma zamanında devre dışı bırakılabilir).
+2. **2. Hafta** — [`src/app/api/v1/relay/chat/completions/bifrost/route.ts`](../../../../../src/app/api/v1/relay/chat/completions/bifrost/route.ts) konumundaki sidecar proxy rotası kullanılarak OpenAI/Claude/Gemini/Ollama (14+ sağlayıcının 4'ü) için Bifrost'un tam olarak etkinleştirilmesi (`BIFROST_ENABLED` ile denetlenir, çalışma zamanında devre dışı bırakılabilir).
 3. **3. Hafta** — Tek bir test dağıtımında Qdrant bellek profilinin etkinleştirilmesi; sqlite-vec ile karşılaştırmalı gecikme farkının ölçülmesi.
 4. **4. Hafta** — Gözlemlenebilirlik sistem durumu kontrolleri (`docker compose ps` çıkış kodları + `wget` duman testleri); ADR-041 uyarınca 71 sütunun yenilenmesi.
 

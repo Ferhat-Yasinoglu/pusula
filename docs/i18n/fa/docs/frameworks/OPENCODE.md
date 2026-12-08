@@ -79,7 +79,7 @@ writeFileSync("opencode.json", JSON.stringify(config, null, 2));
 
 برای ادغام غیرمخرب با یک فایل موجود، `mergeOpenCodeConfigText()` را از `opencodeConfig.ts` بازسازی کنید یا مولد CLI را فراخوانی کنید.
 
-برای API کامل، [README بسته](../../@pusula/opencode-provider/README.md) را ببینید.
+برای API کامل، [README بسته](../../../../../@pusula/opencode-provider/README.md) را ببینید.
 
 ---
 
@@ -159,5 +159,5 @@ export const PUSULA_DEFAULT_OPENCODE_MODELS = [
 
 - [مرجع API](../reference/API_REFERENCE.md) — پوشش کامل REST در Pusula
 - [Auto-Combo](../routing/AUTO-COMBO.md) — معنای `model: "auto"`
-- [`@pusula/opencode-provider` README](../../@pusula/opencode-provider/README.md)
+- [`@pusula/opencode-provider` README](../../../../../@pusula/opencode-provider/README.md)
 - منبع: `src/shared/services/opencodeConfig.ts`، `src/lib/cli-helper/config-generator/opencode.ts`، `@pusula/opencode-provider/src/index.ts`

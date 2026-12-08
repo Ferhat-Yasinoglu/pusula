@@ -117,7 +117,7 @@ in der Zielumgebung erforderlich.
 ## Zugehörige Dokumentation
 
 - [Agentenprotokolle](./AGENT_PROTOCOLS_GUIDE.md)
-- [CLI-Startverträge](../guides/CLI-LAUNCH-CONTRACTS.md)
+- [CLI-Startverträge](../../../../guides/CLI-LAUNCH-CONTRACTS.md)
 - [CLI-Werkzeuge](../reference/CLI-TOOLS.md)
 - [A2A-Server](./A2A-SERVER.md)
 - [Cloud-Agenten](./CLOUD_AGENT.md)

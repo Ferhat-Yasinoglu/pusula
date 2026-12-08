@@ -298,9 +298,9 @@ PAT bağlantılarını düz sohbet için kullanın. `tools` veya eski `functions
 
 Tarayıcı OAuth'u yalnızca yönetici şu beş ayarın tamamını yapılandırdığında kullanılabilir: `QODER_OAUTH_AUTHORIZE_URL`, `QODER_OAUTH_TOKEN_URL`, `QODER_OAUTH_USERINFO_URL`, `QODER_OAUTH_CLIENT_ID` ve `QODER_OAUTH_CLIENT_SECRET`. Bunların varsayılan değerleri boştur; yapılandırılmamış bir kurulum, tarayıcıda oturum açma akışının hazır olduğunu varsaymak yerine desteklenen bir kimlik bilgisi içe aktarma yöntemini kullanmalıdır.
 
-Uygulama referansları: [Qoder yürütücüsü](../../open-sse/executors/qoder.ts),
-[CLI çalışma zamanı](../../open-sse/services/qoderCli.ts) ve
-[OAuth yapılandırması](../../src/lib/oauth/constants/oauth.ts). Artımlı PAT akışı
+Uygulama referansları: [Qoder yürütücüsü](../../../../../open-sse/executors/qoder.ts),
+[CLI çalışma zamanı](../../../../../open-sse/services/qoderCli.ts) ve
+[OAuth yapılandırması](../../../../../src/lib/oauth/constants/oauth.ts). Artımlı PAT akışı
 ve yapılandırılabilir zaman aşımı ayrı geliştirmelerdir; bu davranış bunların sağlanacağını taahhüt etmez.
 
 ### Groq

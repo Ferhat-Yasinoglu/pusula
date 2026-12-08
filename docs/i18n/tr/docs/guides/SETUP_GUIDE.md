@@ -4,7 +4,7 @@
 
 ---
 
-> Pusula için eksiksiz kurulum başvurusu. Hızlı sürüm için [README'deki Hızlı Başlangıç](../README.md#-quick-start) bölümüne bakın.
+> Pusula için eksiksiz kurulum başvurusu. Hızlı sürüm için [README'deki Hızlı Başlangıç](../../../../README.md#-quick-start) bölümüne bakın.
 
 ## İçindekiler
 
@@ -239,7 +239,7 @@ MCP ayarlarınıza ekleyin:
 }
 ```
 
-**Tam MCP dokümantasyonu:** [MCP Sunucusu README](../../open-sse/mcp-server/README.md) — 110 araç, IDE yapılandırmaları, Python/TS/Go istemcileri.
+**Tam MCP dokümantasyonu:** [MCP Sunucusu README](../../../../../open-sse/mcp-server/README.md) — 110 araç, IDE yapılandırmaları, Python/TS/Go istemcileri.
 
 ### A2A Kurulumu (Aracıdan Aracıya Protokolü)
 
@@ -257,7 +257,7 @@ curl -X POST http://localhost:20128/a2a \
   -d '{"jsonrpc":"2.0","id":"quickstart","method":"message/send","params":{"skill":"quota-management","messages":[{"role":"user","content":"Give me a short quota summary."}]}}'
 ```
 
-**Tam A2A dokümantasyonu:** [A2A Sunucusu README](../../src/lib/a2a/README.md) — JSON-RPC 2.0, beceriler, akış, görev yaşam döngüsü.
+**Tam A2A dokümantasyonu:** [A2A Sunucusu README](../../../../../src/lib/a2a/README.md) — JSON-RPC 2.0, beceriler, akış, görev yaşam döngüsü.
 
 ---
 

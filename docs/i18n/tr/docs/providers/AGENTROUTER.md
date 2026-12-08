@@ -28,7 +28,7 @@ Pusula, AgentRouter'ı (ve benzer aktarma hizmetlerini) doğru bağlantı biçim
 
 ## Ön koşullar
 
-- Bir AgentRouter hesabı ve API anahtarı. Yeni kayıtlar, projenin [README](../README.md) dosyasındaki satış ortaklığı bağlantısı üzerinden ücretsiz kredi alır.
+- Bir AgentRouter hesabı ve API anahtarı. Yeni kayıtlar, projenin [README](../../../../README.md) dosyasındaki satış ortaklığı bağlantısı üzerinden ücretsiz kredi alır.
 - `ENABLE_CC_COMPATIBLE_PROVIDER` özellik bayrağı etkinleştirilmiş olarak çalışan Pusula (aşağıya bakın).
 
 ## 1. CC uyumlu sağlayıcı türünü etkinleştirin
@@ -170,5 +170,5 @@ bir wire-image yapılandırması veya `customUserAgent` gerekmez.
 - [`docs/providers/CLAUDE_WEB.md`](./CLAUDE_WEB.md) — Claude Web sağlayıcısı entegrasyon notları
 - [`docs/reference/FREE_TIERS.md`](../reference/FREE_TIERS.md) — Ücretsiz katman sağlayıcı
   kataloğu
-- [`open-sse/services/claudeCodeCompatible.ts`](../../open-sse/services/claudeCodeCompatible.ts)
+- [`open-sse/services/claudeCodeCompatible.ts`](../../../../../open-sse/services/claudeCodeCompatible.ts)
   — Kablolu görüntü uygulaması

@@ -5,7 +5,7 @@
 ---
 
 Paylaşılan çalıştırılabilir dosya manifesti, kısıtlanmış alt ortamlar ve kalıcı
-Gemini kurulumu için [CLI başlatma sözleşmeleri](./CLI-LAUNCH-CONTRACTS.md) belgesine bakın.
+Gemini kurulumu için [CLI başlatma sözleşmeleri](../../../../guides/CLI-LAUNCH-CONTRACTS.md) belgesine bakın.
 
 Pusula, bir kodlama CLI'ını (Codex, Claude Code, OpenCode, Cline, …) arka uç
 olarak Pusula'u kullanacak şekilde yapılandıran bir `setup-*` komutları ailesi

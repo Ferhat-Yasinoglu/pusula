@@ -79,7 +79,7 @@ writeFileSync("opencode.json", JSON.stringify(config, null, 2));
 
 Mevcut bir dosyayla yıkıcı olmayan bir birleştirme gerçekleştirmek için `opencodeConfig.ts` içindeki `mergeOpenCodeConfigText()` fonksiyonunu çoğaltın veya CLI oluşturucuyu çağırın.
 
-API'nin tamamı için [paket README dosyasına](../../@pusula/opencode-provider/README.md) bakın.
+API'nin tamamı için [paket README dosyasına](../../../../../@pusula/opencode-provider/README.md) bakın.
 
 ---
 
@@ -159,5 +159,5 @@ Bu tekilleştirme, eski yapılandırmalarda görülen **en yaygın bozulma neden
 
 - [API referansı](../reference/API_REFERENCE.md) — Pusula REST yüzeyinin tamamı
 - [Auto-Combo](../routing/AUTO-COMBO.md) — `model: "auto"` ifadesinin anlamı
-- [`@pusula/opencode-provider` README dosyası](../../@pusula/opencode-provider/README.md)
+- [`@pusula/opencode-provider` README dosyası](../../../../../@pusula/opencode-provider/README.md)
 - Kaynak: `src/shared/services/opencodeConfig.ts`, `src/lib/cli-helper/config-generator/opencode.ts`, `@pusula/opencode-provider/src/index.ts`

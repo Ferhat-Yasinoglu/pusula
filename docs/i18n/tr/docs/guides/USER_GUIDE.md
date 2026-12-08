@@ -139,7 +139,7 @@ Modeller:
 
 **Uzman İpucu:** Karmaşık görevler için Opus'u, hız için Sonnet'i kullanın. Pusula, kotayı model bazında takip eder!
 
-Pusula ana makinesinde tarayıcı yok mu? Claude Code'da oturum açılmış herhangi bir yerde `claude setup-token` komutunu çalıştırın ve bir yıllık token'ı **Kurulum Token'ı** sekmesine yapıştırın. Bkz. [Kurulum token'ıyla Claude Code](../providers/CLAUDE_CODE_SETUP_TOKEN.md).
+Pusula ana makinesinde tarayıcı yok mu? Claude Code'da oturum açılmış herhangi bir yerde `claude setup-token` komutunu çalıştırın ve bir yıllık token'ı **Kurulum Token'ı** sekmesine yapıştırın. Bkz. [Kurulum token'ıyla Claude Code](../../../../providers/CLAUDE_CODE_SETUP_TOKEN.md).
 
 Claude ve Claude Code uyumlu rotalar, Opus ve Sonnet modelleri için `max` düşünme eforunu korur. Haiku modelleri `max` efor düzeyini kabul etmediğinden Pusula, isteği üst sağlayıcıya göndermeden önce yüksek bir düşünme bütçesine düşürür.
 
@@ -602,7 +602,7 @@ post_install() {
 | `PROMPT_CACHE_MAX_SIZE`                 | `50`                              | İstem önbelleğindeki azami girdi sayısı                                                                                                                            |
 | `SEMANTIC_CACHE_MAX_SIZE`               | `100`                             | Anlamsal önbellekteki azami girdi sayısı                                                                                                                           |
 
-Ortam değişkenlerinin tam listesi için [README](../README.md) dosyasına bakın.
+Ortam değişkenlerinin tam listesi için [README](../../../../README.md) dosyasına bakın.
 
 ---
 
@@ -1403,4 +1403,4 @@ npm run build:linux    # Linux (.AppImage)
 | `PUSULA_PORT`      | `20128`    | Sunucu portu                       |
 | `PUSULA_MEMORY_MB` | `512`      | Node.js yığın sınırı (64–16384 MB) |
 
-📖 Tam dokümantasyon: [`electron/README.md`](../../electron/README.md)
+📖 Tam dokümantasyon: [`electron/README.md`](../../../../../electron/README.md)

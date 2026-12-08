@@ -33,7 +33,7 @@ Mevcut olarak sunulan paketler (`rules/` dizininin içeriğiyle doğrulanmışt�
 >
 > `pt-BR` paketi, Lenine Júnior tarafından geliştirilen **[Troglodita](https://github.com/leninejunior/troglodita)** temel alınarak hazırlanmıştır — Brezilya Portekizcesi dilbilgisi için sıfırdan tasarlanmış bir sıkıştırma sistemidir (gereksiz yineleme azaltma, PT-BR dolgu ifadelerini kaldırma, Brezilyalı geliştirici topluluğuna yönelik teknik kısaltmalar).
 >
-> Standart kategori listesi ve kategori başına şema [`open-sse/services/compression/rules/_schema.json`](../../open-sse/services/compression/rules/_schema.json) dosyasında bulunur (JSON Schema taslağı 2020-12).
+> Standart kategori listesi ve kategori başına şema [`open-sse/services/compression/rules/_schema.json`](../../../../../open-sse/services/compression/rules/_schema.json) dosyasında bulunur (JSON Schema taslağı 2020-12).
 
 ## Dil Algılama
 
