@@ -320,7 +320,7 @@
     "check:free-catalog-evidence": "node scripts/check/check-free-catalog-evidence.mjs"
   },
   "dependencies": {
-    "@agentclientprotocol/sdk": "2.15.0",
+    "@agentclientprotocol/sdk": "2.16.1",
     "@aws-sdk/client-bedrock-runtime": "^3.1158.0",
     "@dnd-kit/core": "^6.3.1",
     "@dnd-kit/sortable": "^10.0.0",
