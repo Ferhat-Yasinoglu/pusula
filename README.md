@@ -11,7 +11,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/Ferhat-Yasinoglu/pusula?style=social)](https://github.com/Ferhat-Yasinoglu/pusula)
 
-[Website](https://pusula.fyajan.com/landing) · [Docs](https://pusula.fyajan.com/docs) · [Quick start](#-quick-start) · [Roadmap](ROADMAP.md) · [Issues](https://github.com/Ferhat-Yasinoglu/pusula/issues)
+[Website](https://pusula.afghancode.com/landing) · [Docs](https://pusula.afghancode.com/docs) · [Quick start](#-quick-start) · [Roadmap](ROADMAP.md) · [Issues](https://github.com/Ferhat-Yasinoglu/pusula/issues)
 
 </div>
 
